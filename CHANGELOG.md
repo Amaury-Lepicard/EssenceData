@@ -1,3 +1,8 @@
+## Unreleased
+- On the deck screen the Show Essence button sits under the view's banner (Deck, Draw Pile, ...) at the left of the screen, where the cards never scroll, instead of in the top-right corner over the Sort dropdown.
+- The Show Essence shortcut key no longer brings the button back on the deck screen when it is picking a card to upgrade.
+- On the draft screen the Show Essence button sits above the title, in the dialog's top frame, instead of in the top-right corner.
+
 ## V0.2.2
 - Fix README.
 

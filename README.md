@@ -11,6 +11,10 @@ Data mod containing Essences for Units for dependencies by other mods. This mod 
 
 Currently the mod defines essences for the MT1 units, along with Dante, Shield and Spear Steward.
 
+In game, a Toggle Unit Essences button on the deck, draft and logbook screens (also the
+Dragon's Hoard key, H by default, or right stick click) switches every unit card between
+its own text and its essence text.
+
 **Example** (via the Divine Altar event from MoreEvents-Reloaded)
 
 ![icon](https://raw.githubusercontent.com/Monster-Train-2-Modding-Group/EssenceData/main/screenshot.png)
