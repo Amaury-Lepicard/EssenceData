@@ -5,7 +5,7 @@ schemaVersion = "0.0.1"
 namespace = "Conductor"
 name = "EssenceData"
 versionNumber = "0.2.1"
-description = "Data mod containing Essences for the units in the base game. This mod by itself does not surface the mechanic in-game."
+description = "Data mod containing Essences for the units in the base game for a dependency for other mods. This mod by itself does not surface the mechanic in-game."
 websiteUrl = "https://github.com/Monster-Train-2-Modding-Group/EssenceData"
 containsNsfwContent = false
 
