@@ -1,6 +1,9 @@
+## V0.2.2
+- Fix README.
+
 ## V0.2.1
 - Fix for exiting logbook. 
-- Essences for MT2 units will be created starting next update. To participate please make suggestions in the spreadsheet outlined in the README.
+- Essences for MT2 units will be created starting next update (0.3.0). To participate please make suggestions in the spreadsheet outlined in the README.
 
 ## V0.2.0
 - Amaury-Lepicard added a Toggle Button for Unit Essences in UI screens that required it.
