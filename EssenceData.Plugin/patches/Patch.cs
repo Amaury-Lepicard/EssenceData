@@ -133,12 +133,30 @@ static class UnitEssenceToggle
     {
         static IEnumerable<MethodBase> TargetMethods() => Screens("ApplyScreenInput", "ApplyScreenInput", "ApplyScreenInput");
 
-        static bool Prefix(MonoBehaviour __instance, InputManager.Controls triggeredMappingID, ref bool __result)
+        static GameUISelectableButton? GetBackButton(MonoBehaviour instance)
         {
+            if (instance is not CompendiumSectionCards) return null;
+            // What a mess...
+            return Traverse.Create(instance.transform.parent?.parent?.parent?.GetComponent<CompendiumScreen>()).Field<GameUISelectableButton>("backButton").Value;
+        }
+
+        static bool Prefix(MonoBehaviour __instance, CoreInputControlMapping mapping, IGameUIComponent triggeredUI, InputManager.Controls triggeredMappingID, ref bool __result)
+        {
+            var backButton = GetBackButton(__instance);
+            // In Logbook. Close is not called, need to handle that here.
+            if (triggeredMappingID.IsCloseInput() || (backButton != null && backButton.TryTrigger(mapping, triggeredUI, triggeredMappingID)))
+            {
+                CardUI_UpdateTextContent_ShowSynthesisEffectPatch.EnableShowingSynthesis = false;
+                CardUI_UpdateTextContent_ShowSynthesisEffectPatch.DisableSynthesisButton = false;
+            }
+
             // Typing "h" into the logbook's search field must not toggle essences.
             var selected = UnityEngine.EventSystems.EventSystem.current?.currentSelectedGameObject;
             if (triggeredMappingID != InputManager.Controls.DragonsHoard
                 || (selected != null && selected.TryGetComponent<TMP_InputField>(out var field) && field.isFocused))
+                return true;
+
+            if (CardUI_UpdateTextContent_ShowSynthesisEffectPatch.DisableSynthesisButton)
                 return true;
 
             var flag = (CardUI_UpdateTextContent_ShowSynthesisEffectPatch.EnableShowingSynthesis ^= true);

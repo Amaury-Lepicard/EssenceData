@@ -23,6 +23,16 @@
     <PackageReference Include="Conductor" Version="0.5.*" />
   </ItemGroup>
 
+  <Target Name="CopyDebugOutputs" AfterTargets="Build" Condition="'$(Configuration)' == 'Debug'">
+    <ItemGroup>
+      <DebugOutputFiles Include="$(TargetDir)**\*.*" />
+    </ItemGroup>
+    <Copy
+      SourceFiles="@(DebugOutputFiles)"
+      DestinationFolder="C:\Program Files (x86)\Steam\steamapps\common\Monster Train 2\BepInEx\plugins\EssenceData\%(RecursiveDir)"
+      SkipUnchangedFiles="true" />
+  </Target>
+
   <ItemGroup>
     <None Update="json/**/*.json">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>

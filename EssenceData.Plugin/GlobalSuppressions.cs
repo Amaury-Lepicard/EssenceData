@@ -6,3 +6,4 @@
 using System.Diagnostics.CodeAnalysis;
 
 [assembly: SuppressMessage("Method Declaration", "Harmony003:Harmony non-ref patch parameters modified", Justification = "<Pending>", Scope = "member", Target = "~M:CardUI_UpdateTextContent_ShowSynthesisEffectPatch.EnableSynthesisPreview(CardUI,ContentTinter,TMPro.TMP_Text)")]
+[assembly: SuppressMessage("Method Declaration", "Harmony003:Harmony non-ref patch parameters modified", Justification = "<Pending>", Scope = "member", Target = "~M:UnitEssenceToggle.Toggle.Prefix(UnityEngine.MonoBehaviour,ShinyShoe.CoreInputControlMapping,ShinyShoe.IGameUIComponent,InputManager.Controls,System.Boolean@)~System.Boolean")]

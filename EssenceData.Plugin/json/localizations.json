@@ -4,7 +4,16 @@
     {
       "key": "TextFormat_Fused",
       "texts": {
-        "english": "<b>Fused</b>: {0}"
+        "english": "<b>Fused</b>: {0}",
+        "french": "<b>Fusionné</b>: {0}",
+        "german": "<b>Verschmolzen</b>: {0}",
+        "russian": "<b>Сплавленный</b>: {0}",
+        "spanish": "<b>Fusionado</b>: {0}",
+        "portuguese": "<b>Fundido</b>: {0}",
+        "chinese": "<b>融合</b>: {0}",
+        "chinese_traditional": "<b>融合</b>: {0}",
+        "japanese": "<b>融合した</b>: {0}",
+        "korean": "<b>융합된</b>: {0}"
       }
     },
     {
