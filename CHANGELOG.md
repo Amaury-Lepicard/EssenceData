@@ -1,3 +1,7 @@
+## V0.2.1
+- Fix for exiting logbook. 
+- Essences for MT2 units will be created starting next update. To participate please make suggestions in the spreadsheet outlined in the README.
+
 ## V0.2.0
 - Amaury-Lepicard added a Toggle Button for Unit Essences in UI screens that required it.
 - Unit essences look and feel (aside from the fusion nameplate) mimics that of MT1, the Essence preview is shown over the card art as it did in MT1.
