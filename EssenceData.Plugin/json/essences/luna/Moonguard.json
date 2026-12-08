@@ -40,7 +40,8 @@
       "name": "CardEffectAddTempCardUpgradeToUnits",
       "target_mode": "self",
       "param_upgrade": "@MonsterMoonguardSynthesis.moonshadeUpgrade",
-      "param_int_3": 1
+      "param_int_3": 1,
+      "param_bool_2": true
     },
     {
       "id": "MonsterMoonguardSynthesis.triggerUpgrades1.effects0",

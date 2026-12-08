@@ -34,7 +34,8 @@
       "trigger_upgrades": [
         "@MonsterFirstOfKinSynthesis.triggerUpgrades0"
       ],
-      "hide_icon_on_card": true, "show_description_on_cards": false
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false
     },
     {
       "id": "Plus5AttackSynthesis",
@@ -46,12 +47,12 @@
       "id": "MonsterFirstOfKinSynthesis.triggerUpgrades0.effects0",
       "name": "CardEffectAddTempCardUpgradeToUnits",
       "target_mode": "self",
+      "target_team": "monsters",
       "param_upgrade": "@Plus5AttackSynthesis"
     }
   ],
   "character_triggers": [
     {
-      
       "id": "MonsterFirstOfKinSynthesis.triggerUpgrades0",
       "descriptions": {
         "key": "CardUpgradeData_descriptionKey-a1800e5d1f95a790-62c7de58b20b4334f9899af61c86be60-v2",

@@ -34,6 +34,7 @@
     {
       "id": "MonsterLunarPriestessSynthesis.triggerUpgrades0.effects0",
       "name": "CardEffectAddBattleCard",
+      "target_team": "monsters",
       "param_upgrade": "@MonsterLunarPriestessSynthesis.LunarPriestess_Upgrade",
       "additional_tooltips": [
         "@MonsterLunarPriestessSynthesis.triggerUpgrades0.effects0.additionalTooltips0",

@@ -34,7 +34,8 @@
       "trigger_upgrades": [
         "@MonsterGluttonSynthesis.triggerUpgrades0"
       ],
-      "hide_icon_on_card": true, "show_description_on_cards": false,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
       "bonus_hp": 10
     }
   ],
@@ -43,12 +44,12 @@
       "id": "MonsterGluttonSynthesis.triggerUpgrades0.effects0",
       "name": "CardEffectHeal",
       "target_mode": "self",
+      "target_team": "heroes",
       "param_int": 10
     }
   ],
   "character_triggers": [
     {
-      
       "id": "MonsterGluttonSynthesis.triggerUpgrades0",
       "trigger": "on_feed",
       "effects": [

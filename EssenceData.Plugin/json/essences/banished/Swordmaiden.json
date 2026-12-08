@@ -30,6 +30,8 @@
       "id": "MonsterVengefulSwordmaidenSynthesis.triggerUpgrades0.effects0",
       "name": "CardEffectDrawType",
       "target_card_type": "equipment",
+      "target_mode": "draw_pile",
+      "target_team": "monsters",
       "param_card_filter": "OnlyEquipmentNoEnemyTargetted",
       "param_card_filter_2": "OnlyEquipmentEnemyTargetted",
       "param_int": 1
@@ -38,6 +40,7 @@
       "id": "MonsterVengefulSwordmaidenSynthesis.triggerUpgrades1.effects0",
       "name": "CardEffectAddStatusEffect",
       "target_mode": "self",
+      "target_team": "monsters",
       "param_status_effects": [
         {
           "status": "valor",

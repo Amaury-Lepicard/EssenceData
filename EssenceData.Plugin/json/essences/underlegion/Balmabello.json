@@ -39,6 +39,7 @@
       "id": "MonsterBalmabelloSynthesis.triggerUpgrades0.effects0",
       "name": "CardEffectTransferAllStatusEffectsFromUnit",
       "target_mode": "self",
+      "target_team": "monsters",
       "additional_tooltips": [
         "@MonsterBalmabelloSynthesis.triggerUpgrades0.effects0.additionalTooltips0"
       ],

@@ -29,6 +29,7 @@
       "id": "MonsterFirebrandSynthesis.triggerUpgrades0.effects0",
       "name": "CardEffectAddStatusEffect",
       "target_mode": "self",
+      "target_team": "monsters",
       "param_status_effects": [
         {
           "status": "valor",

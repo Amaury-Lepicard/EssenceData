@@ -28,6 +28,8 @@
     {
       "id": "MonsterDeathcappedProphetSynthesis.triggerUpgrades0.effects0",
       "name": "CardEffectDrawAdditionalNextTurn",
+      "target_mode": "self",
+      "target_team": "both",
       "param_int": 1
     }
   ],

@@ -40,6 +40,7 @@
       "id": "MonsterReformingOozeSynthesis.triggerUpgrades0.effects0",
       "name": "CardEffectAddCardUpgradeToUnits",
       "target_mode": "self",
+      "target_team": "both",
       "param_upgrade": "@MonsterReformingOozeSynthesis.ReformingOoze_Upgrade",
       "param_int_3": 2,
       "param_bool": true

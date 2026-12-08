@@ -34,6 +34,7 @@
       "id": "MonsterFaeSunsetterSynthesis.triggerUpgrades0.effects0",
       "name": "CardEffectAddCardUpgradeToUnitsOnMoonPhase",
       "target_mode": "self",
+      "target_team": "both",
       "param_upgrade": "@MonsterFaeSunsetterSynthesis.statsUpgrade",
       "param_int": 1
     }

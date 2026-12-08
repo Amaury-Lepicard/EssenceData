@@ -34,7 +34,8 @@
       "trigger_upgrades": [
         "@MonsterShardsoulCarverSynthesis.triggerUpgrades0"
       ],
-      "hide_icon_on_card": true, "show_description_on_cards": false,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
       "bonus_hp": 15,
       "bonus_size": 1
     },
@@ -48,12 +49,14 @@
       "id": "MonsterShardsoulCarverSynthesis.triggerUpgrades0.effects0",
       "name": "CardEffectAddTempCardUpgradeToUnits",
       "target_mode": "self",
+      "target_team": "monsters",
       "param_upgrade": "@Plus2AttackSynthesis"
     },
     {
       "id": "MonsterShardsoulCarverSynthesis.triggerUpgrades0.effects1",
       "name": "CardEffectAddStatusEffect",
       "target_mode": "self",
+      "target_team": "monsters",
       "param_status_effects": [
         {
           "status": "armor",
@@ -64,7 +67,6 @@
   ],
   "character_triggers": [
     {
-      
       "id": "MonsterShardsoulCarverSynthesis.triggerUpgrades0",
       "descriptions": {
         "key": "CardUpgradeData_descriptionKey-ce9703e7105a8b7c-68a2ef8a857ed6b409376e2d368fc4c5-v2",

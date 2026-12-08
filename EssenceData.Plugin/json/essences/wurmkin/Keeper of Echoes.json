@@ -34,7 +34,8 @@
       "trigger_upgrades": [
         "@MonsterKeeperOfEchoesSynthesis.triggerUpgrades0"
       ],
-      "hide_icon_on_card": true, "show_description_on_cards": false,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
       "bonus_hp": 5
     },
     {
@@ -48,12 +49,12 @@
       "id": "MonsterKeeperOfEchoesSynthesis.triggerUpgrades0.effects0",
       "name": "CardEffectAddTempCardUpgradeToUnits",
       "target_mode": "self",
+      "target_team": "monsters",
       "param_upgrade": "@WurmTransfuserSynthesisTrigger"
     }
   ],
   "character_triggers": [
     {
-      
       "id": "MonsterKeeperOfEchoesSynthesis.triggerUpgrades0",
       "descriptions": {
         "key": "CardUpgradeData_descriptionKey-ea427ec23a46f79d-16c29f968f0ebc94fb926e20b0f98e5b-v2",

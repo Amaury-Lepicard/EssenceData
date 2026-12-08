@@ -30,6 +30,7 @@
       "id": "MonsterHeroInTrainingSynthesis.triggerUpgrades0.effects0",
       "name": "CardEffectAddStatusEffect",
       "target_mode": "self",
+      "target_team": "monsters",
       "param_status_effects": [
         {
           "status": "valor",
@@ -41,6 +42,7 @@
       "id": "MonsterHeroInTrainingSynthesis.triggerUpgrades1.effects0",
       "name": "CardEffectAddStatusEffect",
       "target_mode": "self",
+      "target_team": "monsters",
       "param_status_effects": [
         {
           "status": "buff",

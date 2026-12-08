@@ -33,6 +33,7 @@
       "id": "MonsterAstrologerSynthesis.triggerUpgrades0.effects0",
       "name": "CardEffectAddTempCardUpgradeToUnits",
       "target_mode": "self",
+      "target_team": "both",
       "param_upgrade": "@MonsterAstrologerSynthesis.attackUpgrade"
     }
   ],

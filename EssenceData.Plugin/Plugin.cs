@@ -1,4 +1,5 @@
 ﻿using BepInEx;
+using BepInEx.Configuration;
 using BepInEx.Logging;
 using EssenceData.code;
 using HarmonyLib;
@@ -15,10 +16,24 @@ namespace EssenceData
     {
         internal static new ManualLogSource Logger = new(MyPluginInfo.PLUGIN_GUID);
         public static TooltipDesigner.TooltipDesignType Synthesis;
-        
+        private static ConfigEntry<bool>? debugLogging;
+
+        /// <summary>Off by default: the trace lines go to the log only when the config entry says so.</summary>
+        internal static bool DebugLogging => debugLogging?.Value ?? false;
+
+        internal static void LogDebug(string message)
+        {
+            if (DebugLogging)
+            {
+                Logger.LogDebug(message);
+            }
+        }
+
         public void Awake()
         {
             Logger = base.Logger;
+            debugLogging = Config.Bind("Logging", "Debug", false,
+                "Log which triggers an infused unit gets from its essence, when they fire and whether the game's effect check passes.");
 
             var builder = Railhead.GetBuilder();
             builder.Configure(

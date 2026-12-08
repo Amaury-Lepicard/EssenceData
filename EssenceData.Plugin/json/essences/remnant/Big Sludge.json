@@ -34,7 +34,8 @@
       "trigger_upgrades": [
         "@MonsterMonstrositySynthesis.triggerUpgrades0"
       ],
-      "hide_icon_on_card": true, "show_description_on_cards": false,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
       "bonus_size": 1
     }
   ],
@@ -43,6 +44,7 @@
       "id": "MonsterMonstrositySynthesis.triggerUpgrades0.effects0",
       "name": "CardEffectAddStatusEffect",
       "target_mode": "self",
+      "target_team": "heroes",
       "param_status_effects": [
         {
           "status": "buff",
@@ -53,7 +55,6 @@
   ],
   "character_triggers": [
     {
-      
       "id": "MonsterMonstrositySynthesis.triggerUpgrades0",
       "descriptions": {
         "key": "CardUpgradeData_descriptionKey-a1fd0236e595e012-2adb1e144a35df5458cd8f9189daaa6c-v2",

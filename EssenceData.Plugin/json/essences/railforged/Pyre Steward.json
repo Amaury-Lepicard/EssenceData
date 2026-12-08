@@ -28,6 +28,7 @@
     {
       "id": "MonsterPyreStewardSynthesis.triggerUpgrades0.effects0",
       "name": "CardEffectHealTrain",
+      "target_mode": "pyre",
       "suppress_pyre_room_focus": true,
       "param_int": 2
     }
