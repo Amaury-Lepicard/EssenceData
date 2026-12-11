@@ -27,10 +27,7 @@
     <ItemGroup>
       <DebugOutputFiles Include="$(TargetDir)**\*.*" />
     </ItemGroup>
-    <Copy
-      SourceFiles="@(DebugOutputFiles)"
-      DestinationFolder="C:\Program Files (x86)\Steam\steamapps\common\Monster Train 2\BepInEx\plugins\EssenceData\%(RecursiveDir)"
-      SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(DebugOutputFiles)" DestinationFolder="C:\Program Files (x86)\Steam\steamapps\common\Monster Train 2\BepInEx\plugins\EssenceData\%(RecursiveDir)" SkipUnchangedFiles="true" />
   </Target>
 
   <ItemGroup>

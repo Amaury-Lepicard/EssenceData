@@ -15,7 +15,7 @@ namespace EssenceData
     {
         internal static new ManualLogSource Logger = new(MyPluginInfo.PLUGIN_GUID);
         public static TooltipDesigner.TooltipDesignType Synthesis;
-        
+
         public void Awake()
         {
             Logger = base.Logger;

@@ -1,9 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace EssenceData.code
+﻿namespace EssenceData.code
 {
+    /// <summary>
+    /// NO-OP CardTrait used as a marker for determining if a unit has a fusion already.
+    /// </summary>
     public class CardTraitFused : CardTraitState
     {
         public override PropDescriptions CreateEditorInspectorDescriptions()
