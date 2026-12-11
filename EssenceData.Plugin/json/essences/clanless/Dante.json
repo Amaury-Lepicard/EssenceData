@@ -10,7 +10,6 @@
     {
       "id": "MonsterDanteSynthesis",
       "descriptions": {
-        "key": "CardUpgradeData_upgradeDescriptionKey-ed2a7a0eecb252d7-19fdb241554cdf54f9b06f091e57e818-v2",
         "english": "[multistrike] [status0.power] and '[summon]: Add 1 <b>Dante's Candle</b> to your hand.'",
         "french": "[multistrike] [status0.power] et '[summon]: Ajoute 1 <b>Bougie de Dante</b> à votre main.'",
         "german": "[multistrike] [status0.power] und „[summon]: Nimm 1 <b>Dantes Kerze</b> auf die Hand.“",
@@ -42,10 +41,9 @@
   ],
   "character_triggers": [
     {
-      
+
       "id": "MonsterDanteSynthesis.triggerUpgrades0",
       "descriptions": {
-        "key": "CardUpgradeData_descriptionKey-2cb7a01e4c7f23ef-19fdb241554cdf54f9b06f091e57e818-v2",
         "english": "Add 1 <b>Dante's Candle</b> to your hand.",
         "french": "Ajoute 1 <b>Bougie de Dante</b> à votre main.",
         "german": "Nimm 1 <b>Dantes Kerze</b> auf die Hand.",

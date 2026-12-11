@@ -1,0 +1,25 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "GarfieldBoxesJackInTheBox",
+      "upgrade": "@GarfieldBoxesJackInTheBoxSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "GarfieldBoxesJackInTheBoxSynthesis",
+      "descriptions": {
+        "english": "[endless]."
+      },
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "status_effect_upgrades": [
+        {
+          "status": "endless",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

@@ -10,13 +10,12 @@
     {
       "id": "TrainStewardSynthesis",
       "descriptions": {
-        "key": "CardUpgradeData_upgradeDescriptionKey-6d2ee644e86e9974-e408c7c4aad2b164eaf900fbad41a353-v2",
-        "english": "+5[attack] and +15[health].",
-        "french": "+5[attack] et +15[health].",
-        "german": "+5[attack] und +15[health].",
-        "russian": "+5[attack] и +15[health].",
-        "portuguese": "+5 de [attack] e +15 de [health].",
-        "chinese": "+5[attack]，+15[health]。"
+        "english": "+[bonusdamage][attack] and +[bonushp][health].",
+        "french": "+[bonusdamage][attack] et +[bonushp][health].",
+        "german": "+[bonusdamage][attack] und +[bonushp][health].",
+        "russian": "+[bonusdamage][attack] и +[bonushp][health].",
+        "portuguese": "+[bonusdamage] de [attack] e +[bonushp] de [health].",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

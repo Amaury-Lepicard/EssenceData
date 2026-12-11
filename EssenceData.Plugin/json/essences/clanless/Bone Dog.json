@@ -1,0 +1,60 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterBoneDog",
+      "upgrade": "@MonsterBoneDogSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterBoneDogSynthesis",
+      "descriptions": {
+        "english": "[celebrate]: Your Pyre permanently gains +[charactertrigger0.effect0.power][pyrehealth].",
+        "french": "[celebrate]: Votre Brasier gagne +[charactertrigger0.effect0.power][pyrehealth] définitivement.",
+        "german": "[celebrate]: Deine Höllenglut erhält permanent +[charactertrigger0.effect0.power][pyrehealth].",
+        "russian": "[celebrate]: Ваше Пекло навсегда получает [charactertrigger0.effect0.power][pyrehealth].",
+        "portuguese": "[celebrate]: Sua Pira ganha +[charactertrigger0.effect0.power][pyrehealth] permanentemente.",
+        "chinese": "[celebrate]: 你的薪火永久获得 +[charactertrigger0.effect0.power][pyrehealth]。",
+        "spanish": "[celebrate]: Tu Pira añade +[charactertrigger0.effect0.power][pyrehealth] permanentemente.",
+        "chinese_traditional": "[celebrate]: 你的火堆永久獲得+[charactertrigger0.effect0.power][pyrehealth]。",
+        "korean": "[celebrate]: 영구적으로 화로가 +[charactertrigger0.effect0.power] [pyrehealth]을 획득합니다.",
+        "japanese": "[celebrate]: 自軍の炉が+[charactertrigger0.effect0.power][pyrehealth]を永続的に得る。"
+      },
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [
+        "@MonsterBoneDog.triggers0"
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterBoneDog.triggers0",
+      "descriptions": {
+        "english": "Your Pyre permanently gains +[effect0.power][pyrehealth].",
+        "french": "Votre Brasier gagne +[effect0.power][pyrehealth] définitivement.",
+        "german": "Deine Höllenglut erhält permanent +[effect0.power][pyrehealth].",
+        "russian": "Ваше Пекло навсегда получает [effect0.power][pyrehealth].",
+        "portuguese": "Sua Pira ganha +[effect0.power][pyrehealth] permanentemente.",
+        "chinese": "你的薪火永久获得 +[effect0.power][pyrehealth]。",
+        "spanish": "Tu Pira añade +[effect0.power][pyrehealth] permanentemente.",
+        "chinese_traditional": "你的火堆永久獲得+[effect0.power][pyrehealth]。",
+        "korean": "영구적으로 화로가 +[effect0.power] [pyrehealth]을 획득합니다.",
+        "japanese": "自軍の炉が+[effect0.power][pyrehealth]を永続的に得る。"
+      },
+      "trigger": "on_encounter_complete",
+      "effects": [
+        "@MonsterBoneDog.triggers0.effects0"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterBoneDog.triggers0.effects0",
+      "name": "CardEffectPermanentlyAdjustMaxPyreHealth",
+      "suppress_pyre_room_focus": true,
+      "param_int": 5
+    }
+  ]
+}
