@@ -11,10 +11,10 @@
       "id": "ShatteredShellSynthesis",
       "descriptions": {
         "english": "+[bonusdamage][attack], +[bonushp][health], and '[slay]: +[bonusdamage][attack].'",
-        "french": "+[bonusdamage][attack], +[bonushp][health] et '<b>Élimination</b> : +[bonusdamage][attack].'",
-        "german": "+[bonusdamage][attack], +[bonushp][health] und „<b>Besiegen</b>: +[bonusdamage][attack].“",
-        "russian": "+[bonusdamage][attack], +[bonushp][health] и «<b>Убийство</b>: +[bonusdamage][attack]».",
-        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health] e <b>Abater</b>: +[bonusdamage] de [attack].",
+        "french": "+[bonusdamage][attack], +[bonushp][health] et '[slay]: +[bonusdamage][attack].'",
+        "german": "+[bonusdamage][attack], +[bonushp][health] und „[slay]: +[bonusdamage][attack].“",
+        "russian": "+[bonusdamage][attack], +[bonushp][health] и «[slay]: +[bonusdamage][attack]».",
+        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health] e [slay]: +[bonusdamage] de [attack].",
         "chinese": "+[bonusdamage][attack]，+[bonushp][health]，'[slay]：+[bonusdamage][attack]。'"
       },
       "trigger_upgrades": [

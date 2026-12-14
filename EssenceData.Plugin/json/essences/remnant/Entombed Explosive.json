@@ -11,10 +11,10 @@
       "id": "MonsterTombExplodingSynthesis",
       "descriptions": {
         "english": "[extinguish]: Deal 50 damage to the front enemy unit.",
-        "french": "<b>Extinction</b> : Inflige 50 dégâts à l'unité ennemie en première ligne.",
-        "german": "</b>Erlöschen</b>: Füge der vordersten gegnerischen Einheit 50 Schaden zu.",
-        "russian": "<b>Угасание</b>: наносит переднему вражескому бойцу 50 урона.",
-        "portuguese": "<b>Extinguir</b>: causa 50 de dano à unidade inimiga à frente.",
+        "french": "[extinguish]: Inflige 50 dégâts à l'unité ennemie en première ligne.",
+        "german": "[extinguish]: Füge der vordersten gegnerischen Einheit 50 Schaden zu.",
+        "russian": "[extinguish]: наносит переднему вражескому бойцу 50 урона.",
+        "portuguese": "[extinguish]: causa 50 de dano à unidade inimiga à frente.",
         "chinese": "[extinguish]：对前排敌方单位造成 50 点伤害。"
       },
       "trigger_upgrades": [

@@ -11,10 +11,10 @@
       "id": "MonsterBogdeepCocoonSynthesis",
       "descriptions": {
         "english": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], and [trample].",
-        "french": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] et <b>Piétinement</b>.",
-        "german": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] und <b>Trampelschaden</b>.",
-        "russian": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] и <b>сминание</b>.",
-        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health], +[bonussize] de [size] e <b>Atropelar</b>.",
+        "french": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] et [trample].",
+        "german": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] und [trample].",
+        "russian": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] и [trample].",
+        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health], +[bonussize] de [size] e [trample].",
         "chinese": "+[bonusdamage][attack]，+[bonushp][health]，+[bonussize][size]，[trample]。"
       },
       "status_effect_upgrades": [

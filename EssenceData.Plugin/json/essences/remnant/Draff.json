@@ -11,10 +11,10 @@
       "id": "DraffSynthesis",
       "descriptions": {
         "english": "[multistrike] 1 and [burnout] 1.",
-        "french": "[multistrike] 1 et <b>Consumation</b> 1.",
-        "german": "1 [multistrike] und 1 <b>Ausbrennen</b>.",
-        "russian": "<b>Мультиудар</b> и <b>выгорание</b>.",
-        "portuguese": "[multistrike] 1 e <b>Derretimento</b> 1.",
+        "french": "[multistrike] 1 et [burnout] 1.",
+        "german": "1 [multistrike] und 1 [burnout].",
+        "russian": "[multistrike] и [burnout].",
+        "portuguese": "[multistrike] 1 e [burnout] 1.",
         "chinese": "[multistrike] 1，[burnout] 1。"
       },
       "status_effect_upgrades": [

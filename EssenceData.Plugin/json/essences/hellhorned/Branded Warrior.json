@@ -11,10 +11,10 @@
       "id": "MonsterChaosBasicSynthesis",
       "descriptions": {
         "english": "[slay]: Apply [rage] 3 to friendly units.",
-        "french": "<b>Élimination</b> : Confère <b>Rage</b> 3 aux unités alliées.",
-        "german": "<b>Besiegen</b>: Wende 3 <b>Wut</b> auf verbündete Einheiten an.",
-        "russian": "<b>Убийство</b>: дает союзникам три <b>ярости</b>.",
-        "portuguese": "<b>Abater</b>: concede <b>Fúria</b> 3 às unidades aliadas.",
+        "french": "[slay]: Confère [rage] 3 aux unités alliées.",
+        "german": "[slay]: Wende 3 [rage] auf verbündete Einheiten an.",
+        "russian": "[slay]: дает союзникам три [rage].",
+        "portuguese": "[slay]: concede [rage] 3 às unidades aliadas.",
         "chinese": "[slay]：使友方单位获得[rage] 3。"
       },
       "trigger_upgrades": [
@@ -43,10 +43,10 @@
       "id": "MonsterChaosBasicSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Apply [rage] 3 to friendly units.",
-        "french": "Confère <b>Rage</b> 3 aux unités alliées.",
-        "german": "Wende 3 <b>Wut</b> auf verbündete Einheiten an.",
-        "russian": "Дает союзникам три <b>ярости</b>.",
-        "portuguese": "Concede <b>Fúria</b> 3 às unidades aliadas.",
+        "french": "Confère [rage] 3 aux unités alliées.",
+        "german": "Wende 3 [rage] auf verbündete Einheiten an.",
+        "russian": "Дает союзникам три [rage].",
+        "portuguese": "Concede [rage] 3 às unidades aliadas.",
         "chinese": "使友方单位获得[rage] 3。"
       },
       "trigger": "on_kill",

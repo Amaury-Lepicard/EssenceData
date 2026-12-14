@@ -11,10 +11,10 @@
       "id": "WicklessTycoonSynthesis",
       "descriptions": {
         "english": "+[bonusdamage][attack], +[bonushp][health], and '[harvest]: Gain 5[coin].'",
-        "french": "+[bonusdamage][attack], +[bonushp][health] et '<b>Récolte</b> : Octroie 5[coin].'",
-        "german": "+[bonusdamage][attack], +[bonushp][health] und „<b>Ernte</b>: Erhalte 5[coin].“",
-        "russian": "+[bonusdamage][attack], +[bonushp][health] и «<b>Урожай</b>: дает 5[coin]».",
-        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health] e <b>Colheita</b>: receba 5 [coin].",
+        "french": "+[bonusdamage][attack], +[bonushp][health] et '[harvest]: Octroie 5[coin].'",
+        "german": "+[bonusdamage][attack], +[bonushp][health] und „[harvest]: Erhalte 5[coin].“",
+        "russian": "+[bonusdamage][attack], +[bonushp][health] и «[harvest]: дает 5[coin]».",
+        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health] e [harvest]: receba 5 [coin].",
         "chinese": "+[bonusdamage][attack]，+[bonushp][health]，'[harvest]：获得 5[coin]。'"
       },
       "trigger_upgrades": [

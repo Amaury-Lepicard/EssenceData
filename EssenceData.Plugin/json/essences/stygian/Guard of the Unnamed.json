@@ -11,10 +11,10 @@
       "id": "MonsterRuneboundGuardianSynthesis",
       "descriptions": {
         "english": "+[bonushp][health] and '[incant]: [armor] 2.'",
-        "french": "+[bonushp][health] et '<b>Incantation</b> : <b>Armure</b> 2.'",
-        "german": "+[bonushp][health] und „<b>Verzauberung</b>: 2 <b>Rüstung</b>.“",
-        "russian": "+[bonushp][health] и «<b>Мантра</b>: 2 <b>брони</b>».",
-        "portuguese": "+[bonushp] de [health] e <b>Entoar</b>: <b>Armadura</b> 2.",
+        "french": "+[bonushp][health] et '[incant]: [armor] 2.'",
+        "german": "+[bonushp][health] und „[incant]: 2 [armor].“",
+        "russian": "+[bonushp][health] и «[incant]: 2 [armor]».",
+        "portuguese": "+[bonushp] de [health] e [incant]: [armor] 2.",
         "chinese": "+[bonushp][health]，'[incant]：[armor] 2。'"
       },
       "trigger_upgrades": [
@@ -44,9 +44,9 @@
       "id": "MonsterRuneboundGuardianSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Gain [armor] [effect0.status0.power].",
-        "french": "Octroie <b>Armure</b> [effect0.status0.power].",
-        "german": "Erhalte [effect0.status0.power] <b>Rüstung</b>.",
-        "russian": "Дает [effect0.status0.power] <b>брони</b>.",
+        "french": "Octroie [armor] [effect0.status0.power].",
+        "german": "Erhalte [effect0.status0.power] [armor].",
+        "russian": "Дает [effect0.status0.power] [armor].",
         "portuguese": "Receba [effect0.status0.power] de [armor].",
         "chinese": "获得[armor] [effect0.status0.power]。"
       },

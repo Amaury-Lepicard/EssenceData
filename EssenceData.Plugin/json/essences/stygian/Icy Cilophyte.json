@@ -10,12 +10,12 @@
     {
       "id": "MonsterColdstrikeSirenSynthesis",
       "descriptions": {
-        "english": "+[bonushp][health] and '<b>Action</b>: Apply [spellweakness] 1 to enemy units.'",
-        "french": "+[bonushp][health] et '<b>Action</b> : Inflige <b>Faiblesse magique</b> 1 aux unités ennemies.'",
-        "german": "+[bonushp][health] und „<b>Aktion</b>: Wende 1 <nobr><b>Zauberanfälligkeit</b></nobr> auf gegnerische Einheiten an.“",
-        "russian": "+[bonushp][health] и «<b>Действие</b>: накладывает на вражеских бойцов 1 <nobr><b>уязвимости к чарам</b></nobr>».",
-        "portuguese": "+[bonushp] de [health] e <b>Ação</b>: aplica <b>Fraqueza à Magia</b> 1 às unidades inimigas.",
-        "chinese": "+[bonushp][health]，'<b>行动</b>：对所有敌方单位施加[spellweakness] 1。'"
+        "english": "+[bonushp][health] and '[action]: Apply [spellweakness] 1 to enemy units.'",
+        "french": "+[bonushp][health] et '[action]: Inflige [spellweakness] 1 aux unités ennemies.'",
+        "german": "+[bonushp][health] und „[action]: Wende 1 <nobr>[spellweakness]</nobr> auf gegnerische Einheiten an.“",
+        "russian": "+[bonushp][health] и «[action]: накладывает на вражеских бойцов 1 <nobr>[spellweakness]</nobr>».",
+        "portuguese": "+[bonushp] de [health] e [action]: aplica [spellweakness] 1 às unidades inimigas.",
+        "chinese": "+[bonushp][health]，'[action]：对所有敌方单位施加[spellweakness] 1。'"
       },
       "trigger_upgrades": [
         "@MonsterColdstrikeSirenSynthesis.triggerUpgrades0"
@@ -44,10 +44,10 @@
       "id": "MonsterColdstrikeSirenSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Apply [spellweakness] [effect0.status0.power] to enemy units.",
-        "french": "Inflige <nobr><b>Faiblesse magique</b></nobr> [effect0.status0.power] aux unités ennemies.",
-        "german": "Wende [effect0.status0.power] <b>Zauberanfälligkeit</b> auf gegnerische Einheiten an.",
-        "russian": "Накладывает на вражеских бойцов [effect0.status0.power] <b>уязвимости к чарам</b>.",
-        "portuguese": "Aplica<nobr><b>Fraqueza à Magia</b></nobr> [effect0.status0.power] às unidades inimigas.",
+        "french": "Inflige <nobr>[spellweakness]</nobr> [effect0.status0.power] aux unités ennemies.",
+        "german": "Wende [effect0.status0.power] [spellweakness] auf gegnerische Einheiten an.",
+        "russian": "Накладывает на вражеских бойцов [effect0.status0.power] [spellweakness].",
+        "portuguese": "Aplica<nobr>[spellweakness]</nobr> [effect0.status0.power] às unidades inimigas.",
         "chinese": "对所有敌方单位施加 [spellweakness] [effect0.status0.power]。"
       },
       "trigger": "on_turn_begin",

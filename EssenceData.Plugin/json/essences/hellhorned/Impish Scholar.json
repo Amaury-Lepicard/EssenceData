@@ -11,10 +11,10 @@
       "id": "MonsterEnlightenedInferySynthesis",
       "descriptions": {
         "english": "[summon]: Return a random consumed spell to your hand.",
-        "french": "<b>Invocation</b> : Renvoie un sort détruit aléatoire dans votre main.",
-        "german": "<b>Rufen</b>: Nimm einen zufälligen verbrauchten Zauber wieder auf die Hand.",
-        "russian": "<b>Призыв</b>: возвращает в вашу руку случайные поглощенные чары.",
-        "portuguese": "<b>Invocar</b>: retorna um feitiço consumido à sua mão.",
+        "french": "[summon]: Renvoie un sort détruit aléatoire dans votre main.",
+        "german": "[summon]: Nimm einen zufälligen verbrauchten Zauber wieder auf die Hand.",
+        "russian": "[summon]: возвращает в вашу руку случайные поглощенные чары.",
+        "portuguese": "[summon]: retorna um feitiço consumido à sua mão.",
         "chinese": "[summon]：随机将一张被消耗的法术返回到你的手牌。"
       },
       "trigger_upgrades": [

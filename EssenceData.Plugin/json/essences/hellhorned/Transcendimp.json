@@ -11,10 +11,10 @@
       "id": "TranscendimpSynthesis",
       "descriptions": {
         "english": "[endless].",
-        "french": "<b>Infinité</b>",
-        "german": "<b>Endlos</b>.",
-        "russian": "<b>Бесконечность</b>.",
-        "portuguese": "<b>Perpétuo</b>.",
+        "french": "[endless].",
+        "german": "[endless].",
+        "russian": "[endless].",
+        "portuguese": "[endless].",
         "chinese": "[endless]。"
       },
       "status_effect_upgrades": [

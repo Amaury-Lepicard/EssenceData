@@ -11,10 +11,10 @@
       "id": "MonsterEnlightenedSirenSynthesis",
       "descriptions": {
         "english": "+[bonusdamage][attack] and '[incant]: Gain [rage] 1.'",
-        "french": "+[bonusdamage][attack] et '<b>Incantation</b> : Octroie <b>Rage</b> 1.'",
-        "german": "+[bonusdamage][attack] und „<b>Verzauberung</b>: Erhalte 1 <b>Wut</b>.“",
-        "russian": "+[bonusdamage][attack] и «<b>Мантра</b>: дает 1 <b>ярости</b>».",
-        "portuguese": "+[bonusdamage] de [attack] e <b>Entoar</b>: receba <b>Fúria</b> 1.",
+        "french": "+[bonusdamage][attack] et '[incant]: Octroie [rage] 1.'",
+        "german": "+[bonusdamage][attack] und „[incant]: Erhalte 1 [rage].“",
+        "russian": "+[bonusdamage][attack] и «[incant]: дает 1 [rage]».",
+        "portuguese": "+[bonusdamage] de [attack] e [incant]: receba [rage] 1.",
         "chinese": "+[bonusdamage][attack]，'[incant]：获得[rage] 1。'"
       },
       "trigger_upgrades": [
@@ -43,10 +43,10 @@
       "id": "MonsterEnlightenedSirenSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Gain [rage] [effect0.status0.power].",
-        "french": "Octroie <b>Rage</b> [effect0.status0.power].",
-        "german": "Erhalte [effect0.status0.power] <b>Wut</b>.",
-        "russian": "Дает [effect0.status0.power] <b>ярости</b>.",
-        "portuguese": "Receba <b>Fúria</b> [effect0.status0.power].",
+        "french": "Octroie [rage] [effect0.status0.power].",
+        "german": "Erhalte [effect0.status0.power] [rage].",
+        "russian": "Дает [effect0.status0.power] [rage].",
+        "portuguese": "Receba [rage] [effect0.status0.power].",
         "chinese": "获得[rage] [effect0.status0.power]。"
       },
       "trigger": "card_spell_played",

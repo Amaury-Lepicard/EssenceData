@@ -11,10 +11,10 @@
       "id": "VinemotherSynthesis",
       "descriptions": {
         "english": "+[bonushp][health] and '[summon]: Add 3 <b>Sting</b> spells to your hand.'",
-        "french": "+[bonushp][health] et '<b>Invocation</b> : Ajoute 3 sorts <b>Piqûre</b> à votre main.'",
-        "german": "+[bonushp][health] und „<b>Rufen</b>: Nimm 3 <b>Stachel</b>-Zauber auf die Hand.“",
-        "russian": "+[bonushp][health] и «<b>Призыв</b>: добавляет в руку три заклинания <b>\"Укол\"</b>».",
-        "portuguese": "+[bonushp] de [health] e <b>Invocar</b>: adiciona 3 feitiços <b>Ferroada</b> à sua mão.",
+        "french": "+[bonushp][health] et '[summon]: Ajoute 3 sorts <b>Piqûre</b> à votre main.'",
+        "german": "+[bonushp][health] und „[summon]: Nimm 3 <b>Stachel</b>-Zauber auf die Hand.“",
+        "russian": "+[bonushp][health] и «[summon]: добавляет в руку три заклинания <b>\"Укол\"</b>».",
+        "portuguese": "+[bonushp] de [health] e [summon]: adiciona 3 feitiços <b>Ferroada</b> à sua mão.",
         "chinese": "+[bonushp][health]，'[summon]：将 3 张<b>蛰刺</b> 法术加入你的手牌。'"
       },
       "trigger_upgrades": [

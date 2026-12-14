@@ -11,10 +11,10 @@
       "id": "MonsterDevourerSynthesis",
       "descriptions": {
         "english": "When you summon a [snack] unit on this floor, create a copy.",
-        "french": "Lorsque vous invoquez un <b>sous-bistre</b> à ce niveau, crée une copie.",
-        "german": "Erzeuge eine Kopie, wenn du auf dieser Ebene eine <b>Nugget</b>-Einheit rufst.",
-        "russian": "Призвав на этот этаж <b>заморыша</b>, создайте его копию.",
-        "portuguese": "Ao invocar um <b>Lancho</b> neste andar, crie uma cópia dele.",
+        "french": "Lorsque vous invoquez un [snack] à ce niveau, crée une copie.",
+        "german": "Erzeuge eine Kopie, wenn du auf dieser Ebene eine [snack]-Einheit rufst.",
+        "russian": "Призвав на этот этаж [snack], создайте его копию.",
+        "portuguese": "Ao invocar um [snack] neste andar, crie uma cópia dele.",
         "chinese": "当你在本层召唤一个[snack]单位时，可产生一个复制品。"
       },
       "room_modifier_upgrades": [
@@ -29,10 +29,10 @@
       "id": "MonsterDevourerSynthesis.roomModifierUpgrades0",
       "descriptions": {
         "english": "When you summon a [snack] unit on this floor, create a copy.",
-        "french": "Lorsque vous invoquez un <b>sous-bistre</b> à ce niveau, crée une copie.",
-        "german": "Erzeuge eine Kopie, wenn du auf dieser Ebene eine <b>Nugget</b>-Einheit rufst.",
-        "russian": "Призвав на этот этаж <b>заморыша</b>, создайте его копию.",
-        "portuguese": "Ao invocar um <b>Lancho</b> neste andar, crie uma cópia dele.",
+        "french": "Lorsque vous invoquez un [snack] à ce niveau, crée une copie.",
+        "german": "Erzeuge eine Kopie, wenn du auf dieser Ebene eine [snack]-Einheit rufst.",
+        "russian": "Призвав на этот этаж [snack], создайте его копию.",
+        "portuguese": "Ao invocar um [snack] neste andar, crie uma cópia dele.",
         "chinese": "当你在本层召唤一个[snack]单位时，可产生一个复制品。"
       },
       "name": "RoomStateSpawnUnitOnUnitSpawnModifier",

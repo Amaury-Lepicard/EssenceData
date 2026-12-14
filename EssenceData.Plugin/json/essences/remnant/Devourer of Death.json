@@ -11,10 +11,10 @@
       "id": "MonsterDeathEaterSynthesis",
       "descriptions": {
         "english": "[extinguish]: Deal 15 damage to enemy units.",
-        "french": "<b>Extinction</b> : Inflige 15 dégâts aux unités ennemies.",
-        "german": "<b>Erlöschen</b>: Füge gegnerischen Einheiten 15 Schaden zu.",
-        "russian": "<b>Угасание</b>: наносит 15 урона вражеским бойцам.",
-        "portuguese": "<b>Extinguir</b>: causa 15 de dano às unidades inimigas.",
+        "french": "[extinguish]: Inflige 15 dégâts aux unités ennemies.",
+        "german": "[extinguish]: Füge gegnerischen Einheiten 15 Schaden zu.",
+        "russian": "[extinguish]: наносит 15 урона вражеским бойцам.",
+        "portuguese": "[extinguish]: causa 15 de dano às unidades inimigas.",
         "chinese": "[extinguish]：对所有敌方单位造成 15 点伤害。"
       },
       "trigger_upgrades": [

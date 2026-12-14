@@ -11,10 +11,10 @@
       "id": "MonsterCombatativeSirenSynthesis",
       "descriptions": {
         "english": "+[bonusdamage][attack] and '[incant]: +1[attack] and +1[health].'",
-        "french": "+[bonusdamage][attack] et '<b>Incantation</b> : +1[attack] et +1[health].'",
-        "german": "+[bonusdamage][attack] und „<b>Verzauberung</b>: +1[attack] und +1[health].“",
-        "russian": "+[bonusdamage][attack] и «<b>Мантра</b>: +1[attack] и +1[health]».",
-        "portuguese": "+[bonusdamage] de [attack] e <b>Entoar</b>: +1 de [attack] e +1 de [health].",
+        "french": "+[bonusdamage][attack] et '[incant]: +1[attack] et +1[health].'",
+        "german": "+[bonusdamage][attack] und „[incant]: +1[attack] und +1[health].“",
+        "russian": "+[bonusdamage][attack] и «[incant]: +1[attack] и +1[health]».",
+        "portuguese": "+[bonusdamage] de [attack] e [incant]: +1 de [attack] e +1 de [health].",
         "chinese": "+[bonusdamage][attack]，'[incant]：+1[attack]，+1[health]。'"
       },
       "trigger_upgrades": [

@@ -11,10 +11,10 @@
       "id": "LadyOfTheHouseSynthesis",
       "descriptions": {
         "english": "+[bonusdamage][attack], +[bonushp][health], and [burnout] 3.",
-        "french": "+[bonusdamage][attack], +[bonushp][health] et <b>Consumation</b> 3.",
-        "german": "+[bonusdamage][attack], +[bonushp][health] und 3 <b>Ausbrennen</b>.",
-        "russian": "+[bonusdamage][attack], +[bonushp][health] и три <b>выгорания</b>.",
-        "portuguese": "F+[bonusdamage] de [attack], +[bonushp] de [health] e <b>Derretimento</b> 3.",
+        "french": "+[bonusdamage][attack], +[bonushp][health] et [burnout] 3.",
+        "german": "+[bonusdamage][attack], +[bonushp][health] und 3 [burnout].",
+        "russian": "+[bonusdamage][attack], +[bonushp][health] и три [burnout].",
+        "portuguese": "F+[bonusdamage] de [attack], +[bonushp] de [health] e [burnout] 3.",
         "chinese": "+[bonusdamage][attack]，+[bonushp][health]，[burnout] 3。"
       },
       "status_effect_upgrades": [

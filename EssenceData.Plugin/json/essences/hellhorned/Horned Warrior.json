@@ -11,10 +11,10 @@
       "id": "BasicDemonSynthesis",
       "descriptions": {
         "english": "[multistrike] 1 and [fragile].",
-        "french": "[multistrike] 1 et <b>Fragilité</b>.",
-        "german": "1 [multistrike] und <b>Fragil</b>.",
-        "russian": "<b>Мультиудар</b> и <b>хрупкость</b>.",
-        "portuguese": "[multistrike] 1 e <b>Frágil</b>.",
+        "french": "[multistrike] 1 et [fragile].",
+        "german": "1 [multistrike] und [fragile].",
+        "russian": "[multistrike] и [fragile].",
+        "portuguese": "[multistrike] 1 e [fragile].",
         "chinese": "[multistrike] 1，[fragile]。"
       },
       "status_effect_upgrades": [

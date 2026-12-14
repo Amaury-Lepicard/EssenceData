@@ -11,10 +11,10 @@
       "id": "WelderHelperSynthesis",
       "descriptions": {
         "english": "[armor] 10 and '[summon]: Apply [armor] 10 to friendly units.'",
-        "french": "<b>Armure</b> 10 et '<b>Invocation</b> : Confère <b>Armure</b> 10 aux unités alliées.'",
-        "german": "10 <b>Rüstung</b> und „<b>Rufen</b>: Wende 10 <b>Rüstung</b> auf verbündete Einheiten an.“",
-        "russian": "10 <b>брони</b> и «<b>Призыв</b>: дает союзникам 10 <b>брони</b>».",
-        "portuguese": "<b>Armadura</b>10 e <b>Invocar</b>: concede <b>Armadura</b> 10 às unidades aliadas.",
+        "french": "[armor] 10 et '[summon]: Confère [armor] 10 aux unités alliées.'",
+        "german": "10 [armor] und „[summon]: Wende 10 [armor] auf verbündete Einheiten an.“",
+        "russian": "10 [armor] и «[summon]: дает союзникам 10 [armor]».",
+        "portuguese": "[armor]10 e [summon]: concede [armor] 10 às unidades aliadas.",
         "chinese": "[armor] 10，'[summon]：使所有友方单位获得[armor] 10。'"
       },
       "status_effect_upgrades": [
@@ -49,10 +49,10 @@
       "id": "WelderHelperSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Apply [armor] [effect0.status0.power] to friendly units.",
-        "french": "Confère <b>Armure</b> [effect0.status0.power] aux unités alliées.",
-        "german": "Wende [effect0.status0.power] <b>Rüstung</b> auf verbündete Einheiten an.",
-        "russian": "Дает союзникам [effect0.status0.power] <b>брони</b>.",
-        "portuguese": "Concede <b>Armadura</b> [effect0.status0.power] às unidades aliadas.",
+        "french": "Confère [armor] [effect0.status0.power] aux unités alliées.",
+        "german": "Wende [effect0.status0.power] [armor] auf verbündete Einheiten an.",
+        "russian": "Дает союзникам [effect0.status0.power] [armor].",
+        "portuguese": "Concede [armor] [effect0.status0.power] às unidades aliadas.",
         "chinese": "所有友方单位获得[armor] [effect0.status0.power]。"
       },
       "trigger": "on_spawn",

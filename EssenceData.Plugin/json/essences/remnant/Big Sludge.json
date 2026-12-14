@@ -11,10 +11,10 @@
       "id": "MonsterMonstrositySynthesis",
       "descriptions": {
         "english": "+[bonussize][size] and '[harvest]: Gain [rage] 5.'",
-        "french": "+[bonussize][size] et '<b>Récolte</b> : Octroie <b>Rage</b> 5.'",
-        "german": "+[bonussize][size] und „<b>Ernte</b>: Erhalte 5 <b>Wut</b>.“",
-        "russian": "+[bonussize][size] и «<b>Урожай</b>: дает 5 <b>ярости</b>».",
-        "portuguese": "+[bonussize] de [size] e <b>Colheita</b>: receba <b>Fúria</b> 5.",
+        "french": "+[bonussize][size] et '[harvest]: Octroie [rage] 5.'",
+        "german": "+[bonussize][size] und „[harvest]: Erhalte 5 [rage].“",
+        "russian": "+[bonussize][size] и «[harvest]: дает 5 [rage]».",
+        "portuguese": "+[bonussize] de [size] e [harvest]: receba [rage] 5.",
         "chinese": "+[bonussize][size]，'[harvest]：获得[rage] 5。'"
       },
       "trigger_upgrades": [
@@ -43,10 +43,10 @@
       "id": "MonsterMonstrositySynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Gain [rage] 5.",
-        "french": "Octroie <b>Rage</b> 5.",
-        "german": "Erhalte 5 <b>Wut</b>.",
-        "russian": "Дает 5 <b>ярости</b>.",
-        "portuguese": "Receba <b>Fúria</b> 5.",
+        "french": "Octroie [rage] 5.",
+        "german": "Erhalte 5 [rage].",
+        "russian": "Дает 5 [rage].",
+        "portuguese": "Receba [rage] 5.",
         "chinese": "获得[rage] 5。"
       },
       "trigger": "on_any_unit_death_on_floor",

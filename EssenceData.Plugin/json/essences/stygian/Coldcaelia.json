@@ -11,10 +11,10 @@
       "id": "MonsterColdstingSirenSynthesis",
       "descriptions": {
         "english": "+[bonushp][health] and '[strike]: Apply [frostbite] 3 to the attacked unit.'",
-        "french": "+[bonushp][health] et <b>Frappe</b> : inflige <b>Gelure</b> 3 à l'unité attaquée.",
-        "german": "+[bonushp][health] und „<b>Angriff</b>: Wende 3 <b>Frostschaden</b> auf die angegriffene Einheit an.“",
-        "russian": "+[bonushp][health] и «<b>Выпад</b>: накладывает 3 <b>обморожения</b> на атакованного бойца».",
-        "portuguese": "+[bonushp] de [health] e <b>Golpe</b>: aplica <b>Friagem</b> 3 à unidade atacada.'",
+        "french": "+[bonushp][health] et <b>Frappe</b> : inflige [frostbite] 3 à l'unité attaquée.",
+        "german": "+[bonushp][health] und „[strike]: Wende 3 [frostbite] auf die angegriffene Einheit an.“",
+        "russian": "+[bonushp][health] и «[strike]: накладывает 3 [frostbite] на атакованного бойца».",
+        "portuguese": "+[bonushp] de [health] e <b>Golpe</b>: aplica [frostbite] 3 à unidade atacada.'",
         "chinese": "+[bonushp][health]，'[strike]：对被攻击的单位施加[frostbite] 3。"
       },
       "trigger_upgrades": [
@@ -44,10 +44,10 @@
       "id": "MonsterColdstingSirenSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Apply [frostbite] [effect0.status0.power] to the attacked unit.",
-        "french": "Inflige <b>Gelure</b> [effect0.status0.power] à l'unité attaquée.",
-        "german": "Wende [effect0.status0.power] <b>Frostschaden</b> auf die angegriffene Einheit an.",
-        "russian": "Накладывает [effect0.status0.power] <b>обморожения</b> на атакованного бойца.",
-        "portuguese": "Aplica <b>Friagem</b> [effect0.status0.power] à unidade atacada.",
+        "french": "Inflige [frostbite] [effect0.status0.power] à l'unité attaquée.",
+        "german": "Wende [effect0.status0.power] [frostbite] auf die angegriffene Einheit an.",
+        "russian": "Накладывает [effect0.status0.power] [frostbite] на атакованного бойца.",
+        "portuguese": "Aplica [frostbite] [effect0.status0.power] à unidade atacada.",
         "chinese": "对被攻击的单位施加[frostbite] [effect0.status0.power]。"
       },
       "trigger": "on_attacking",

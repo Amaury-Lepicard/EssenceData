@@ -11,10 +11,10 @@
       "id": "RailbeaterSynthesis",
       "descriptions": {
         "english": "[armor] 30.",
-        "french": "<b>Armure</b> 30.",
-        "german": "30 <b>Rüstung</b>.",
-        "russian": "30 <b>брони</b>.",
-        "portuguese": "<b>Armadura</b> 30.",
+        "french": "[armor] 30.",
+        "german": "30 [armor].",
+        "russian": "30 [armor].",
+        "portuguese": "[armor] 30.",
         "chinese": "[armor] 30。"
       },
       "status_effect_upgrades": [

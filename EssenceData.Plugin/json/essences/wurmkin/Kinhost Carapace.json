@@ -11,10 +11,10 @@
       "id": "MonsterKinhostCarapaceSynthesis",
       "descriptions": {
         "english": "[summon]: +1[bonusdamage][attack] and +1[bonushp][health].",
-        "french": "<b>Invocation</b> : +1[bonusdamage][attack] et +1[bonushp][health].",
-        "german": "<b>Rufen</b>: +1[bonusdamage][attack] und +1[bonushp][health].",
-        "russian": "<b>Призыв</b>: +1[bonusdamage][attack] и +1[bonushp][health].",
-        "portuguese": "<b>Invocar</b>: +1[bonusdamage] de [attack] e +1[bonushp] de [health].",
+        "french": "[summon]: +1[bonusdamage][attack] et +1[bonushp][health].",
+        "german": "[summon]: +1[bonusdamage][attack] und +1[bonushp][health].",
+        "russian": "[summon]: +1[bonusdamage][attack] и +1[bonushp][health].",
+        "portuguese": "[summon]: +1[bonusdamage] de [attack] e +1[bonushp] de [health].",
         "chinese": "[summon]：+1[bonusdamage][attack]，+1[bonushp][health]。"
       },
       "trigger_upgrades": [

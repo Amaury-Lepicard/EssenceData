@@ -11,10 +11,10 @@
       "id": "LadyOfTheReformedSynthesis",
       "descriptions": {
         "english": "+[bonushp][health] and '[summon]: Apply [burnout] 3 to friendly units.'",
-        "french": "+[bonushp][health] et '<b>Invocation</b> : Confère <b>Consumation</b> 3 aux unités alliées.'",
-        "german": "+[bonushp][health] und „<b>Rufen</b>: Wende 3 <b>Ausbrennen</b> auf verbündete Einheiten an.“",
-        "russian": "+[bonushp][health] и «<b>Призыв</b>: дает союзникам три <b>выгорания</b>».",
-        "portuguese": "+[bonushp] de [health] e <b>Invocar</b>: concede <b>Derretimento</b> 3 às unidades aliadas.",
+        "french": "+[bonushp][health] et '[summon]: Confère [burnout] 3 aux unités alliées.'",
+        "german": "+[bonushp][health] und „[summon]: Wende 3 [burnout] auf verbündete Einheiten an.“",
+        "russian": "+[bonushp][health] и «[summon]: дает союзникам 3 [burnout]».",
+        "portuguese": "+[bonushp] de [health] e [summon]: concede [burnout] 3 às unidades aliadas.",
         "chinese": "+[bonushp][health]，'[summon]：所有友方单位获得[burnout] 3。'"
       },
       "trigger_upgrades": [
@@ -44,10 +44,10 @@
       "id": "LadyOfTheReformedSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Apply [burnout] 3 to friendly units.",
-        "french": "Confère <b>Consumation</b> 3 aux unités alliées.",
-        "german": "Wende 3 <b>Ausbrennen</b> auf verbündete Einheiten an.",
-        "russian": "Дает союзникам 3 <b>выгорания</b>.",
-        "portuguese": "Concede <b>Derretimento</b> 3 às unidades aliadas.",
+        "french": "Confère [burnout] 3 aux unités alliées.",
+        "german": "Wende 3 [burnout] auf verbündete Einheiten an.",
+        "russian": "Дает союзникам 3 [burnout].",
+        "portuguese": "Concede [burnout] 3 às unidades aliadas.",
         "chinese": "所有友方单位获得[burnout] 3。"
       },
       "trigger": "on_spawn",

@@ -11,10 +11,10 @@
       "id": "MonsterGluttonSynthesis",
       "descriptions": {
         "english": "+[bonushp][health] and '[feed]: Restore 10 health.'",
-        "french": "+[bonushp][health] et '<b>Gavage</b> : Restaure 10 PV.'",
-        "german": "+[bonushp][health] und „<b>Sättigung</b>: Stelle 10 Gesundheit wieder her.“",
-        "russian": "+[bonushp][health] и «<b>Обжорство</b>: восстанавливает 10 здоровья».",
-        "portuguese": "+[bonushp] de [health] e <b>Traçar</b>: restaura 10 de vida.",
+        "french": "+[bonushp][health] et '[feed]: Restaure 10 PV.'",
+        "german": "+[bonushp][health] und „[feed]: Stelle 10 Gesundheit wieder her.“",
+        "russian": "+[bonushp][health] и «[feed]: восстанавливает 10 здоровья».",
+        "portuguese": "+[bonushp] de [health] e [feed]: restaura 10 de vida.",
         "chinese": "+[bonushp][health]，'[feed]：恢复 10 点生命值。'"
       },
       "trigger_upgrades": [

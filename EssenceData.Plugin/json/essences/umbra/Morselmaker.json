@@ -11,10 +11,10 @@
       "id": "MonsterGorgerSynthesis",
       "descriptions": {
         "english": "+[bonushp][health] and '[resolve]: +6[attack] and +6[health].'",
-        "french": "+[bonushp][health] et '<b>Résolution</b> : +6[attack] et +6[health].'",
-        "german": "+[bonushp][health] und „<b>Verrechnen</b>: +6[attack] und +6[health].“",
-        "russian": "+[bonushp][health] и «<b>Решимость</b>: +6[attack] и +6[health]».",
-        "portuguese": "+[bonushp] de [health] e <b>Resolução</b>: +6 de [attack] e +6 de [health].",
+        "french": "+[bonushp][health] et '[resolve]: +6[attack] et +6[health].'",
+        "german": "+[bonushp][health] und „[resolve]: +6[attack] und +6[health].“",
+        "russian": "+[bonushp][health] и «[resolve]: +6[attack] и +6[health]».",
+        "portuguese": "+[bonushp] de [health] e [resolve]: +6 de [attack] e +6 de [health].",
         "chinese": "+[bonushp][health]，'[resolve]：+6[attack]，+6[health]。'"
       },
       "trigger_upgrades": [

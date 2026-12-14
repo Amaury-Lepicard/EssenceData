@@ -11,10 +11,10 @@
       "id": "AlphaFiendSynthesis",
       "descriptions": {
         "english": "+[bonussize][size] and '[strike]: +5[attack].'",
-        "french": "+[bonussize][size] et '<b>Frappe</b> : +5[attack].'",
-        "german": "+[bonussize][size] und „<b>Angriff</b>: +5[attack].“",
-        "russian": "+[bonussize][size] и «<b>Выпад</b>: +5[attack]».",
-        "portuguese": "+[bonussize] de [size] e <b> Golpe</b>: +5 de [attack].",
+        "french": "+[bonussize][size] et '[strike]: +5[attack].'",
+        "german": "+[bonussize][size] und „[strike]: +5[attack].“",
+        "russian": "+[bonussize][size] и «[strike]: +5[attack]».",
+        "portuguese": "+[bonussize] de [size] e [strike]: +5 de [attack].",
         "chinese": "+[bonussize][size]，'[strike]： +5[attack]。'"
       },
       "trigger_upgrades": [

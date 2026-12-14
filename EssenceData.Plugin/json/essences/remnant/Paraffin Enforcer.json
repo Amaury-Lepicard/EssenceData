@@ -11,10 +11,10 @@
       "id": "ParafinEnforcerSynthesis",
       "descriptions": {
         "english": "[burnout] 2 and '[strike]: Apply [rage] 3 to friendly [burnout] units.'",
-        "french": "<b>Consumation</b> 2 et '<b>Frappe</b> : Confère <b>Rage</b> 3 aux unités alliées avec <b>Consumation</b>.'",
-        "german": "2 <b>Ausbrennen</b> und „<b>Angriff</b>: Wende 3 <b>Wut</b> auf verbündete <b>Ausbrennen</b>-Einheiten an.“",
-        "russian": "Два <b>выгорания</b> и «<b>Выпад</b>: накладывает на союзников с <b>выгоранием</b> три <b>ярости</b>».",
-        "portuguese": "<b>Derretimento</b> 2 e <b> Golpe</b>: concede <b>Fúria</b> 3 às unidades aliadas com <b>Derretimento</b>.",
+        "french": "[burnout] 2 et '[strike]: Confère [rage] 3 aux unités alliées avec [burnout].'",
+        "german": "2 [burnout] und „[strike]: Wende 3 [rage] auf verbündete [burnout]-Einheiten an.“",
+        "russian": "Два [burnout] и «[strike]: накладывает на союзников с [burnout] три [rage]».",
+        "portuguese": "[burnout] 2 e [strike]: concede [rage] 3 às unidades aliadas com [burnout].",
         "chinese": "[burnout] 2，'[strike]：友方[burnout]单位获得[rage] 3。'"
       },
       "status_effect_upgrades": [
@@ -52,10 +52,10 @@
       "id": "ParafinEnforcerSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Apply [rage] [effect0.status0.power] to friendly [burnout] units.",
-        "french": "Confère <b>Rage</b> [effect0.status0.power] aux unités alliées avec <b>Consumation</b>.",
-        "german": "Wende [effect0.status0.power] <b>Wut</b> auf verbündete <b>Ausbrennen</b>-Einheiten an.",
-        "russian": "Накладывает [effect0.status0.power] <b>ярости</b> на союзников с <b>выгоранием</b>.",
-        "portuguese": "Concede [effect0.status0.power] de <b>Fúria</b> às unidades aliadas com <b>Derretimento</b>.",
+        "french": "Confère [rage] [effect0.status0.power] aux unités alliées avec [burnout].",
+        "german": "Wende [effect0.status0.power] [rage] auf verbündete [burnout]-Einheiten an.",
+        "russian": "Накладывает [effect0.status0.power] [rage] на союзников с [burnout].",
+        "portuguese": "Concede [effect0.status0.power] de [rage] às unidades aliadas com [burnout].",
         "chinese": "友方[burnout]单位获得[rage] [effect0.status0.power]。"
       },
       "trigger": "on_attacking",

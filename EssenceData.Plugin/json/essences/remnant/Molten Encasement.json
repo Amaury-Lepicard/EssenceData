@@ -11,10 +11,10 @@
       "id": "MoltenEncasementSynthesis",
       "descriptions": {
         "english": "[extinguish]: Apply [stealth] 2 to friendly units.",
-        "french": "<b>Extinction</b> : Confère <b>Dissimulation</b> 2 aux unités alliées.",
-        "german": "<b>Erlöschen</b>: Wende 2 <b>Tarnung</b> auf verbündete Einheiten an.",
-        "russian": "<b>Угасание</b>: дает двум союзникам <b>незаметность</b>.",
-        "portuguese": "<b>Extinguir</b>: concede <b>Furtividade</b> 2 às unidades aliadas.",
+        "french": "[extinguish]: Confère [stealth] 2 aux unités alliées.",
+        "german": "[extinguish]: Wende 2 [stealth] auf verbündete Einheiten an.",
+        "russian": "[extinguish]: дает 2 [stealth].",
+        "portuguese": "[extinguish]: concede [stealth] 2 às unidades aliadas.",
         "chinese": "[extinguish]：使所有友方单位获得[stealth] 2。"
       },
       "trigger_upgrades": [
@@ -43,10 +43,10 @@
       "id": "MoltenEncasementSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Apply [stealth] [effect0.status0.power] to friendly units.",
-        "french": "Confère <b>Dissimulation</b> [effect0.status0.power] aux unités alliées.",
-        "german": "Wende [effect0.status0.power] <b>Tarnung</b> auf verbündete Einheiten an.",
-        "russian": "Дает союзным бойцам [effect0.status0.power] <b>незаметность</b>.",
-        "portuguese": "Concede <b>Furtividade</b> [effect0.status0.power] às unidades aliadas.",
+        "french": "Confère [stealth] [effect0.status0.power] aux unités alliées.",
+        "german": "Wende [effect0.status0.power] [stealth] auf verbündete Einheiten an.",
+        "russian": "Дает союзным бойцам [effect0.status0.power] [stealth].",
+        "portuguese": "Concede [stealth] [effect0.status0.power] às unidades aliadas.",
         "chinese": "所有友方单位获得[stealth] [effect0.status0.power]。"
       },
       "trigger": "on_death",

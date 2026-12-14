@@ -11,10 +11,10 @@
       "id": "AlloyedConstructSynthesis",
       "descriptions": {
         "english": "[inert], [multistrike] 1, and '[feed]: Gain [spark] 1.'",
-        "french": "<b>Inerte</b>, [multistrike] 1 et '<b>Gavage</b> : Octroie <b>Combustible</b> 1.'",
-        "german": "<b>Inaktiv</b>, 1 [multistrike] und „<b>Sättigung</b>: Erhalte 1 <b>Brennstoff</b>.“",
-        "russian": "<b>Инертность</b>, [multistrike] и «<b>Обжорство</b>: дает 1 <b>топливо</b>».",
-        "portuguese": "<b>Inerte</b>, [multistrike] 1 e <b>Traçar</b>: receba <b>Combustível</b> 1.",
+        "french": "[inert], [multistrike] 1 et '[feed]: Octroie [spark] 1.'",
+        "german": "[inert], 1 [multistrike] und „[feed]: Erhalte 1 [spark].“",
+        "russian": "[inert], [multistrike] и «[feed]: дает 1 [spark]».",
+        "portuguese": "[inert], [multistrike] 1 e [feed]: receba [spark] 1.",
         "chinese": "[inert]，[multistrike] 1，'[feed]：获得[spark] 1。'"
       },
       "status_effect_upgrades": [

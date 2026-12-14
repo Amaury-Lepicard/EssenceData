@@ -11,10 +11,10 @@
       "id": "MonsterGlugsiderSynthesis",
       "descriptions": {
         "english": "+[bonushp][health], +[bonussize][size], and '[revenge]: Apply [corruptpoison] 5 to the attacking unit.'",
-        "french": "+[bonushp][health], +[bonussize][size] et '<b>Vengeance</b> : Inflige <b>Fauchage</b> 5 à l'unité qui attaque.'",
-        "german": "+[bonushp][health], +[bonussize][size] und „<b>Rache</b>: Wende 5 <b>Schnitter</b> auf die angreifende Einheit an.“",
-        "russian": "+[bonushp][health], +[bonussize][size] и «<b>Месть</b>: накладывает на атакующего бойца 5 зарядов <b>жнеца</b>».",
-        "portuguese": "+[bonushp] de [health], +[bonussize] de [size] e <b>Vingança</b>: aplica <b>Ceifar</b> 5 à unidade atacante.",
+        "french": "+[bonushp][health], +[bonussize][size] et '<b>Vengeance</b> : Inflige [corruptpoison] 5 à l'unité qui attaque.'",
+        "german": "+[bonushp][health], +[bonussize][size] und „[revenge]: Wende 5 [corruptpoison] auf die angreifende Einheit an.“",
+        "russian": "+[bonushp][health], +[bonussize][size] и «[revenge]: накладывает на атакующего бойца 5 зарядов [corruptpoison]».",
+        "portuguese": "+[bonushp] de [health], +[bonussize] de [size] e [revenge]: aplica [corruptpoison] 5 à unidade atacante.",
         "chinese": "+[bonushp][health]，+[bonussize][size]，'[revenge]：对发起攻击的单位施加[corruptpoison] 5。'"
       },
       "trigger_upgrades": [
@@ -45,10 +45,10 @@
       "id": "MonsterGlugsiderSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Apply [corruptpoison] 5 to the attacking unit.",
-        "french": "Inflige <b>Fauchage</b> 5 à l'unité qui attaque.",
-        "german": "Wende 5 <b>Schnitter</b> auf die angreifende Einheit an.",
-        "russian": "Накладывает на атакующего бойца 5 <b>жнеца</b>.",
-        "portuguese": "Aplica <b>Ceifar</b> 5 à unidade atacante.",
+        "french": "Inflige [corruptpoison] 5 à l'unité qui attaque.",
+        "german": "Wende 5 [corruptpoison] auf die angreifende Einheit an.",
+        "russian": "Накладывает на атакующего бойца 5 [corruptpoison].",
+        "portuguese": "Aplica [corruptpoison] 5 à unidade atacante.",
         "chinese": "对发起攻击的单位施加[corruptpoison] 5。"
       },
       "trigger": "on_hit",

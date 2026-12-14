@@ -11,10 +11,10 @@
       "id": "MonsterEpicureSynthesis",
       "descriptions": {
         "english": "+[bonushp][health] and '[feed]: +1[attack] permanently.'",
-        "french": "+[bonushp][health] et '<b>Gavage</b> : +1[attack] de façon permanente.'",
-        "german": "+[bonushp][health] und „<b>Sättigung</b>: Permanent +1[attack].“",
-        "russian": "+[bonushp][health] и «<b>Обжорство</b>: +1[attack] навсегда».",
-        "portuguese": "+[bonushp] de [health] e <b>Traçar</b>: +1 de [attack] permanentemente.",
+        "french": "+[bonushp][health] et '[feed]: +1[attack] de façon permanente.'",
+        "german": "+[bonushp][health] und „[feed]: Permanent +1[attack].“",
+        "russian": "+[bonushp][health] и «[feed]: +1[attack] навсегда».",
+        "portuguese": "+[bonushp] de [health] e [feed]: +1 de [attack] permanentemente.",
         "chinese": "+[bonushp][health]，'[feed]：永久获得 +1[attack]。'"
       },
       "card_trigger_upgrades": [

@@ -11,10 +11,10 @@
       "id": "MonsterAggressiveImpSynthesis",
       "descriptions": {
         "english": "[summon]: Apply [rage] 5 to friendly units.",
-        "french": "<b>Invocation</b> : Confère <b>Rage</b> 5 aux unités alliées.",
-        "german": "<b>Rufen</b> Wende 5 <b>Wut</b> auf verbündete Einheiten an.",
-        "russian": "<b>Призыв</b>: дает союзникам 5 <b>ярости</b>.",
-        "portuguese": "<b>Invocar</b>: concede <b>Fúria</b> 5 às unidades aliadas.",
+        "french": "[summon]: Confère [rage] 5 aux unités alliées.",
+        "german": "[summon] Wende 5 [rage] auf verbündete Einheiten an.",
+        "russian": "[summon]: дает союзникам 5 [rage].",
+        "portuguese": "[summon]: concede [rage] 5 às unidades aliadas.",
         "chinese": "[summon]：使友方单位获得[rage] 5。"
       },
       "trigger_upgrades": [
@@ -43,10 +43,10 @@
       "id": "MonsterAggressiveImpSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Apply [rage] [effect0.status0.power] to friendly units.",
-        "french": "Confère <b>Rage</b> [effect0.status0.power] aux unités alliées.",
-        "german": "Wende [effect0.status0.power] <b>Wut</b> auf verbündete Einheiten an.",
-        "russian": "Дает союзным бойцам [effect0.status0.power] <b>ярости</b>.",
-        "portuguese": "Concede <b>Fúria</b> [effect0.status0.power] às unidades aliadas.",
+        "french": "Confère [rage] [effect0.status0.power] aux unités alliées.",
+        "german": "Wende [effect0.status0.power] [rage] auf verbündete Einheiten an.",
+        "russian": "Дает союзным бойцам [effect0.status0.power] [rage].",
+        "portuguese": "Concede [rage] [effect0.status0.power] às unidades aliadas.",
         "chinese": "所有友方单位获得[rage] [effect0.status0.power]。"
       },
       "trigger": "on_spawn",

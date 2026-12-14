@@ -11,10 +11,10 @@
       "id": "MonsterGlareminderSynthesis",
       "descriptions": {
         "english": "+[bonushp][health] and '<b>Etch</b>: Apply [corruptpoison] 2 to enemy units.'",
-        "french": "+[bonushp][health] et '<b>Gravure</b> : Inflige <b>Fauchage</b> 2 aux unités ennemies.'",
-        "german": "+[bonushp][health] und „<b>Schnitzen</b>: Wende 2 <b>Schnitter</b> auf gegnerische Einheiten an.“",
-        "russian": "+[bonushp][health] и «<b>Резьба</b>: накладывает на вражеских бойцов 2 заряда <b>жнеца</b>».",
-        "portuguese": "+[bonushp] de [health] e <b>Entalhar</b>: aplica <b>Ceifar</b> 2 às unidades inimigas.",
+        "french": "+[bonushp][health] et '<b>Gravure</b> : Inflige [corruptpoison] 2 aux unités ennemies.'",
+        "german": "+[bonushp][health] und „<b>Schnitzen</b>: Wende 2 [corruptpoison] auf gegnerische Einheiten an.“",
+        "russian": "+[bonushp][health] и «<b>Резьба</b>: накладывает на вражеских бойцов 2 заряда [corruptpoison]».",
+        "portuguese": "+[bonushp] de [health] e <b>Entalhar</b>: aplica [corruptpoison] 2 às unidades inimigas.",
         "chinese": "+[bonushp][health]，'<b>蚀刻</b>：对所有敌方单位施加[corruptpoison] 2。'"
       },
       "trigger_upgrades": [
@@ -44,10 +44,10 @@
       "id": "MonsterGlareminderSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Apply [corruptpoison] 2 to enemy units.",
-        "french": "Inflige <b>Fauchage</b> 2 aux unités ennemies.",
-        "german": "Wende 2 <b>Schnitter</b> auf gegnerische Einheiten an.",
-        "russian": "Накладывает на вражеских бойцов 2 заряда <b>жнеца</b>.",
-        "portuguese": "Aplica <b>Ceifar</b> 2 às unidades inimigas.",
+        "french": "Inflige [corruptpoison] 2 aux unités ennemies.",
+        "german": "Wende 2 [corruptpoison] auf gegnerische Einheiten an.",
+        "russian": "Накладывает на вражеских бойцов 2 заряда [corruptpoison].",
+        "portuguese": "Aplica [corruptpoison] 2 às unidades inimigas.",
         "chinese": "对所有敌方单位施加[corruptpoison] 2。"
       },
       "trigger": "card_exhausted",

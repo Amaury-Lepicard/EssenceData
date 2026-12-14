@@ -11,10 +11,10 @@
       "id": "MonsterKinhostPupaSynthesis",
       "descriptions": {
         "english": "[armor] 10 and '[strike]: Apply [corruptpoison] 1 to enemy units.'",
-        "french": "<b>Armure</b> 10 et '<b>Frappe</b> : Inflige <b>Fauchage</b> 1 aux unités ennemies.'",
-        "german": "10 <b>Rüstung</b> und „<b>Angriff</b>: Wende 1 <b>Schnitter</b> auf gegnerische Einheiten an.“",
-        "russian": "10 <b>брони</b> и «<b>Выпад</b>: накладывает на вражеских бойцов заряд <b>жнеца</b>».",
-        "portuguese": "<b>Armadura</b> 10 e <b> Golpe</b>: aplica <b>Ceifar</b> 1 às unidades inimigas.",
+        "french": "[armor] 10 et '[strike]: Inflige [corruptpoison] 1 aux unités ennemies.'",
+        "german": "10 [armor] und „[strike]: Wende 1 [corruptpoison] auf gegnerische Einheiten an.“",
+        "russian": "10 [armor] и «[strike]: накладывает на вражеских бойцов заряд [corruptpoison]».",
+        "portuguese": "[armor] 10 e [strike]: aplica [corruptpoison] 1 às unidades inimigas.",
         "chinese": "[armor] 10，'[strike]：对所有敌方单位施加[corruptpoison] 1。'"
       },
       "status_effect_upgrades": [
@@ -49,10 +49,10 @@
       "id": "MonsterKinhostPupaSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Apply [corruptpoison] 1 to enemy units.",
-        "french": "Inflige <b>Fauchage</b> 1 aux unités ennemies.",
-        "german": "Wende 1 <b>Schnitter</b> auf gegnerische Einheiten an.",
-        "russian": "Накладывает на вражеских бойцов 1 <b>жнеца</b>.",
-        "portuguese": "Aplica <b>Ceifar</b> 1 às unidades inimigas.",
+        "french": "Inflige [corruptpoison] 1 aux unités ennemies.",
+        "german": "Wende 1 [corruptpoison] auf gegnerische Einheiten an.",
+        "russian": "Накладывает на вражеских бойцов 1 [corruptpoison].",
+        "portuguese": "Aplica [corruptpoison] 1 às unidades inimigas.",
         "chinese": "对所有敌方单位施加[corruptpoison] 1。"
       },
       "trigger": "on_attacking",

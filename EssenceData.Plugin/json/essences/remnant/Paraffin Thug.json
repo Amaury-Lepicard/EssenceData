@@ -11,10 +11,10 @@
       "id": "ParaffinThugSynthesis",
       "descriptions": {
         "english": "+[bonusdamage][attack] and '[slay]: Gain 10[coin].'",
-        "french": "+[bonusdamage][attack] et '<b>Élimination</b> : Octroie 10[coin].'",
-        "german": "+[bonusdamage][attack] und „<b>Besiegen</b>: Erhalte 10[coin].“",
-        "russian": "+[bonusdamage][attack] и «<b>Убийство</b>: дает 10[coin]».",
-        "portuguese": "A unidade aprimorada receberá +[bonusdamage] de [attack] e <b>Abater</b>: receba 10 [coin].",
+        "french": "+[bonusdamage][attack] et '[slay]: Octroie 10[coin].'",
+        "german": "+[bonusdamage][attack] und „[slay]: Erhalte 10[coin].“",
+        "russian": "+[bonusdamage][attack] и «[slay]: дает 10[coin]».",
+        "portuguese": "A unidade aprimorada receberá +[bonusdamage] de [attack] e [slay]: receba 10 [coin].",
         "chinese": "+[bonusdamage][attack]，'[slay]：获得 10[coin]。'"
       },
       "trigger_upgrades": [

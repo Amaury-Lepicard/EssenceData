@@ -11,10 +11,10 @@
       "id": "DerangedBruteSynthesis",
       "descriptions": {
         "english": "+[bonusdamage][attack] and [rage] 10.",
-        "french": "+[bonusdamage][attack] et <b>Rage</b> 10.",
-        "german": "+[bonusdamage][attack] und 10 <b>Wut</b>.",
-        "russian": "+[bonusdamage][attack] и 10 <b>ярости</b>.",
-        "portuguese": "+[bonusdamage] de [attack] e <b>Fúria</b> 10.",
+        "french": "+[bonusdamage][attack] et [rage] 10.",
+        "german": "+[bonusdamage][attack] und 10 [rage].",
+        "russian": "+[bonusdamage][attack] и 10 [rage].",
+        "portuguese": "+[bonusdamage] de [attack] e [rage] 10.",
         "chinese": "获得+[bonusdamage][attack]，[rage] 10。"
       },
       "status_effect_upgrades": [

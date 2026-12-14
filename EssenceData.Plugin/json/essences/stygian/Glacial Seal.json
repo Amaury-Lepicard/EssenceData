@@ -11,10 +11,10 @@
       "id": "MonsterBlightedTotemSynthesis",
       "descriptions": {
         "english": "[incant]: Apply [frostbite] 2 to enemy units.",
-        "french": "<b>Incantation</b> : Inflige <b>Gelure</b> 2 aux unités ennemies.",
-        "german": "<b>Verzauberung</b>: Wende 2 <b>Frostschaden</b> auf gegnerische Einheiten an.",
-        "russian": "<b>Мантра</b>: накладывает на вражеских бойцов 2 <b>обморожения</b>.",
-        "portuguese": "<b>Entoar</b>: aplica <b>Friagem</b> 2 às unidades inimigas.",
+        "french": "[incant]: Inflige [frostbite] 2 aux unités ennemies.",
+        "german": "[incant]: Wende 2 [frostbite] auf gegnerische Einheiten an.",
+        "russian": "[incant]: накладывает на вражеских бойцов 2 [frostbite].",
+        "portuguese": "[incant]: aplica [frostbite] 2 às unidades inimigas.",
         "chinese": "[incant]：对所有敌方单位施加[frostbite] 2。"
       },
       "trigger_upgrades": [
@@ -44,10 +44,10 @@
       "id": "MonsterBlightedTotemSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Apply [frostbite] [effect0.status0.power] to enemy units.",
-        "french": "Inflige <b>Gelure</b> [effect0.status0.power] aux unités ennemies.",
-        "german": "Wende [effect0.status0.power] <b>Frostschaden</b> auf gegnerische Einheiten an.",
-        "russian": "Накладывает на вражеских бойцов [effect0.status0.power] <b>обморожения</b>.",
-        "portuguese": "Aplica <b>Friagem</b> [effect0.status0.power] às unidades inimigas.",
+        "french": "Inflige [frostbite] [effect0.status0.power] aux unités ennemies.",
+        "german": "Wende [effect0.status0.power] [frostbite] auf gegnerische Einheiten an.",
+        "russian": "Накладывает на вражеских бойцов [effect0.status0.power] [frostbite].",
+        "portuguese": "Aplica [frostbite] [effect0.status0.power] às unidades inimigas.",
         "chinese": "对所有敌方单位施加[frostbite] [effect0.status0.power]。"
       },
       "trigger": "card_spell_played",

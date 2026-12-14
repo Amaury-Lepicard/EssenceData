@@ -11,10 +11,10 @@
       "id": "MonsterDrainingSalvagerSynthesis",
       "descriptions": {
         "english": "+[bonusdamage][attack], +[bonushp][health], and [damageshield] 5.",
-        "french": "+[bonusdamage][attack], +[bonushp][health] et <b>Bouclier protecteur</b> 5.",
-        "german": "+[bonusdamage][attack], +[bonushp][health] und 5 <nobr><b>Schadensschild</b></nobr>.",
-        "russian": "+[bonusdamage][attack], +[bonushp][health] и 5 <nobr><b>защиты от урона</b></nobr>.",
-        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health] e <b>Escudo Protetor</b> 5.",
+        "french": "+[bonusdamage][attack], +[bonushp][health] et [damageshield] 5.",
+        "german": "+[bonusdamage][attack], +[bonushp][health] und 5 <nobr>[damageshield]</nobr>.",
+        "russian": "+[bonusdamage][attack], +[bonushp][health] и 5 <nobr>[damageshield]</nobr>.",
+        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health] e [damageshield] 5.",
         "chinese": "+[bonusdamage][attack]，+[bonushp][health]，[damageshield] 5。"
       },
       "status_effect_upgrades": [

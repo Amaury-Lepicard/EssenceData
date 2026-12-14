@@ -11,10 +11,10 @@
       "id": "MonsterMorselMadeSynthesis",
       "descriptions": {
         "english": "+[bonushp][health] and '<b>Hunger</b>: Feed on units with [eaten].'",
-        "french": "+[bonushp][health] et '<b>Faim</b> : Se nourrit des unités avec <b>Mangé</b>.'",
-        "german": "+[bonushp][health] und „<b>Hunger</b>: Verschlingt Einheiten mit <b>Verschlungen</b>“",
-        "russian": "+[bonushp][health] и «<b>Голод</b>: поедает бойцов с <b>пожиранием</b>».",
-        "portuguese": "+[bonushp] de [health] e <b>Fome</b>: devora unidades com <b>Devorado</b>.",
+        "french": "+[bonushp][health] et '<b>Faim</b> : Se nourrit des unités avec [eaten].'",
+        "german": "+[bonushp][health] und „<b>Hunger</b>: Verschlingt Einheiten mit [eaten]“",
+        "russian": "+[bonushp][health] и «<b>Голод</b>: поедает бойцов с [eaten]».",
+        "portuguese": "+[bonushp] de [health] e <b>Fome</b>: devora unidades com [eaten].",
         "chinese": "+[bonushp][health]，'<b>饥饿</b>：立刻吞食带有[eaten]的单位。'"
       },
       "trigger_upgrades": [
@@ -39,10 +39,10 @@
       "id": "MonsterMorselMadeSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Feed on units with [eaten].",
-        "french": "Se nourrit des unités avec <b>Mangé</b>.",
-        "german": "Verschlingt Einheiten mit <b>Verschlungen</b>.",
-        "russian": "Поедает бойцов с <b>пожиранием</b>.",
-        "portuguese": "Devora unidades com <b>Devorado</b>.",
+        "french": "Se nourrit des unités avec [eaten].",
+        "german": "Verschlingt Einheiten mit [eaten].",
+        "russian": "Поедает бойцов с [eaten].",
+        "portuguese": "Devora unidades com [eaten].",
         "chinese": "吞食带有[eaten]的单位。"
       },
       "trigger": "on_food_spawn",

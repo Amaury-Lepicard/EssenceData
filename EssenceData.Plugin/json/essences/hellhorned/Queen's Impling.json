@@ -11,10 +11,10 @@
       "id": "MonsterQueensImpSynthesis",
       "descriptions": {
         "english": "[summon]: Deal 40 damage to the front enemy unit.",
-        "french": "<b>Invocation</b> : Inflige 40 dégâts à l'unité ennemie en première ligne.",
-        "german": "<b>Rufen</b>: Füge der vordersten gegnerischen Einheit 40 Schaden zu.",
-        "russian": "<b>Призыв</b>: наносит переднему вражескому бойцу 40 урона.",
-        "portuguese": "<b>Invocar</b>: causa 40 de dano à unidade inimiga à frente.",
+        "french": "[summon]: Inflige 40 dégâts à l'unité ennemie en première ligne.",
+        "german": "[summon]: Füge der vordersten gegnerischen Einheit 40 Schaden zu.",
+        "russian": "[summon]: наносит переднему вражескому бойцу 40 урона.",
+        "portuguese": "[summon]: causa 40 de dano à unidade inimiga à frente.",
         "chinese": "[summon]：对前排敌方单位造成 40 点伤害。"
       },
       "trigger_upgrades": [

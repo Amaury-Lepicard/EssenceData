@@ -11,10 +11,10 @@
       "id": "MonsterCopycatSynthesis",
       "descriptions": {
         "english": "[extinguish]: +2[bonusdamage][attack].",
-        "french": "<b>Extinction</b> : +2[bonusdamage][attack].",
-        "german": "<b>Erlöschen</b>: +2[bonusdamage][attack].",
-        "russian": "<b>Угасание</b>: +2[bonusdamage][attack].",
-        "portuguese": "<b>Extinguir</b>: +2[bonusdamage] de [attack].",
+        "french": "[extinguish]: +2[bonusdamage][attack].",
+        "german": "[extinguish]: +2[bonusdamage][attack].",
+        "russian": "[extinguish]: +2[bonusdamage][attack].",
+        "portuguese": "[extinguish]: +2[bonusdamage] de [attack].",
         "chinese": "[extinguish]：+2[bonusdamage][attack]。"
       },
       "trigger_upgrades": [

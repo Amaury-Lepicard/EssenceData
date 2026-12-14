@@ -11,10 +11,10 @@
       "id": "MonsterSplitterLargeSynthesis",
       "descriptions": {
         "english": "+[bonusdamage][attack], +[bonushp][health], and '[revenge]: Summon 1 basic copy of <b>Mote of Wax</b>.'",
-        "french": "+[bonusdamage][attack], +[bonushp][health] et <b>Vengeance</b> : invoque 1 version de base de <b>Paillette de cire</b>.",
-        "german": "+[bonusdamage][attack], +[bonushp][health] und „<b>Rache</b>: Beschwöre 1 einfache Kopie von <b>Wachsklumpen</b>.“",
-        "russian": "+[bonusdamage][attack], +[bonushp][health] и «<b>Месть</b>: призывает базовую копию <b>Восковой головы</b>».",
-        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health] e <b>Vingança</b>: invoca 1 cópia básica de <b>Partículas Céreas</b>.'",
+        "french": "+[bonusdamage][attack], +[bonushp][health] et [revenge]: invoque 1 version de base de <b>Paillette de cire</b>.",
+        "german": "+[bonusdamage][attack], +[bonushp][health] und „[revenge]: Beschwöre 1 einfache Kopie von <b>Wachsklumpen</b>.“",
+        "russian": "+[bonusdamage][attack], +[bonushp][health] и «[revenge]: призывает базовую копию <b>Восковой головы</b>».",
+        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health] e [revenge]: invoca 1 cópia básica de <b>Partículas Céreas</b>.'",
         "chinese": "+[bonusdamage][attack]，+[bonushp][health]，'[revenge]：召唤 1 只<b>微尘烛人</b>的基础复制品。'"
       },
       "trigger_upgrades": [

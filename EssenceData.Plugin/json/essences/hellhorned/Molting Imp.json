@@ -11,10 +11,10 @@
       "id": "MonsterUnstableInferySynthesis",
       "descriptions": {
         "english": "[summon]: Deal 15 damage to enemy units.",
-        "french": "<b>Invocation</b> : Inflige 15 dégâts aux unités ennemies.",
-        "german": "<b>Rufen</b>: Füge gegnerischen Einheiten 15 Schaden zu.",
-        "russian": "<b>Призыв</b>: наносит 15 урона вражеским бойцам.",
-        "portuguese": "<b>Invocar</b>: causa 15 de dano às unidades inimigas.",
+        "french": "[summon]: Inflige 15 dégâts aux unités ennemies.",
+        "german": "[summon]: Füge gegnerischen Einheiten 15 Schaden zu.",
+        "russian": "[summon]: наносит 15 урона вражеским бойцам.",
+        "portuguese": "[summon]: causa 15 de dano às unidades inimigas.",
         "chinese": "[summon]：对所有敌方单位造成 15 点伤害。"
       },
       "trigger_upgrades": [

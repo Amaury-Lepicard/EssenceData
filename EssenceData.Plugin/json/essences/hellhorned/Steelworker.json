@@ -11,10 +11,10 @@
       "id": "SteelworkerSynthesis",
       "descriptions": {
         "english": "[resolve]: Apply [armor] 5 to friendly units.",
-        "french": "<b>Résolution</b> : Confère <b>Armure</b> 5 aux unités alliées.",
-        "german": "<b>Verrechnen</b>: Wende 5 <b>Rüstung</b> auf verbündete Einheiten an.",
-        "russian": "<b>Решимость</b>: дает союзникам 5 <b>брони</b>.",
-        "portuguese": "<b>Resolução</b>: concede <b>Armadura</b> 5 às unidades aliadas.",
+        "french": "[resolve]: Confère [armor] 5 aux unités alliées.",
+        "german": "[resolve]: Wende 5 [armor] auf verbündete Einheiten an.",
+        "russian": "[resolve]: дает союзникам 5 [armor].",
+        "portuguese": "[resolve]: concede [armor] 5 às unidades aliadas.",
         "chinese": "[resolve]：使友方单位获得[armor] 5。"
       },
       "trigger_upgrades": [
@@ -44,10 +44,10 @@
       "id": "SteelworkerSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Apply [armor] [effect0.status0.power] to friendly units.",
-        "french": "Confère <b>Armure</b> [effect0.status0.power] aux unités alliées.",
-        "german": "Wende [effect0.status0.power] <b>Rüstung</b> auf verbündete Einheiten an.",
-        "russian": "Дает союзникам [effect0.status0.power] <b>брони</b>.",
-        "portuguese": "Concede <b>Armadura</b> [effect0.status0.power] às unidades aliadas.",
+        "french": "Confère [armor] [effect0.status0.power] aux unités alliées.",
+        "german": "Wende [effect0.status0.power] [armor] auf verbündete Einheiten an.",
+        "russian": "Дает союзникам [effect0.status0.power] [armor].",
+        "portuguese": "Concede [armor] [effect0.status0.power] às unidades aliadas.",
         "chinese": "所有友方单位获得[armor] [effect0.status0.power]。"
       },
       "trigger": "post_combat",

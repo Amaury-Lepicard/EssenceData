@@ -11,10 +11,10 @@
       "id": "RemnantHostSynthesis",
       "descriptions": {
         "english": "[extinguish]: Summon 2 <b>Draff</b> units.",
-        "french": "<b>Extinction</b> : Invoque 2 <b>drêches</b>.",
-        "german": "<b>Erlöschen</b>: Rufe 2 <b>Harzwachser</b>-Einheiten.",
-        "russian": "<b>Угасание</b>: призывает двух бойцов из <b>Отходов</b>.",
-        "portuguese": "<b>Extinguir</b>: invoca 2 <b>Acerados</b>.",
+        "french": "[extinguish]: Invoque 2 <b>drêches</b>.",
+        "german": "[extinguish]: Rufe 2 <b>Harzwachser</b>-Einheiten.",
+        "russian": "[extinguish]: призывает двух бойцов из <b>Отходов</b>.",
+        "portuguese": "[extinguish]: invoca 2 <b>Acerados</b>.",
         "chinese": "[extinguish]：召唤 2 个<b>重塑烛人</b>单位。"
       },
       "trigger_upgrades": [

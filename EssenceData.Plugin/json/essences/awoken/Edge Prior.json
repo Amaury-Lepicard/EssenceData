@@ -11,10 +11,10 @@
       "id": "EdgePriorSynthesis",
       "descriptions": {
         "english": "+[bonushp][health] and '[resolve]: Restore [charactertrigger0.effect0.power] health to friendly units.'",
-        "french": "+[bonushp][health] et '<b>Résolution</b> : Restaure [charactertrigger0.effect0.power] PV aux unités alliées.'",
-        "german": "+[bonushp][health] und „<b>Verrechnen</b>: Stelle bei verbündeten Einheiten [charactertrigger0.effect0.power] Gesundheit wieder her.“",
-        "russian": "+[bonushp][health] и «<b>Решимость</b>: восстанавливает союзникам [charactertrigger0.effect0.power] здоровья».",
-        "portuguese": "+[bonushp] de [health] e <b>Resolução</b>: restaura [charactertrigger0.effect0.power] de vida de unidades aliadas.",
+        "french": "+[bonushp][health] et '[resolve]: Restaure [charactertrigger0.effect0.power] PV aux unités alliées.'",
+        "german": "+[bonushp][health] und „[resolve]: Stelle bei verbündeten Einheiten [charactertrigger0.effect0.power] Gesundheit wieder her.“",
+        "russian": "+[bonushp][health] и «[resolve]: восстанавливает союзникам [charactertrigger0.effect0.power] здоровья».",
+        "portuguese": "+[bonushp] de [health] e [resolve]: restaura [charactertrigger0.effect0.power] de vida de unidades aliadas.",
         "chinese": "+[bonushp][health]，'[resolve]：使所有友方单位恢复 [charactertrigger0.effect0.power] 点生命值。'"
       },
       "trigger_upgrades": [

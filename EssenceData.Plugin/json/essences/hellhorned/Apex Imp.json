@@ -11,10 +11,10 @@
       "id": "MonsterApexImpSynthesis",
       "descriptions": {
         "english": "[armor] 10 and [rage] 10.",
-        "french": "<b>Armure</b> 10 et <b>Rage</b> 10.",
-        "german": "10 <b>Rüstung</b> und 10 <b>Wut</b>.",
-        "russian": "10 <b>брони</b> и 10 <b>ярости</b>.",
-        "portuguese": "<b>Armadura</b> 10 e <b>Fúria</b> 10.",
+        "french": "[armor] 10 et [rage] 10.",
+        "german": "10 [armor] und 10 [rage].",
+        "russian": "10 [armor] и 10 [rage].",
+        "portuguese": "[armor] 10 e [rage] 10.",
         "chinese": "[armor] 10，[rage] 10。"
       },
       "status_effect_upgrades": [

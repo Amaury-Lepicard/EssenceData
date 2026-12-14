@@ -11,10 +11,10 @@
       "id": "ShardChannelerSynthesis",
       "descriptions": {
         "english": "[spikes] 5 and '[resolve]: Apply [spikes] 2 to friendly units.'",
-        "french": "<b>Épines</b> 5 et '<b>Résolution</b> : Confère <b>Épines</b> 2 aux unités alliées.'",
-        "german": "5 <b>Dornen</b> und „<b>Verrechnen</b>: Wende 2 <b>Dornen</b> auf verbündete Einheiten an.“",
-        "russian": "5 <b>шипов</b> и «<b>Решимость</b>: дает союзникам 2 слоя <b>шипов</b>».",
-        "portuguese": "<b>Espinhos</b> 5 e <b>Resolução</b>: concede <b>Espinhos</b> 2 às unidades aliadas.",
+        "french": "[spikes] 5 et '[resolve]: Confère [spikes] 2 aux unités alliées.'",
+        "german": "5 [spikes] und „[resolve]: Wende 2 [spikes] auf verbündete Einheiten an.“",
+        "russian": "5 [spikes] и «[resolve]: дает союзникам 2 слоя [spikes]».",
+        "portuguese": "[spikes] 5 e [resolve]: concede [spikes] 2 às unidades aliadas.",
         "chinese": "[spikes] 5，'[resolve]：使所有友方单位获得[spikes] 2。'"
       },
       "status_effect_upgrades": [
@@ -50,10 +50,10 @@
       "id": "ShardChannelerSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Apply [spikes] [effect0.status0.power] to friendly units.",
-        "french": "Confère <b>Épines</b> [effect0.status0.power] aux unités alliées.",
-        "german": "Wende [effect0.status0.power] <b>Dornen</b> auf verbündete Einheiten an.",
-        "russian": "Дает союзникам [effect0.status0.power] <b>шипов</b>.",
-        "portuguese": "Concede <b>Espinhos</b> [effect0.status0.power] às unidades aliadas.",
+        "french": "Confère [spikes] [effect0.status0.power] aux unités alliées.",
+        "german": "Wende [effect0.status0.power] [spikes] auf verbündete Einheiten an.",
+        "russian": "Дает союзникам [effect0.status0.power] [spikes].",
+        "portuguese": "Concede [spikes] [effect0.status0.power] às unidades aliadas.",
         "chinese": "所有友方单位获得[spikes] [effect0.status0.power]。"
       },
       "trigger": "post_combat",

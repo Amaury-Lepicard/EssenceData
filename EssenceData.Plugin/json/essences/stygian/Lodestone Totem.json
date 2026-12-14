@@ -11,10 +11,10 @@
       "id": "MonsterFrozenTotemSynthesis",
       "descriptions": {
         "english": "+[costreduction][ember] and '[incant]: Apply [sap] 1 to enemy units.'",
-        "french": "+[costreduction][ember] et <b>Incantation</b> : inflige <b>Affaiblissement</b> 1 aux unités ennemies.",
-        "german": "+[costreduction][ember] und „<b>Verzauberung</b>: Wende 1 <b>Zehren</b> auf gegnerische Einheiten an.“",
-        "russian": "+[costreduction][ember] и «<b>Мантра</b>: накладывает на вражеских бойцов 1 <b>сока</b>».",
-        "portuguese": "+[costreduction] de [ember] e <b>Entoar</b>: aplica <b>Dreno</b> 1 às unidades inimigas.'",
+        "french": "+[costreduction][ember] et <b>Incantation</b> : inflige [sap] 1 aux unités ennemies.",
+        "german": "+[costreduction][ember] und „[incant]: Wende 1 [sap] auf gegnerische Einheiten an.“",
+        "russian": "+[costreduction][ember] и «[incant]: накладывает на вражеских бойцов 1 [sap]».",
+        "portuguese": "+[costreduction] de [ember] e [incant]: aplica [sap] 1 às unidades inimigas.'",
         "chinese": "+[costreduction][ember]，'[incant]：对所有敌方单位施加[sap] 1。'"
       },
       "trigger_upgrades": [
@@ -44,10 +44,10 @@
       "id": "MonsterFrozenTotemSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Apply [sap] [effect0.status0.power] to enemy units.",
-        "french": "Inflige <b>Affaiblissement</b> [effect0.status0.power] aux unités ennemies.",
-        "german": "Wende [effect0.status0.power] <b>Zehren</b> auf gegnerische Einheiten an.",
-        "russian": "Накладывает на вражеских бойцов [effect0.status0.power] <b>сока</b>.",
-        "portuguese": "Aplica <b>Dreno</b> [effect0.status0.power] às unidades inimigas.",
+        "french": "Inflige [sap] [effect0.status0.power] aux unités ennemies.",
+        "german": "Wende [effect0.status0.power] [sap] auf gegnerische Einheiten an.",
+        "russian": "Накладывает на вражеских бойцов [effect0.status0.power] [sap].",
+        "portuguese": "Aplica [sap] [effect0.status0.power] às unidades inimigas.",
         "chinese": "对敌方单位施加[sap] [effect0.status0.power]。"
       },
       "trigger": "card_spell_played",

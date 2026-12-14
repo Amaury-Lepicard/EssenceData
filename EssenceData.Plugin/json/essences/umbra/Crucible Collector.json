@@ -11,8 +11,8 @@
       "id": "MonsterDrainingHunterSynthesis",
       "descriptions": {
         "english": "+[bonusdamage][attack], +[bonushp][health], and [lifesteal] 5.",
-        "french": "+[bonusdamage][attack], +[bonushp][health] et <b>Vol de vie</b> 5.",
-        "german": "+[bonusdamage][attack], +[bonushp][health] und 5 <b>Lebensraub</b>.",
+        "french": "+[bonusdamage][attack], +[bonushp][health] et [lifesteal] 5.",
+        "german": "+[bonusdamage][attack], +[bonushp][health] und 5 [lifesteal].",
         "russian": "+[bonusdamage][attack], +[bonushp][health] и 5 <nobr><b>кражи жизни</b></nobr>.",
         "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health] e <b>Vampirismo</b> 5.",
         "chinese": "+[bonusdamage][attack]，+[bonushp][health]，[lifesteal] 5。"

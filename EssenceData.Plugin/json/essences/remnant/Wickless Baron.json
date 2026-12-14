@@ -11,10 +11,10 @@
       "id": "WicklessBaronSynthesis",
       "descriptions": {
         "english": "[harvest]: +2[attack] and +2[health].",
-        "french": "<b>Récolte</b> : +2[attack] et +2[health].",
-        "german": "<b>Ernte</b>: +2[attack] und +2[health].",
-        "russian": "<b>Урожай</b>: +2[attack] и +2[health].",
-        "portuguese": "<b>Colheita</b>: +2 de [attack] e +2 de [health]",
+        "french": "[harvest]: +2[attack] et +2[health].",
+        "german": "[harvest]: +2[attack] und +2[health].",
+        "russian": "[harvest]: +2[attack] и +2[health].",
+        "portuguese": "[harvest]: +2 de [attack] e +2 de [health]",
         "chinese": "[harvest]：+2[attack]，+2[health]。"
       },
       "trigger_upgrades": [
