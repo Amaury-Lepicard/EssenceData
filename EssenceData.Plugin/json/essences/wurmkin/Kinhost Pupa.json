@@ -10,7 +10,6 @@
     {
       "id": "MonsterKinhostPupaSynthesis",
       "descriptions": {
-        "key": "CardUpgradeData_upgradeDescriptionKey-1d952ede12bce2ee-e5ba36e9c72efe94e954be18e7777f4c-v2",
         "english": "[armor] 10 and '[strike]: Apply [corruptpoison] 1 to enemy units.'",
         "french": "<b>Armure</b> 10 et '<b>Frappe</b> : Inflige <b>Fauchage</b> 1 aux unités ennemies.'",
         "german": "10 <b>Rüstung</b> und „<b>Angriff</b>: Wende 1 <b>Schnitter</b> auf gegnerische Einheiten an.“",
@@ -47,10 +46,8 @@
   ],
   "character_triggers": [
     {
-
       "id": "MonsterKinhostPupaSynthesis.triggerUpgrades0",
       "descriptions": {
-        "key": "CardUpgradeData_descriptionKey-268b2420b42d4628-e5ba36e9c72efe94e954be18e7777f4c-v2",
         "english": "Apply [corruptpoison] 1 to enemy units.",
         "french": "Inflige <b>Fauchage</b> 1 aux unités ennemies.",
         "german": "Wende 1 <b>Schnitter</b> auf gegnerische Einheiten an.",

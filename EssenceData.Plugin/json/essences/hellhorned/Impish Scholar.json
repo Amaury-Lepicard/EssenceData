@@ -9,21 +9,7 @@
   "upgrades": [
     {
       "id": "MonsterEnlightenedInferySynthesis",
-      "titles": {
-        "key": "CharacterData_nameKey-aad8ea7e02bd8778-8c32dfa47b7b4014a825217a4bfbadb3-v2",
-        "english": "Impish Scholar",
-        "french": "Diablotin-telligent",
-        "german": "Kobold-Gelehrter",
-        "russian": "Бес-грамотей",
-        "portuguese": "Diabinho Acadêmico",
-        "chinese": "小鬼学者",
-        "spanish": "Erudito diabólico",
-        "chinese_traditional": "小鬼學者",
-        "korean": "임프 학자",
-        "japanese": "インピッシュ・スコラー"
-      },
       "descriptions": {
-        "key": "CardUpgradeData_upgradeDescriptionKey-1782185594eb970e-1e09bad94dc5abf44acfe182031d51c2-v2",
         "english": "[summon]: Return a random consumed spell to your hand.",
         "french": "<b>Invocation</b> : Renvoie un sort détruit aléatoire dans votre main.",
         "german": "<b>Rufen</b>: Nimm einen zufälligen verbrauchten Zauber wieder auf die Hand.",
@@ -34,7 +20,8 @@
       "trigger_upgrades": [
         "@MonsterEnlightenedInferySynthesis.triggerUpgrades0"
       ],
-      "hide_icon_on_card": true, "show_description_on_cards": false
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false
     }
   ],
   "effects": [
@@ -49,10 +36,8 @@
   ],
   "character_triggers": [
     {
-      
       "id": "MonsterEnlightenedInferySynthesis.triggerUpgrades0",
       "descriptions": {
-        "key": "CardUpgradeData_descriptionKey-3cc26144b39787db-1e09bad94dc5abf44acfe182031d51c2-v2",
         "english": "Return a random consumed spell to your hand.",
         "french": "Renvoie un sort détruit aléatoire dans votre main.",
         "german": "Nimm einen zufälligen verbrauchten Zauber wieder auf die Hand.",

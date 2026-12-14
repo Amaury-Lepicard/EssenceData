@@ -9,21 +9,7 @@
   "upgrades": [
     {
       "id": "MonsterDeathEaterSynthesis",
-      "titles": {
-        "key": "CharacterData_nameKey-d06e49cad2006d23-c5fb54b6c2cb6b44eb87dd468e302e7b-v2",
-        "english": "Devourer of Death",
-        "french": "Dévoreur de mort",
-        "german": "Todestilger",
-        "russian": "Пожиратель смерти",
-        "portuguese": "Devorador da Morte",
-        "chinese": "死亡吞没者",
-        "spanish": "Devorador de muerte",
-        "chinese_traditional": "死亡吞噬者",
-        "korean": "죽음의 파괴자",
-        "japanese": "死を貪る者"
-      },
       "descriptions": {
-        "key": "CardUpgradeData_upgradeDescriptionKey-d9f2150129ce299f-81c7b5bca3f45714789eba59da07100e-v2",
         "english": "[extinguish]: Deal 15 damage to enemy units.",
         "french": "<b>Extinction</b> : Inflige 15 dégâts aux unités ennemies.",
         "german": "<b>Erlöschen</b>: Füge gegnerischen Einheiten 15 Schaden zu.",
@@ -34,7 +20,8 @@
       "trigger_upgrades": [
         "@MonsterDeathEaterSynthesis.triggerUpgrades0"
       ],
-      "hide_icon_on_card": true, "show_description_on_cards": false
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false
     }
   ],
   "effects": [
@@ -48,10 +35,8 @@
   ],
   "character_triggers": [
     {
-      
       "id": "MonsterDeathEaterSynthesis.triggerUpgrades0",
       "descriptions": {
-        "key": "CardUpgradeData_descriptionKey-743cf35ede84d97c-81c7b5bca3f45714789eba59da07100e-v2",
         "english": "Deal 15 damage to enemy units.",
         "french": "Inflige 15 dégâts aux unités ennemies.",
         "german": "Füge gegnerischen Einheiten 15 Schaden zu.",

@@ -9,21 +9,7 @@
   "upgrades": [
     {
       "id": "MonsterUnstableInferySynthesis",
-      "titles": {
-        "key": "CharacterData_nameKey-0466c4a3b24b9eb1-148d3d07d98db814cb0bbbb144ca4aad-v2",
-        "english": "Molting Imp",
-        "french": "Diablotin en mue",
-        "german": "Mausernder Kobold",
-        "russian": "Линяющий бес",
-        "portuguese": "Diabinho Fundente",
-        "chinese": "蜕皮小鬼",
-        "spanish": "Diablillo en muda",
-        "chinese_traditional": "蛻變小鬼",
-        "korean": "탈피하는 임프",
-        "japanese": "モルティングインプ"
-      },
       "descriptions": {
-        "key": "CardUpgradeData_upgradeDescriptionKey-2b3bb30d2fe00ce6-357837dd8106b5c42a1a2028c149869b-v2",
         "english": "[summon]: Deal 15 damage to enemy units.",
         "french": "<b>Invocation</b> : Inflige 15 dégâts aux unités ennemies.",
         "german": "<b>Rufen</b>: Füge gegnerischen Einheiten 15 Schaden zu.",
@@ -34,7 +20,8 @@
       "trigger_upgrades": [
         "@MonsterUnstableInferySynthesis.triggerUpgrades0"
       ],
-      "hide_icon_on_card": true, "show_description_on_cards": false
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false
     }
   ],
   "effects": [
@@ -48,7 +35,6 @@
   ],
   "character_triggers": [
     {
-      
       "id": "MonsterUnstableInferySynthesis.triggerUpgrades0",
       "trigger": "on_spawn",
       "effects": [

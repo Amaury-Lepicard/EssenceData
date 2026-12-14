@@ -9,21 +9,7 @@
   "upgrades": [
     {
       "id": "MoltenEncasementSynthesis",
-      "titles": {
-        "key": "CharacterData_nameKey-c4e66bfd378e2b2f-debc5a829dca42c4992d3ce94470c8a4-v2",
-        "english": "Molten Encasement",
-        "french": "Contenant en fusion",
-        "german": "Umhülltes Flüssigwachs",
-        "russian": "Расплав",
-        "portuguese": "Casulo Fundido",
-        "chinese": "燃烧蜡液",
-        "spanish": "Llama atrapada",
-        "chinese_traditional": "熔融外殼",
-        "korean": "밀랍 용기",
-        "japanese": "閉じ込められた蝋"
-      },
       "descriptions": {
-        "key": "CardUpgradeData_upgradeDescriptionKey-8e7f31e1500f2862-d27d16f6ea763254180c48fca54bf833-v2",
         "english": "[extinguish]: Apply [stealth] 2 to friendly units.",
         "french": "<b>Extinction</b> : Confère <b>Dissimulation</b> 2 aux unités alliées.",
         "german": "<b>Erlöschen</b>: Wende 2 <b>Tarnung</b> auf verbündete Einheiten an.",
@@ -34,7 +20,8 @@
       "trigger_upgrades": [
         "@MoltenEncasementSynthesis.triggerUpgrades0"
       ],
-      "hide_icon_on_card": true, "show_description_on_cards": false
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false
     }
   ],
   "effects": [
@@ -53,10 +40,8 @@
   ],
   "character_triggers": [
     {
-      
       "id": "MoltenEncasementSynthesis.triggerUpgrades0",
       "descriptions": {
-        "key": "CardUpgradeData_descriptionKey-76809d53e23e71a7-d27d16f6ea763254180c48fca54bf833-v2",
         "english": "Apply [stealth] [effect0.status0.power] to friendly units.",
         "french": "Confère <b>Dissimulation</b> [effect0.status0.power] aux unités alliées.",
         "german": "Wende [effect0.status0.power] <b>Tarnung</b> auf verbündete Einheiten an.",

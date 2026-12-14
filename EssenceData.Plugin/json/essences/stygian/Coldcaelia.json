@@ -9,32 +9,19 @@
   "upgrades": [
     {
       "id": "MonsterColdstingSirenSynthesis",
-      "titles": {
-        "key": "CharacterData_nameKey-bea799cc72bdddd1-4662d8efeb786184986f83a6da8d07e7-v2",
-        "english": "Coldcaelia",
-        "french": "Caelia de glace",
-        "german": "Kalcelia",
-        "russian": "Ледяная силия",
-        "portuguese": "Gelaelia",
-        "chinese": "寒流",
-        "spanish": "Caelia gélida",
-        "chinese_traditional": "寒凱利亞",
-        "korean": "콜드 카엘리아",
-        "japanese": "コールドカエリア"
-      },
       "descriptions": {
-        "key": "CardUpgradeData_upgradeDescriptionKey-d366cda86fae32ba-b030925b7ff30f642b4a72b5e8f8afa4-v2",
-        "english": "+10[health] and '[strike]: Apply [frostbite] 3 to the attacked unit.'",
-        "french": "+10[health] et <b>Frappe</b> : inflige <b>Gelure</b> 3 à l'unité attaquée.",
-        "german": "+10[health] und „<b>Angriff</b>: Wende 3 <b>Frostschaden</b> auf die angegriffene Einheit an.“",
-        "russian": "+10[health] и «<b>Выпад</b>: накладывает 3 <b>обморожения</b> на атакованного бойца».",
-        "portuguese": "+10 de [health] e <b>Golpe</b>: aplica <b>Friagem</b> 3 à unidade atacada.'",
-        "chinese": "+10[health]，'[strike]：对被攻击的单位施加[frostbite] 3。"
+        "english": "+[bonushp][health] and '[strike]: Apply [frostbite] 3 to the attacked unit.'",
+        "french": "+[bonushp][health] et <b>Frappe</b> : inflige <b>Gelure</b> 3 à l'unité attaquée.",
+        "german": "+[bonushp][health] und „<b>Angriff</b>: Wende 3 <b>Frostschaden</b> auf die angegriffene Einheit an.“",
+        "russian": "+[bonushp][health] и «<b>Выпад</b>: накладывает 3 <b>обморожения</b> на атакованного бойца».",
+        "portuguese": "+[bonushp] de [health] e <b>Golpe</b>: aplica <b>Friagem</b> 3 à unidade atacada.'",
+        "chinese": "+[bonushp][health]，'[strike]：对被攻击的单位施加[frostbite] 3。"
       },
       "trigger_upgrades": [
         "@MonsterColdstingSirenSynthesis.triggerUpgrades0"
       ],
-      "hide_icon_on_card": true, "show_description_on_cards": false,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
       "bonus_hp": 10
     }
   ],
@@ -54,10 +41,8 @@
   ],
   "character_triggers": [
     {
-      
       "id": "MonsterColdstingSirenSynthesis.triggerUpgrades0",
       "descriptions": {
-        "key": "CardUpgradeData_descriptionKey-41a70578c81dcecd-b030925b7ff30f642b4a72b5e8f8afa4-v2",
         "english": "Apply [frostbite] [effect0.status0.power] to the attacked unit.",
         "french": "Inflige <b>Gelure</b> [effect0.status0.power] à l'unité attaquée.",
         "german": "Wende [effect0.status0.power] <b>Frostschaden</b> auf die angegriffene Einheit an.",

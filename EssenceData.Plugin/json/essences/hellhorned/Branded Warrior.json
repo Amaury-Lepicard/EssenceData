@@ -9,21 +9,7 @@
   "upgrades": [
     {
       "id": "MonsterChaosBasicSynthesis",
-      "titles": {
-        "key": "CharacterData_nameKey-299a287205950208-c4afac1bf1d093a4f871cf7eb20d5f2b-v2",
-        "english": "Branded Warrior",
-        "french": "Guerrier marqué",
-        "german": "Gebrandmarkter Krieger",
-        "russian": "Клейменый воин",
-        "portuguese": "Guerreiro Marcado",
-        "chinese": "烙印武士",
-        "spanish": "Guerrero marcado",
-        "chinese_traditional": "烙印戰士",
-        "korean": "낙인 찍힌 전사",
-        "japanese": "烙印の戦士"
-      },
       "descriptions": {
-        "key": "CardUpgradeData_upgradeDescriptionKey-263c09d98c45d766-9398798a569ab5c44a94ff87b92aedcd-v2",
         "english": "[slay]: Apply [rage] 3 to friendly units.",
         "french": "<b>Élimination</b> : Confère <b>Rage</b> 3 aux unités alliées.",
         "german": "<b>Besiegen</b>: Wende 3 <b>Wut</b> auf verbündete Einheiten an.",
@@ -34,7 +20,8 @@
       "trigger_upgrades": [
         "@MonsterChaosBasicSynthesis.triggerUpgrades0"
       ],
-      "hide_icon_on_card": true, "show_description_on_cards": false
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false
     }
   ],
   "effects": [
@@ -53,10 +40,8 @@
   ],
   "character_triggers": [
     {
-      
       "id": "MonsterChaosBasicSynthesis.triggerUpgrades0",
       "descriptions": {
-        "key": "CardUpgradeData_descriptionKey-4786a16037afd7de-9398798a569ab5c44a94ff87b92aedcd-v2",
         "english": "Apply [rage] 3 to friendly units.",
         "french": "Confère <b>Rage</b> 3 aux unités alliées.",
         "german": "Wende 3 <b>Wut</b> auf verbündete Einheiten an.",

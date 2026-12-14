@@ -9,21 +9,7 @@
   "upgrades": [
     {
       "id": "WelderHelperSynthesis",
-      "titles": {
-        "key": "CharacterData_nameKey-fd58491aba13bbdd-fbdb9442f0ec2054caf79f7b7c646a87-v2",
-        "english": "Welder Helper",
-        "french": "Assistant soudeur",
-        "german": "Schweißerbold",
-        "russian": "Помощник сварщика",
-        "portuguese": "Ajudante Soldador",
-        "chinese": "焊工助手",
-        "spanish": "Soldador ayudante",
-        "chinese_traditional": "焊接助手",
-        "korean": "용접 도우미",
-        "japanese": "ウェルダー・ヘルパー"
-      },
       "descriptions": {
-        "key": "CardUpgradeData_upgradeDescriptionKey-2bab5c7c24ce411d-80873b604a653c846a077ca65472f0b6-v2",
         "english": "[armor] 10 and '[summon]: Apply [armor] 10 to friendly units.'",
         "french": "<b>Armure</b> 10 et '<b>Invocation</b> : Confère <b>Armure</b> 10 aux unités alliées.'",
         "german": "10 <b>Rüstung</b> und „<b>Rufen</b>: Wende 10 <b>Rüstung</b> auf verbündete Einheiten an.“",
@@ -40,7 +26,8 @@
       "trigger_upgrades": [
         "@WelderHelperSynthesis.triggerUpgrades0"
       ],
-      "hide_icon_on_card": true, "show_description_on_cards": false
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false
     }
   ],
   "effects": [
@@ -59,10 +46,8 @@
   ],
   "character_triggers": [
     {
-      
       "id": "WelderHelperSynthesis.triggerUpgrades0",
       "descriptions": {
-        "key": "CardUpgradeData_descriptionKey-0e3a95712a5c1421-80873b604a653c846a077ca65472f0b6-v2",
         "english": "Apply [armor] [effect0.status0.power] to friendly units.",
         "french": "Confère <b>Armure</b> [effect0.status0.power] aux unités alliées.",
         "german": "Wende [effect0.status0.power] <b>Rüstung</b> auf verbündete Einheiten an.",

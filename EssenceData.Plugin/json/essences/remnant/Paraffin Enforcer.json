@@ -9,21 +9,7 @@
   "upgrades": [
     {
       "id": "ParafinEnforcerSynthesis",
-      "titles": {
-        "key": "CharacterData_nameKey-18710078b1ac1b9a-76133b80e16423d48b8c011dd15f276b-v2",
-        "english": "Paraffin Enforcer",
-        "french": "Exécuteur de paraffine",
-        "german": "Paraffin-Vollstrecker",
-        "russian": "Парафиновый вышибала",
-        "portuguese": "Cabo Parafina",
-        "chinese": "石蜡执法者",
-        "spanish": "Vigilante de parafina",
-        "chinese_traditional": "石蠟執法者",
-        "korean": "파라핀 집행자",
-        "japanese": "パラフィン・エンフォーサー"
-      },
       "descriptions": {
-        "key": "CardUpgradeData_upgradeDescriptionKey-1e816c15ae610c6c-4a1416b4a5ebb8c4187ac387f54f175a-v2",
         "english": "[burnout] 2 and '[strike]: Apply [rage] 3 to friendly [burnout] units.'",
         "french": "<b>Consumation</b> 2 et '<b>Frappe</b> : Confère <b>Rage</b> 3 aux unités alliées avec <b>Consumation</b>.'",
         "german": "2 <b>Ausbrennen</b> und „<b>Angriff</b>: Wende 3 <b>Wut</b> auf verbündete <b>Ausbrennen</b>-Einheiten an.“",
@@ -40,7 +26,8 @@
       "trigger_upgrades": [
         "@ParafinEnforcerSynthesis.triggerUpgrades0"
       ],
-      "hide_icon_on_card": true, "show_description_on_cards": false
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false
     }
   ],
   "effects": [
@@ -62,10 +49,8 @@
   ],
   "character_triggers": [
     {
-      
       "id": "ParafinEnforcerSynthesis.triggerUpgrades0",
       "descriptions": {
-        "key": "CardUpgradeData_descriptionKey-4838b943fa6f04ba-4a1416b4a5ebb8c4187ac387f54f175a-v2",
         "english": "Apply [rage] [effect0.status0.power] to friendly [burnout] units.",
         "french": "Confère <b>Rage</b> [effect0.status0.power] aux unités alliées avec <b>Consumation</b>.",
         "german": "Wende [effect0.status0.power] <b>Wut</b> auf verbündete <b>Ausbrennen</b>-Einheiten an.",

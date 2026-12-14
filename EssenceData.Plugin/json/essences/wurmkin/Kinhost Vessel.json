@@ -9,21 +9,7 @@
   "upgrades": [
     {
       "id": "MonsterKinhostVesselSynthesis",
-      "titles": {
-        "key": "CharacterData_nameKey-7f23d3f04cda86b0-92c3e0fbcdc57b441ae72be7873e503d-v2",
-        "english": "Kinhost Vessel",
-        "french": "Réceptacle hôtespèce",
-        "german": "Versiegelter Wirtling",
-        "russian": "Сосуд Главы рода",
-        "portuguese": "Receptáculo do Hospedeiro",
-        "chinese": "亲族宿主容器",
-        "spanish": "Cascarón de portador de estirpe",
-        "chinese_traditional": "親族宿主容器",
-        "korean": "킨호스트 그릇",
-        "japanese": "キンホスト・ヴェッセル"
-      },
       "descriptions": {
-        "key": "CardUpgradeData_upgradeDescriptionKey-1d952ede12bce2ee-e5ba36e9c72efe94e954be18e7777f4c-v2",
         "english": "[armor] 10 and '[strike]: Apply [corruptpoison] 1 to enemy units.'",
         "french": "<b>Armure</b> 10 et '<b>Frappe</b> : Inflige <b>Fauchage</b> 1 aux unités ennemies.'",
         "german": "10 <b>Rüstung</b> und „<b>Angriff</b>: Wende 1 <b>Schnitter</b> auf gegnerische Einheiten an.“",
@@ -40,7 +26,8 @@
       "trigger_upgrades": [
         "@MonsterKinhostVesselSynthesis.triggerUpgrades0"
       ],
-      "hide_icon_on_card": true, "show_description_on_cards": false
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false
     }
   ],
   "effects": [
@@ -59,10 +46,8 @@
   ],
   "character_triggers": [
     {
-      
       "id": "MonsterKinhostVesselSynthesis.triggerUpgrades0",
       "descriptions": {
-        "key": "CardUpgradeData_descriptionKey-268b2420b42d4628-e5ba36e9c72efe94e954be18e7777f4c-v2",
         "english": "Apply [corruptpoison] 1 to enemy units.",
         "french": "Inflige <b>Fauchage</b> 1 aux unités ennemies.",
         "german": "Wende 1 <b>Schnitter</b> auf gegnerische Einheiten an.",

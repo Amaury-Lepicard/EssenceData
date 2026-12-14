@@ -9,21 +9,7 @@
   "upgrades": [
     {
       "id": "WicklessBaronSynthesis",
-      "titles": {
-        "key": "CharacterData_nameKey-837d46c859c1aa30-82836a82286061a4aa74ea48a84ddb78-v2",
-        "english": "Wickless Baron",
-        "french": "Baron sans-mèche",
-        "german": "Dochtloser Baron",
-        "russian": "Барон Безфитильник",
-        "portuguese": "Barão Despaviado",
-        "chinese": "无芯男爵",
-        "spanish": "Barón sin mecha",
-        "chinese_traditional": "無芯者男爵",
-        "korean": "심지 없는 남작",
-        "japanese": "ウィックレス男爵"
-      },
       "descriptions": {
-        "key": "CardUpgradeData_upgradeDescriptionKey-41d82cb80c6c2882-e1214798973c0624880ae39110a3cc6f-v2",
         "english": "[harvest]: +2[attack] and +2[health].",
         "french": "<b>Récolte</b> : +2[attack] et +2[health].",
         "german": "<b>Ernte</b>: +2[attack] und +2[health].",
@@ -34,7 +20,8 @@
       "trigger_upgrades": [
         "@WicklessBaronSynthesis.triggerUpgrades0"
       ],
-      "hide_icon_on_card": true, "show_description_on_cards": false
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false
     },
     {
       "id": "Plus2Attack2HealthSynthesis",
@@ -52,10 +39,8 @@
   ],
   "character_triggers": [
     {
-      
       "id": "WicklessBaronSynthesis.triggerUpgrades0",
       "descriptions": {
-        "key": "CardUpgradeData_descriptionKey-8f9e0658d62715c1-e1214798973c0624880ae39110a3cc6f-v2",
         "english": "+[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health].",
         "french": "+[effect0.upgrade.bonusdamage][attack] et +[effect0.upgrade.bonushp][health].",
         "german": "+[effect0.upgrade.bonusdamage][attack] und +[effect0.upgrade.bonushp][health].",

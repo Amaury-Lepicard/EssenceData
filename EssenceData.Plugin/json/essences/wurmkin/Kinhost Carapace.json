@@ -9,32 +9,19 @@
   "upgrades": [
     {
       "id": "MonsterKinhostCarapaceSynthesis",
-      "titles": {
-        "key": "CharacterData_nameKey-c08b7ef3bb7dbc2c-c92e2b2ab06bce9418a76b855e4046a1-v2",
-        "english": "Kinhost Carapace",
-        "french": "Carapace hôtespèce",
-        "german": "Gepanzerter Wirtling",
-        "russian": "Панцирь хранителя рода",
-        "portuguese": "Carapaça do Hospedeiro",
-        "chinese": "亲族宿主甲壳",
-        "spanish": "Caparazón de portador de estirpe",
-        "chinese_traditional": "親族宿主甲殼",
-        "korean": "킨호스트 갑각",
-        "japanese": "キンホスト・キャラペイス"
-      },
       "descriptions": {
-        "key": "CardUpgradeData_upgradeDescriptionKey-559c8b8ccd06fa08-ba0aececf3646144488bc20711b10dcb-v2",
-        "english": "[summon]: +10[attack] and +10[health].",
-        "french": "<b>Invocation</b> : +10[attack] et +10[health].",
-        "german": "<b>Rufen</b>: +10[attack] und +10[health].",
-        "russian": "<b>Призыв</b>: +10[attack] и +10[health].",
-        "portuguese": "<b>Invocar</b>: +10 de [attack] e +10 de [health].",
-        "chinese": "[summon]：+10[attack]，+10[health]。"
+        "english": "[summon]: +1[bonusdamage][attack] and +1[bonushp][health].",
+        "french": "<b>Invocation</b> : +1[bonusdamage][attack] et +1[bonushp][health].",
+        "german": "<b>Rufen</b>: +1[bonusdamage][attack] und +1[bonushp][health].",
+        "russian": "<b>Призыв</b>: +1[bonusdamage][attack] и +1[bonushp][health].",
+        "portuguese": "<b>Invocar</b>: +1[bonusdamage] de [attack] e +1[bonushp] de [health].",
+        "chinese": "[summon]：+1[bonusdamage][attack]，+1[bonushp][health]。"
       },
       "trigger_upgrades": [
         "@MonsterKinhostCarapaceSynthesis.triggerUpgrades0"
       ],
-      "hide_icon_on_card": true, "show_description_on_cards": false
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false
     },
     {
       "id": "Plus10Attack10HealthSynthesis",
@@ -52,10 +39,8 @@
   ],
   "character_triggers": [
     {
-      
       "id": "MonsterKinhostCarapaceSynthesis.triggerUpgrades0",
       "descriptions": {
-        "key": "CardUpgradeData_descriptionKey-dd6b815aeceb99e1-ba0aececf3646144488bc20711b10dcb-v2",
         "english": "+10[attack] and +10[health].",
         "french": "+10[attack] et +10[health].",
         "german": "+10[attack] und +10[health].",

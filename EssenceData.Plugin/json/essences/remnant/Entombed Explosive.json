@@ -9,21 +9,7 @@
   "upgrades": [
     {
       "id": "MonsterTombExplodingSynthesis",
-      "titles": {
-        "key": "CharacterData_nameKey-40ce699a854420ba-585e1205f6cc16144a303d0d7196ac7b-v2",
-        "english": "Entombed Explosive",
-        "french": "Explosif enseveli",
-        "german": "Eingebetteter Sprengstoff",
-        "russian": "Вплавленная взрывчатка",
-        "portuguese": "Explosivo Interior",
-        "chinese": "蜡封炸弹",
-        "spanish": "Explosivo contenido",
-        "chinese_traditional": "埋葬爆裂",
-        "korean": "매장된 폭발물",
-        "japanese": "体内爆弾"
-      },
       "descriptions": {
-        "key": "CardUpgradeData_upgradeDescriptionKey-0545b0446bac453b-6dad9319f9f0c064cad0b5b2ac6ca64d-v2",
         "english": "[extinguish]: Deal 50 damage to the front enemy unit.",
         "french": "<b>Extinction</b> : Inflige 50 dégâts à l'unité ennemie en première ligne.",
         "german": "</b>Erlöschen</b>: Füge der vordersten gegnerischen Einheit 50 Schaden zu.",
@@ -34,7 +20,8 @@
       "trigger_upgrades": [
         "@MonsterTombExplodingSynthesis.triggerUpgrades0"
       ],
-      "hide_icon_on_card": true, "show_description_on_cards": false
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false
     }
   ],
   "effects": [
@@ -48,7 +35,6 @@
   ],
   "character_triggers": [
     {
-      
       "id": "MonsterTombExplodingSynthesis.triggerUpgrades0",
       "trigger": "on_death",
       "effects": [

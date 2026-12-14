@@ -9,32 +9,19 @@
   "upgrades": [
     {
       "id": "MonsterMagicTotemSynthesis",
-      "titles": {
-        "key": "CharacterData_nameKey-00857b91c85bd114-e4091c4b86bbd1244823c88421760583-v2",
-        "english": "Molluscmage",
-        "french": "Limage",
-        "german": "Molluskmagier",
-        "russian": "Моллюскомаг",
-        "portuguese": "Magolusco",
-        "chinese": "软体法师",
-        "spanish": "Magolusco",
-        "chinese_traditional": "軟體魔法師",
-        "korean": "연체 마법사",
-        "japanese": "モラスクメイジ"
-      },
       "descriptions": {
-        "key": "CardUpgradeData_upgradeDescriptionKey-cf3448cf40d50209-13f1e281737b32f448ebf4e6152caa15-v2",
-        "english": "+5[attack], +3[health], and '+10 [magicpower] on this floor.'",
-        "french": "+5[attack], +3[health] et '+10 <b>Puissance magique</b> à ce niveau.'",
-        "german": "+5[attack], +3[health], und „+10 <nobr><b>magische Kraft</b></nobr> auf dieser Ebene.“",
-        "russian": "+5[attack], +3[health] и «+10 к <nobr><b>силе магии</b></nobr> на этом этаже».",
-        "portuguese": "+5 de [attack], +3 de [health] e +10 <nobr><b>Poder Mágico</b></nobr> neste andar.",
-        "chinese": "+5[attack]，+3[health]，'本层 +10 点[magicpower]。'"
+        "english": "+[bonusdamage][attack], +[bonushp][health], and '+10 [magicpower] on this floor.'",
+        "french": "+[bonusdamage][attack], +[bonushp][health] et '+10 <b>Puissance magique</b> à ce niveau.'",
+        "german": "+[bonusdamage][attack], +[bonushp][health], und „+10 <nobr><b>magische Kraft</b></nobr> auf dieser Ebene.“",
+        "russian": "+[bonusdamage][attack], +[bonushp][health] и «+10 к <nobr><b>силе магии</b></nobr> на этом этаже».",
+        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health] e +10 <nobr><b>Poder Mágico</b></nobr> neste andar.",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，'本层 +10 点[magicpower]。'"
       },
       "room_modifier_upgrades": [
         "@MonsterMagicTotemSynthesis.roomModifierUpgrades0"
       ],
-      "hide_icon_on_card": true, "show_description_on_cards": false,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
       "bonus_damage": 5,
       "bonus_hp": 3
     }
@@ -43,7 +30,6 @@
     {
       "id": "MonsterMagicTotemSynthesis.roomModifierUpgrades0",
       "extra_body_tooltips": {
-        "key": "ModifyCard_MagicalPower_TooltipBody",
         "english": "Increases the amount of damage dealt and health restored by spells.",
         "french": "Augmente la quantité de dommages infligés et de PV restaurés par les sorts.",
         "german": "Erhöht die Menge an zugefügtem Schaden und wiederhergestellter Gesundheit durch Zauber.",
@@ -56,7 +42,6 @@
         "japanese": "呪文によるダメージと体力の回復量を増加させる。"
       },
       "extra_title_tooltips": {
-        "key": "ModifyCard_MagicalPower_TooltipTitle",
         "english": "Magic Power",
         "french": "Puissance magique",
         "german": "Magische Kraft",

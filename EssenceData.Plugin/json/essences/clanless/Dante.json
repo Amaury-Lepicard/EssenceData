@@ -41,7 +41,6 @@
   ],
   "character_triggers": [
     {
-
       "id": "MonsterDanteSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Add 1 <b>Dante's Candle</b> to your hand.",

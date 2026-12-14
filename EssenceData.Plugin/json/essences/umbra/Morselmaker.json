@@ -9,32 +9,19 @@
   "upgrades": [
     {
       "id": "MonsterGorgerSynthesis",
-      "titles": {
-        "key": "CharacterData_nameKey-e1de3643e5433e91-d77a8ade152623a4ebb75fa1579408c4-v2",
-        "english": "Morselmaker",
-        "french": "Créateur de sous-bistres",
-        "german": "Nuggetformer",
-        "russian": "Творец заморышей",
-        "portuguese": "Criador de Lanchos",
-        "chinese": "影裔制造者",
-        "spanish": "Creapinchos",
-        "chinese_traditional": "莫塞爾製造者",
-        "korean": "그림자 생성기",
-        "japanese": "モーゼルメイカー"
-      },
       "descriptions": {
-        "key": "CardUpgradeData_upgradeDescriptionKey-aa8d84ef0e92f3fa-854bf5855678a184d9b7a461a859515a-v2",
-        "english": "+5[health] and '[resolve]: +6[attack] and +6[health].'",
-        "french": "+5[health] et '<b>Résolution</b> : +6[attack] et +6[health].'",
-        "german": "+5[health] und „<b>Verrechnen</b>: +6[attack] und +6[health].“",
-        "russian": "+5[health] и «<b>Решимость</b>: +6[attack] и +6[health]».",
-        "portuguese": "+5 de [health] e <b>Resolução</b>: +6 de [attack] e +6 de [health].",
-        "chinese": "+5[health]，'[resolve]：+6[attack]，+6[health]。'"
+        "english": "+[bonushp][health] and '[resolve]: +6[attack] and +6[health].'",
+        "french": "+[bonushp][health] et '<b>Résolution</b> : +6[attack] et +6[health].'",
+        "german": "+[bonushp][health] und „<b>Verrechnen</b>: +6[attack] und +6[health].“",
+        "russian": "+[bonushp][health] и «<b>Решимость</b>: +6[attack] и +6[health]».",
+        "portuguese": "+[bonushp] de [health] e <b>Resolução</b>: +6 de [attack] e +6 de [health].",
+        "chinese": "+[bonushp][health]，'[resolve]：+6[attack]，+6[health]。'"
       },
       "trigger_upgrades": [
         "@MonsterGorgerSynthesis.triggerUpgrades0"
       ],
-      "hide_icon_on_card": true, "show_description_on_cards": false,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
       "bonus_hp": 5
     },
     {
@@ -53,10 +40,8 @@
   ],
   "character_triggers": [
     {
-      
       "id": "MonsterGorgerSynthesis.triggerUpgrades0",
       "descriptions": {
-        "key": "CardUpgradeData_descriptionKey-7773c98bf7364c73-854bf5855678a184d9b7a461a859515a-v2",
         "english": "+[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health].",
         "french": "+[effect0.upgrade.bonusdamage][attack] et +[effect0.upgrade.bonushp][health].",
         "german": "+[effect0.upgrade.bonusdamage][attack] und +[effect0.upgrade.bonushp][health].",
