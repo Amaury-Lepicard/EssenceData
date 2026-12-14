@@ -10,7 +10,6 @@
     {
       "id": "WiltingSapwoodSynthesis",
       "titles": {
-        "key": "CharacterData_nameKey-9928b9723dd4d829-75a16e1d56f5f7d4aad752990daadad9-v2",
         "english": "Wilting Sapwood",
         "french": "Boissève flétrissant",
         "german": "Welkendes Saftholz",
@@ -23,7 +22,6 @@
         "japanese": "ウィルティング・サップウッド"
       },
       "descriptions": {
-        "key": "CardUpgradeData_upgradeDescriptionKey-207cc6874266b88e-977e66b1f567dc240ac90683ba5f5fe9-v2",
         "english": "+5[attack], +10[health], and -2[ember].",
         "french": "+5[attack], +10[health] et -2[ember].",
         "german": "+5[attack], +10[health], und -2[ember].",

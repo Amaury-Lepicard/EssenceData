@@ -10,7 +10,6 @@
     {
       "id": "WildwoodCustodianSynthesis",
       "titles": {
-        "key": "CharacterData_nameKey-207d81c5f9dc835e-1a611d74a82ff864591634f920c20477-v2",
         "english": "Wildwood Custodian",
         "french": "Gardien du Boissauvage",
         "german": "Wildholzhüter",
@@ -23,7 +22,6 @@
         "japanese": "ワイルドウッド・カストディアン"
       },
       "descriptions": {
-        "key": "CardUpgradeData_upgradeDescriptionKey-8d97ed436a1502d9-e820006c0bd236649997a9933e8a050e-v2",
         "english": "Draw +1 each turn.",
         "french": "Piochez +1 à chaque tour.",
         "german": "Ziehe jeden Zug + 1 Karte.",

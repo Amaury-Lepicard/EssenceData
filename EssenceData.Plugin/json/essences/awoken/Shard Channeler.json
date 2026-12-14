@@ -9,21 +9,7 @@
   "upgrades": [
     {
       "id": "ShardChannelerSynthesis",
-      "titles": {
-        "key": "CharacterData_nameKey-44800192a2ad89e1-07bef0b8712e5374e9f1e20f1b06367a-v2",
-        "english": "Shard Channeler",
-        "french": "Pyroccultiste",
-        "german": "Splitterokkultist",
-        "russian": "Заклинатель осколков",
-        "portuguese": "Canalizador de Fragmentos",
-        "chinese": "碎片通灵者",
-        "spanish": "Canalizador de fragmentos",
-        "chinese_traditional": "碎片引導者",
-        "korean": "파편 연결자",
-        "japanese": "シャード・チャネラー"
-      },
       "descriptions": {
-        "key": "CardUpgradeData_upgradeDescriptionKey-510fe2b66c36da1c-06465d9418210b7479be929e5901968b-v2",
         "english": "[spikes] 5 and '[resolve]: Apply [spikes] 2 to friendly units.'",
         "french": "<b>Épines</b> 5 et '<b>Résolution</b> : Confère <b>Épines</b> 2 aux unités alliées.'",
         "german": "5 <b>Dornen</b> und „<b>Verrechnen</b>: Wende 2 <b>Dornen</b> auf verbündete Einheiten an.“",
@@ -64,7 +50,6 @@
 
       "id": "ShardChannelerSynthesis.triggerUpgrades0",
       "descriptions": {
-        "key": "CardUpgradeData_descriptionKey-50589a6dfb7fd40d-06465d9418210b7479be929e5901968b-v2",
         "english": "Apply [spikes] [effect0.status0.power] to friendly units.",
         "french": "Confère <b>Épines</b> [effect0.status0.power] aux unités alliées.",
         "german": "Wende [effect0.status0.power] <b>Dornen</b> auf verbündete Einheiten an.",

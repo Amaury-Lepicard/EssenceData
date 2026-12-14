@@ -9,21 +9,7 @@
   "upgrades": [
     {
       "id": "VinemotherSynthesis",
-      "titles": {
-        "key": "CharacterData_nameKey-242a5d834a103550-4897cd510030002429615e2de7c30d6d-v2",
-        "english": "Vinemother",
-        "french": "Sarmenteuse",
-        "german": "Rankenmutter",
-        "russian": "Мать лоз",
-        "portuguese": "Mãe-Vinha",
-        "chinese": "藤蔓之母",
-        "spanish": "Enredadera madre",
-        "chinese_traditional": "藤蔓之母",
-        "korean": "덩굴 대모",
-        "japanese": "ヴァインマザー"
-      },
       "descriptions": {
-        "key": "CardUpgradeData_upgradeDescriptionKey-04dade81ab42ffb9-d9860d3f4a9221d448e8a62bce28a47c-v2",
         "english": "+10[health] and '[summon]: Add 3 <b>Sting</b> spells to your hand.'",
         "french": "+10[health] et '<b>Invocation</b> : Ajoute 3 sorts <b>Piqûre</b> à votre main.'",
         "german": "+10[health] und „<b>Rufen</b>: Nimm 3 <b>Stachel</b>-Zauber auf die Hand.“",
@@ -58,7 +44,6 @@
 
       "id": "VinemotherSynthesis.triggerUpgrades0",
       "descriptions": {
-        "key": "CardUpgradeData_descriptionKey-644ec3d8860e4167-d9860d3f4a9221d448e8a62bce28a47c-v2",
         "english": "Add 3 <b>Sting</b> spells to your hand.",
         "french": "Ajoute 3 sorts <b>Piqûre</b> à votre main.",
         "german": "Nimm 3 <b>Stachel</b>-Zauber auf die Hand.",

@@ -9,21 +9,7 @@
   "upgrades": [
     {
       "id": "ShatteredShellSynthesis",
-      "titles": {
-        "key": "CharacterData_nameKey-9cf218ea88d1e9af-4834dd190672177429a719136c12d90d-v2",
-        "english": "Shattered Shell",
-        "french": "Carapace brisée",
-        "german": "Zerborstene Hülle",
-        "russian": "Расколотый панцирь",
-        "portuguese": "Casco Quebrado",
-        "chinese": "破碎坚壳",
-        "spanish": "Coraza fracturada",
-        "chinese_traditional": "破碎外殼",
-        "korean": "조각난 껍질",
-        "japanese": "シャタード・シェル"
-      },
       "descriptions": {
-        "key": "CardUpgradeData_upgradeDescriptionKey-f3f171c835950d20-001b80fa9d87a5548b74224c47e61f3b-v2",
         "english": "+3[attack], +10[health], and '[slay]: +3[attack].'",
         "french": "+3[attack], +10[health] et '<b>Élimination</b> : +3[attack].'",
         "german": "+3[attack], +10[health] und „<b>Besiegen</b>: +3[attack].“",
@@ -57,7 +43,6 @@
 
       "id": "ShatteredShellSynthesis.triggerUpgrades0",
       "descriptions": {
-        "key": "CardUpgradeData_descriptionKey-cdc17828ee54ed05-001b80fa9d87a5548b74224c47e61f3b-v2",
         "english": "+[effect0.upgrade.bonusdamage][attack].",
         "french": "+[effect0.upgrade.bonusdamage][attack].",
         "german": "+[effect0.upgrade.bonusdamage][attack].",
