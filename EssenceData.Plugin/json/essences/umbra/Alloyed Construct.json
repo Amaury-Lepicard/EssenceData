@@ -52,10 +52,10 @@
       "id": "AlloyedConstructSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Gain [spark] 1.",
-        "french": "Octroie <b>Combustible</b> 1.",
-        "german": "Erhalte 1 <b>Brennstoff</b>.",
-        "russian": "Дает 1 <b>топливо</b>.",
-        "portuguese": "Receba <b>Combustível</b> 1.",
+        "french": "Octroie [spark] 1.",
+        "german": "Erhalte 1 [spark].",
+        "russian": "Дает 1 [spark].",
+        "portuguese": "Receba [spark] 1.",
         "chinese": "获得[spark] 1。"
       },
       "trigger": "on_feed",

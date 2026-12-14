@@ -11,10 +11,10 @@
       "id": "MonsterColdstingSirenSynthesis",
       "descriptions": {
         "english": "+[bonushp][health] and '[strike]: Apply [frostbite] 3 to the attacked unit.'",
-        "french": "+[bonushp][health] et <b>Frappe</b> : inflige [frostbite] 3 à l'unité attaquée.",
+        "french": "+[bonushp][health] et [strike]: inflige [frostbite] 3 à l'unité attaquée.",
         "german": "+[bonushp][health] und „[strike]: Wende 3 [frostbite] auf die angegriffene Einheit an.“",
         "russian": "+[bonushp][health] и «[strike]: накладывает 3 [frostbite] на атакованного бойца».",
-        "portuguese": "+[bonushp] de [health] e <b>Golpe</b>: aplica [frostbite] 3 à unidade atacada.'",
+        "portuguese": "+[bonushp] de [health] e [strike]: aplica [frostbite] 3 à unidade atacada.'",
         "chinese": "+[bonushp][health]，'[strike]：对被攻击的单位施加[frostbite] 3。"
       },
       "trigger_upgrades": [

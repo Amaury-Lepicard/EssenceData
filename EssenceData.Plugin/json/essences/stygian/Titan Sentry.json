@@ -11,7 +11,7 @@
       "id": "MonsterRuneboundProtectorSynthesis",
       "descriptions": {
         "english": "+[bonushp][health] and '[revenge]: Apply [frostbite] 3 to enemy units.'",
-        "french": "+[bonushp][health] et '<b>Vengeance</b> : Inflige [frostbite] 3 aux unités ennemies.'",
+        "french": "+[bonushp][health] et '[revenge]: Inflige [frostbite] 3 aux unités ennemies.'",
         "german": "+[bonushp][health] und „[revenge]: Wende 3 [frostbite] auf gegnerische Einheiten an.“",
         "russian": "+[bonushp][health] и «[revenge]: накладывает на вражеских бойцов 3 [frostbite]».",
         "portuguese": "+[bonushp] de [health] e [revenge]: aplica [frostbite] 3 às unidades inimigas.",

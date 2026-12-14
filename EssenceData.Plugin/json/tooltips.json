@@ -11,5 +11,37 @@
       "id": "tooltip_synthesis",
       "path": "assets/ui/tooltip_synthesis.png"
     }
+  ],
+  "additional_tooltips": [
+    {
+      "isTipTooltip": false,
+      "id": "cultivate",
+      "descriptions": {
+        "english": "Increase the [attack] and [health] of a non-morsel friendly unit with the lowest health by the <b>Cultivate</b> value.",
+        "french": "Augmente l'[attack] et les [health] de l'allié non sous-bistre ayant le moins de PV de la valeur <b>Culture</b>.",
+        "german": "Erhöhe [attack] und [health] einer verbündeten Nicht-Nugget-Einheit mit der niedrigsten Gesundheit um den <b>Kultivieren</b>-Wert.",
+        "russian": "Повышает [attack] и [health] союзника не-заморыша с наименьшим здоровьем на показатель <b>культивации</b>.",
+        "portuguese": "Aumenta o [attack] e a [health] de uma unidade aliada que não seja um Lancho com a menor quantidade de vida pelo valor de <b>Cultivar</b>.",
+        "chinese": "提高生命值最少的友方非影裔单位的[attack]和[health]，数值与<b>滋养</b>层数相同。",
+        "spanish": "Aumenta el [attack] y [health] de la unidad aliada no pincho con menor salud en el valor de <b>Cultivo</b>.",
+        "chinese_traditional": "使生命值最低的非莫塞爾友方單位的[attack]和[health]增加等同於<b>培育</b>值的數量。",
+        "korean": "<b>배양</b> 누적 수치만큼 체력이 가장 낮은 작은 그림자 외의 아군 유닛의 [attack]과 [health]이 증가합니다.",
+        "japanese": "体力が一番低い非モーゼルの味方ユニットの[attack]と[health]を<b>培養</b>と等しい値で増加させる。"
+      },
+      "titles": {
+        "english": "<b>Cultivate</b>",
+        "french": "<b>Culture</b>",
+        "german": "<b>Kultivieren</b>",
+        "russian": "<b>Культивация</b>",
+        "portuguese": "<b>Cultivar</b>",
+        "chinese": "<b>滋养</b>",
+        "spanish": "<b>Cultivo</b>",
+        "chinese_traditional": "<b>培育</b>",
+        "korean": "<b>배양</b>",
+        "japanese": "<b>培養</b>"
+      },
+      "style": "default"
+    }
   ]
+
 }

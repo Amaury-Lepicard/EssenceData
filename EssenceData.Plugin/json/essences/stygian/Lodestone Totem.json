@@ -10,12 +10,12 @@
     {
       "id": "MonsterFrozenTotemSynthesis",
       "descriptions": {
-        "english": "+[costreduction][ember] and '[incant]: Apply [sap] 1 to enemy units.'",
-        "french": "+[costreduction][ember] et <b>Incantation</b> : inflige [sap] 1 aux unités ennemies.",
-        "german": "+[costreduction][ember] und „[incant]: Wende 1 [sap] auf gegnerische Einheiten an.“",
-        "russian": "+[costreduction][ember] и «[incant]: накладывает на вражеских бойцов 1 [sap]».",
-        "portuguese": "+[costreduction] de [ember] e [incant]: aplica [sap] 1 às unidades inimigas.'",
-        "chinese": "+[costreduction][ember]，'[incant]：对所有敌方单位施加[sap] 1。'"
+        "english": "+[costreductionabs][ember] and '[incant]: Apply [sap] 1 to enemy units.'",
+        "french": "+[costreductionabs][ember] et [incant]: inflige [sap] 1 aux unités ennemies.",
+        "german": "+[costreductionabs][ember] und „[incant]: Wende 1 [sap] auf gegnerische Einheiten an.“",
+        "russian": "+[costreductionabs][ember] и «[incant]: накладывает на вражеских бойцов 1 [sap]».",
+        "portuguese": "+[costreductionabs] de [ember] e [incant]: aplica [sap] 1 às unidades inimigas.'",
+        "chinese": "+[costreductionabs][ember]，'[incant]：对所有敌方单位施加[sap] 1。'"
       },
       "trigger_upgrades": [
         "@MonsterFrozenTotemSynthesis.triggerUpgrades0"

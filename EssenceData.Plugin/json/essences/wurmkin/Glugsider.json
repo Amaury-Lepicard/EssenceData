@@ -11,7 +11,7 @@
       "id": "MonsterGlugsiderSynthesis",
       "descriptions": {
         "english": "+[bonushp][health], +[bonussize][size], and '[revenge]: Apply [corruptpoison] 5 to the attacking unit.'",
-        "french": "+[bonushp][health], +[bonussize][size] et '<b>Vengeance</b> : Inflige [corruptpoison] 5 à l'unité qui attaque.'",
+        "french": "+[bonushp][health], +[bonussize][size] et '[revenge]: Inflige [corruptpoison] 5 à l'unité qui attaque.'",
         "german": "+[bonushp][health], +[bonussize][size] und „[revenge]: Wende 5 [corruptpoison] auf die angreifende Einheit an.“",
         "russian": "+[bonushp][health], +[bonussize][size] и «[revenge]: накладывает на атакующего бойца 5 зарядов [corruptpoison]».",
         "portuguese": "+[bonushp] de [health], +[bonussize] de [size] e [revenge]: aplica [corruptpoison] 5 à unidade atacante.",

@@ -10,12 +10,12 @@
     {
       "id": "MonsterEelGorgonSynthesis",
       "descriptions": {
-        "english": "[multistrike] 1 and +[costreduction][ember].",
-        "french": "[multistrike] 1 et +[costreduction][ember].",
-        "german": "1 [multistrike] und +[costreduction][ember].",
-        "russian": "[multistrike] и +[costreduction][ember].",
-        "portuguese": "[multistrike] 1 e +[costreduction] de [ember].",
-        "chinese": "[multistrike] 1，费用 +[costreduction][ember]。"
+        "english": "[multistrike] 1 and +[costreductionabs][ember].",
+        "french": "[multistrike] 1 et +[costreductionabs][ember].",
+        "german": "1 [multistrike] und +[costreductionabs][ember].",
+        "russian": "[multistrike] и +[costreductionabs][ember].",
+        "portuguese": "[multistrike] 1 e +[costreductionabs] de [ember].",
+        "chinese": "[multistrike] 1，费用 +[costreductionabs][ember]。"
       },
       "status_effect_upgrades": [
         {
