@@ -9,27 +9,14 @@
   "upgrades": [
     {
       "id": "HuskHermitSynthesis",
-      "titles": {
-        "english": "Husk Hermit",
-        "french": "Ermite carapacé",
-        "german": "Hülleneremit",
-        "russian": "Отшельница",
-        "portuguese": "Eremita Carapaça",
-        "chinese": "坚壳隐者",
-        "spanish": "Ermitaño hueco",
-        "chinese_traditional": "軀殼隱士",
-        "korean": "껍질 은자",
-        "japanese": "ハスク・ハーミット"
-      },
       "descriptions": {
-        "english": "+30[health].",
-        "french": "+30[health].",
-        "german": "+30[health].",
-        "russian": "+30[health].",
-        "portuguese": "+30 de [health].",
-        "chinese": "+30[health]。"
+        "english": "+[bonushp][health].",
+        "french": "+[bonushp][health].",
+        "german": "+[bonushp][health].",
+        "russian": "+[bonushp][health].",
+        "portuguese": "+[bonushp] de [health].",
+        "chinese": "+[bonushp][health]。"
       },
-      // butts
       "hide_icon_on_card": true,
       "show_description_on_cards": false,
       "bonus_hp": 30

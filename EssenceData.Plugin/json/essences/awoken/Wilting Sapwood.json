@@ -9,25 +9,13 @@
   "upgrades": [
     {
       "id": "WiltingSapwoodSynthesis",
-      "titles": {
-        "english": "Wilting Sapwood",
-        "french": "Boissève flétrissant",
-        "german": "Welkendes Saftholz",
-        "russian": "Иссыхающая кора",
-        "portuguese": "Alburno a Expirar",
-        "chinese": "枯萎白木",
-        "spanish": "Savio marchito",
-        "chinese_traditional": "凋零邊材木",
-        "korean": "시들어버린 껍질",
-        "japanese": "ウィルティング・サップウッド"
-      },
       "descriptions": {
-        "english": "+5[attack], +10[health], and -2[ember].",
-        "french": "+5[attack], +10[health] et -2[ember].",
-        "german": "+5[attack], +10[health], und -2[ember].",
-        "russian": "+5[attack], +10[health] и -2[ember].",
-        "portuguese": "+5 de [attack], +10 de [health] e -2 de [ember].",
-        "chinese": "+5[attack]，+10[health]，花费 -2[ember]。"
+        "english": "+[bonusdamage][attack], +[bonushp][health], and -[costreduction][ember].",
+        "french": "+[bonusdamage][attack], +[bonushp][health] et -[costreduction][ember].",
+        "german": "+[bonusdamage][attack], +[bonushp][health], und -[costreduction][ember].",
+        "russian": "+[bonusdamage][attack], +[bonushp][health] и -[costreduction][ember].",
+        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health] e -[costreduction] de [ember].",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，花费 -[costreduction][ember]。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

@@ -10,12 +10,12 @@
     {
       "id": "ShatteredShellSynthesis",
       "descriptions": {
-        "english": "+3[attack], +10[health], and '[slay]: +3[attack].'",
-        "french": "+3[attack], +10[health] et '<b>Élimination</b> : +3[attack].'",
-        "german": "+3[attack], +10[health] und „<b>Besiegen</b>: +3[attack].“",
-        "russian": "+3[attack], +10[health] и «<b>Убийство</b>: +3[attack]».",
-        "portuguese": "+3 de [attack], +10 de [health] e <b>Abater</b>: +3 de [attack].",
-        "chinese": "+3[attack]，+10[health]，'[slay]：+3[attack]。'"
+        "english": "+[bonusdamage][attack], +[bonushp][health], and '[slay]: +[bonusdamage][attack].'",
+        "french": "+[bonusdamage][attack], +[bonushp][health] et '<b>Élimination</b> : +[bonusdamage][attack].'",
+        "german": "+[bonusdamage][attack], +[bonushp][health] und „<b>Besiegen</b>: +[bonusdamage][attack].“",
+        "russian": "+[bonusdamage][attack], +[bonushp][health] и «<b>Убийство</b>: +[bonusdamage][attack]».",
+        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health] e <b>Abater</b>: +[bonusdamage] de [attack].",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，'[slay]：+[bonusdamage][attack]。'"
       },
       "trigger_upgrades": [
         "@ShatteredShellSynthesis.triggerUpgrades0"
@@ -40,7 +40,6 @@
   ],
   "character_triggers": [
     {
-
       "id": "ShatteredShellSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "+[effect0.upgrade.bonusdamage][attack].",

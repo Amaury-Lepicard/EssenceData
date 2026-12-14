@@ -47,7 +47,6 @@
   ],
   "character_triggers": [
     {
-
       "id": "ShardChannelerSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Apply [spikes] [effect0.status0.power] to friendly units.",

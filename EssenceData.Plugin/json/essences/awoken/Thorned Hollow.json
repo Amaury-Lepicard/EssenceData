@@ -10,12 +10,12 @@
     {
       "id": "MonsterIronMaidenSynthesis",
       "descriptions": {
-        "english": "+15[attack], +15[health], +1[size], and [spikes] 10.",
-        "french": "+15[attack], +15[health], +1[size] et <b>Épines</b> 10.",
-        "german": "+15[attack], +15[health], +1[size] und 10 <b>Dornen</b>.",
-        "russian": "+15[attack], +15[health], +1[size] и 10 слоев <b>шипов</b>.",
-        "portuguese": "+15 de [attack], +15 de [health], +1 de [size] e <b>Espinhos</b> 10.",
-        "chinese": "+15[attack]，+15[health]，+1[size]，[spikes] 10。"
+        "english": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], and [spikes] 10.",
+        "french": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] et <b>Épines</b> 10.",
+        "german": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] und 10 <b>Dornen</b>.",
+        "russian": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] и 10 слоев <b>шипов</b>.",
+        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health], +[bonussize] de [size] e <b>Espinhos</b> 10.",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，+[bonussize][size]，[spikes] 10。"
       },
       "status_effect_upgrades": [
         {

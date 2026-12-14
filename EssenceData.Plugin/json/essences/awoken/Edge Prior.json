@@ -37,7 +37,6 @@
   ],
   "character_triggers": [
     {
-
       "id": "EdgePriorSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Restore [effect0.power] health to friendly units.",

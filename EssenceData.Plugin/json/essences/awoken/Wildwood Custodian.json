@@ -9,18 +9,6 @@
   "upgrades": [
     {
       "id": "WildwoodCustodianSynthesis",
-      "titles": {
-        "english": "Wildwood Custodian",
-        "french": "Gardien du Boissauvage",
-        "german": "Wildholzhüter",
-        "russian": "Страж Диколесья",
-        "portuguese": "Zelador da Mata Selvagem",
-        "chinese": "野林看护人",
-        "spanish": "Custodio del Bosque Salvaje",
-        "chinese_traditional": "荒野看守者",
-        "korean": "와일드우드 관리자",
-        "japanese": "ワイルドウッド・カストディアン"
-      },
       "descriptions": {
         "english": "Draw +1 each turn.",
         "french": "Piochez +1 à chaque tour.",

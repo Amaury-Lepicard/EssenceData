@@ -46,7 +46,6 @@
   ],
   "character_triggers": [
     {
-
       "id": "MonsterHollowGolemSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "<b>Cultivate [effect0.upgrade.bonusdamage]</b>",
