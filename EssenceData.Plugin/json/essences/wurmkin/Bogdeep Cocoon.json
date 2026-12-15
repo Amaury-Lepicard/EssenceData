@@ -11,11 +11,15 @@
       "id": "MonsterBogdeepCocoonSynthesis",
       "descriptions": {
         "english": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], and [trample].",
-        "french": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] et [trample].",
-        "german": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] und [trample].",
-        "russian": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] и [trample].",
-        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health], +[bonussize] de [size] e [trample].",
-        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，+[bonussize][size]，[trample]。"
+        "french": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], et [trample].",
+        "german": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], und [trample].",
+        "russian": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], и [trample].",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], e [trample].",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，+[bonussize][size]，[trample]。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], y [trample].",
+        "chinese_traditional": "+[bonusdamage][attack],+[bonushp][health],+[bonussize][size],和 [trample]。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], 및 [trample].",
+        "japanese": "+[bonusdamage][attack],+[bonushp][health],+[bonussize][size],と[trample]。"
       },
       "status_effect_upgrades": [
         {

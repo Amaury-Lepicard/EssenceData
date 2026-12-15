@@ -10,12 +10,16 @@
     {
       "id": "RailbeaterSynthesis",
       "descriptions": {
-        "english": "[armor] 30.",
-        "french": "[armor] 30.",
-        "german": "30 [armor].",
-        "russian": "30 [armor].",
-        "portuguese": "[armor] 30.",
-        "chinese": "[armor] 30。"
+        "english": "[armor] [status0.power].",
+        "french": "[armor] [status0.power].",
+        "german": "[status0.power] [armor].",
+        "russian": "[status0.power] [armor].",
+        "portuguese": "[armor] [status0.power].",
+        "chinese": "[armor] [status0.power]。",
+        "spanish": "[armor] [status0.power].",
+        "chinese_traditional": "[armor] [status0.power]。",
+        "korean": "[armor] [status0.power].",
+        "japanese": "[armor] [status0.power]。"
       },
       "status_effect_upgrades": [
         {
