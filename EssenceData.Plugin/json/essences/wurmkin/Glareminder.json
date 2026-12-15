@@ -10,12 +10,12 @@
     {
       "id": "MonsterGlareminderSynthesis",
       "descriptions": {
-        "english": "+[bonushp][health] and '<b>Etch</b>: Apply [corruptpoison] 2 to enemy units.'",
-        "french": "+[bonushp][health] et '<b>Gravure</b> : Inflige [corruptpoison] 2 aux unités ennemies.'",
-        "german": "+[bonushp][health] und „<b>Schnitzen</b>: Wende 2 [corruptpoison] auf gegnerische Einheiten an.“",
-        "russian": "+[bonushp][health] и «<b>Резьба</b>: накладывает на вражеских бойцов 2 заряда [corruptpoison]».",
-        "portuguese": "+[bonushp] de [health] e <b>Entalhar</b>: aplica [corruptpoison] 2 às unidades inimigas.",
-        "chinese": "+[bonushp][health]，'<b>蚀刻</b>：对所有敌方单位施加[corruptpoison] 2。'"
+        "english": "+[bonushp][health] and '<b>Etch</b>: Apply [corruptpoison] [charactertrigger0.effect0.status0.power] to enemy units.'",
+        "french": "+[bonushp][health] et '<b>Gravure</b> : Inflige [corruptpoison] [charactertrigger0.effect0.status0.power] aux unités ennemies.'",
+        "german": "+[bonushp][health] und „<b>Schnitzen</b>: Wende [charactertrigger0.effect0.status0.power] [corruptpoison] auf gegnerische Einheiten an.“",
+        "russian": "+[bonushp][health] и «<b>Резьба</b>: накладывает на вражеских бойцов [charactertrigger0.effect0.status0.power] заряда [corruptpoison]».",
+        "portuguese": "+[bonushp] de [health] e <b>Entalhar</b>: aplica [corruptpoison] [charactertrigger0.effect0.status0.power] às unidades inimigas.",
+        "chinese": "+[bonushp][health]，'<b>蚀刻</b>：对所有敌方单位施加[corruptpoison] [charactertrigger0.effect0.status0.power]。'"
       },
       "trigger_upgrades": [
         "@MonsterGlareminderSynthesis.triggerUpgrades0"
@@ -43,12 +43,16 @@
     {
       "id": "MonsterGlareminderSynthesis.triggerUpgrades0",
       "descriptions": {
-        "english": "Apply [corruptpoison] 2 to enemy units.",
-        "french": "Inflige [corruptpoison] 2 aux unités ennemies.",
-        "german": "Wende 2 [corruptpoison] auf gegnerische Einheiten an.",
-        "russian": "Накладывает на вражеских бойцов 2 заряда [corruptpoison].",
-        "portuguese": "Aplica [corruptpoison] 2 às unidades inimigas.",
-        "chinese": "对所有敌方单位施加[corruptpoison] 2。"
+        "english": "Apply [corruptpoison] [effect0.status0.power] to enemy units.",
+        "french": "Inflige [corruptpoison] [effect0.status0.power] aux unités ennemies.",
+        "german": "Wende [effect0.status0.power] [corruptpoison] auf gegnerische Einheiten an.",
+        "russian": "Накладывает [corruptpoison] х[effect0.status0.power] на всех врагов.",
+        "portuguese": "Causa [corruptpoison] [effect0.status0.power] às unidades inimigas.",
+        "chinese": "对所有敌方单位施加[corruptpoison] [effect0.status0.power]。",
+        "spanish": "Añade [corruptpoison] [effect0.status0.power] a las unidades enemigas.",
+        "chinese_traditional": "對敵方單位施加[corruptpoison][effect0.status0.power]。",
+        "korean": "적 유닛들에게 [corruptpoison] [effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "敵ユニットに[corruptpoison] [effect0.status0.power]を付与する。"
       },
       "trigger": "card_exhausted",
       "effects": [

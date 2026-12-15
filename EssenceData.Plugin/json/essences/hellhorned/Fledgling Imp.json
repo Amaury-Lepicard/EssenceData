@@ -45,9 +45,13 @@
         "english": "Apply [rage] [effect0.status0.power] to friendly units.",
         "french": "Confère [rage] [effect0.status0.power] aux unités alliées.",
         "german": "Wende [effect0.status0.power] [rage] auf verbündete Einheiten an.",
-        "russian": "Дает союзным бойцам [effect0.status0.power] [rage].",
+        "russian": "На союзников накладывается [rage] х[effect0.status0.power].",
         "portuguese": "Concede [rage] [effect0.status0.power] às unidades aliadas.",
-        "chinese": "所有友方单位获得[rage] [effect0.status0.power]。"
+        "chinese": "使友方单位获得[rage] [effect0.status0.power]。",
+        "spanish": "Añade [rage] [effect0.status0.power] a las unidades aliadas.",
+        "chinese_traditional": "對友方單位施加[rage][effect0.status0.power]。",
+        "korean": "아군 유닛들에게 [rage] [effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "味方ユニットに[rage] [effect0.status0.power]を付与する。"
       },
       "trigger": "on_spawn",
       "effects": [

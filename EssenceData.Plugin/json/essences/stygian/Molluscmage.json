@@ -11,11 +11,15 @@
       "id": "MonsterMagicTotemSynthesis",
       "descriptions": {
         "english": "+[bonusdamage][attack], +[bonushp][health], and [conduit] [status0.power].",
-        "french": "+[bonusdamage][attack], +[bonushp][health] et [conduit] [status0.power].",
+        "french": "+[bonusdamage][attack], +[bonushp][health], et [conduit] [status0.power].",
         "german": "+[bonusdamage][attack], +[bonushp][health], und [conduit] [status0.power].",
-        "russian": "+[bonusdamage][attack], +[bonushp][health] и [conduit] [status0.power].",
-        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health] e [conduit] [status0.power].",
-        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，[conduit] [status0.power]。"
+        "russian": "+[bonusdamage][attack], +[bonushp][health], и [conduit] [status0.power].",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health], e [conduit] [status0.power].",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，[conduit] [status0.power]。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health], y [conduit] [status0.power].",
+        "chinese_traditional": "+[bonusdamage][attack],+[bonushp][health],和 [conduit] [status0.power]。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health], 및 [conduit] [status0.power].",
+        "japanese": "+[bonusdamage][attack],+[bonushp][health],と[conduit] [status0.power]。"
       },
       "status_effect_upgrades": [
         {

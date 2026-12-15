@@ -43,12 +43,16 @@
     {
       "id": "MonsterColdstingSirenSynthesis.triggerUpgrades0",
       "descriptions": {
-        "english": "Apply [frostbite] [effect0.status0.power] to the attacked unit.",
-        "french": "Inflige [frostbite] [effect0.status0.power] à l'unité attaquée.",
-        "german": "Wende [effect0.status0.power] [frostbite] auf die angegriffene Einheit an.",
-        "russian": "Накладывает [effect0.status0.power] [frostbite] на атакованного бойца.",
-        "portuguese": "Aplica [frostbite] [effect0.status0.power] à unidade atacada.",
-        "chinese": "对被攻击的单位施加[frostbite] [effect0.status0.power]。"
+        "english": "Apply [frostbite] [effect0.status0.power].",
+        "french": "Applique [frostbite] [effect0.status0.power].",
+        "german": "Wende [frostbite] an [effect0.status0.power].",
+        "russian": "Накладывается [frostbite] [effect0.status0.power].",
+        "portuguese": "Aplica [frostbite] [effect0.status0.power].",
+        "chinese": "施加 [frostbite] [effect0.status0.power]。",
+        "spanish": "Añade [frostbite] [effect0.status0.power].",
+        "chinese_traditional": "施加[frostbite][effect0.status0.power]。",
+        "korean": "[frostbite] [effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "[frostbite] [effect0.status0.power]を付与する。"
       },
       "trigger": "on_attacking",
       "effects": [

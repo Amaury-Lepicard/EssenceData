@@ -39,12 +39,16 @@
     {
       "id": "MonsterSplitterLargeSynthesis.triggerUpgrades0",
       "descriptions": {
-        "english": "Summon 1 basic copy of <b>Mote of Wax</b>.",
-        "french": "Invoque 1 version de base de <b>Paillette de cire</b>.",
-        "german": "Beschwöre 1 einfache Kopie von <b>Wachsklumpen</b>.",
-        "russian": "Призывает базовую копию <b>Восковой головы</b>.",
-        "portuguese": "Invoca 1 cópia básica de <b>Partículas Céreas</b>.",
-        "chinese": "召唤 1 只<b>微尘烛人</b>的基础复制品。"
+        "english": "Summon [effect0.power] basic copy of <b>Mote of Wax</b>.",
+        "french": "Invoque [effect0.power] version de base de <b>Paillette de cire</b>.",
+        "german": "Beschwöre [effect0.power] einfache Kopie von <b>Wachsklumpen</b>.",
+        "russian": "Призывает [effect0.power] базовую копию <nobr><b>Восковую голову</b></nobr>.",
+        "portuguese": "Invoca [effect0.power] cópia básica de <b>Partículas Céreas</b>.",
+        "chinese": "召唤 [effect0.power] 只<b>微尘烛人</b>的基础复制品。",
+        "spanish": "Invoca [effect0.power] copia básica de <nobr><b>Mota de cera</b></nobr>.",
+        "chinese_traditional": "呼叫 [effect0.power] 個基本副本<nobr><b>蠟燭微粒</b></nobr>。",
+        "korean": "<nobr><b>밀랍 분진</b></nobr> 의 기본 복사본 [effect0.power]개를 호출합니다..",
+        "japanese": "<nobr><b>蝋の小人</b></nobr>の基本コピーを[effect0.power]つ呼び出しま。"
       },
       "trigger": "on_hit",
       "effects": [

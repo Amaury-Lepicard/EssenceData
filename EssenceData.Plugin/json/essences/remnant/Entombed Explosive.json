@@ -37,6 +37,18 @@
     {
       "id": "MonsterTombExplodingSynthesis.triggerUpgrades0",
       "trigger": "on_death",
+      "descriptions": {
+        "english": "Deal [effect0.power] damage to the front enemy unit.",
+        "french": "Inflige <nobr>[effect0.power] DGT</nobr> à l'ennemi en 1re ligne.",
+        "german": "Füge der vordersten gegnerischen Einheit [effect0.power] Schaden zu.",
+        "russian": "Наносит переднему вражескому бойцу [effect0.power] урона.",
+        "portuguese": "Causa [effect0.power] de dano à unidade inimiga na frente.",
+        "chinese": "对前排敌方单位造成 [effect0.power] 点伤害。",
+        "spanish": "Inflige [effect0.power] de daño a la primera unidad enemiga.",
+        "chinese_traditional": "對前排敵方單位造成[effect0.power]點傷害。",
+        "korean": "전열 적 유닛에게 [effect0.power]의 피해를 입힙니다.",
+        "japanese": "前列の敵ユニットに[effect0.power]のダメージを与える。"
+      },
       "effects": [
         "@MonsterTombExplodingSynthesis.triggerUpgrades0.effects0"
       ]

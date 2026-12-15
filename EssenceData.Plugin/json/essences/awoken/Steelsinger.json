@@ -47,8 +47,12 @@
         "french": "+[effect0.upgrade.bonusdamage][attack].",
         "german": "+[effect0.upgrade.bonusdamage][attack].",
         "russian": "+[effect0.upgrade.bonusdamage][attack].",
-        "portuguese": "+[effect0.upgrade.bonusdamage] de [attack].",
-        "chinese": "+[effect0.upgrade.bonusdamage][attack]。"
+        "portuguese": "+[effect0.upgrade.bonusdamage][attack].",
+        "chinese": "+[effect0.upgrade.bonusdamage][attack]。",
+        "spanish": "+[effect0.upgrade.bonusdamage][attack].",
+        "chinese_traditional": "+[effect0.upgrade.bonusdamage][attack]。",
+        "korean": "+[effect0.upgrade.bonusdamage][attack].",
+        "japanese": "+[effect0.upgrade.bonusdamage][attack]。"
       },
       "trigger": "on_heal",
       "effects": [

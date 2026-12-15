@@ -43,12 +43,16 @@
     {
       "id": "LadyOfTheReformedSynthesis.triggerUpgrades0",
       "descriptions": {
-        "english": "Apply [burnout] 3 to friendly units.",
-        "french": "Confère [burnout] 3 aux unités alliées.",
-        "german": "Wende 3 [burnout] auf verbündete Einheiten an.",
-        "russian": "Дает союзникам 3 [burnout].",
-        "portuguese": "Concede [burnout] 3 às unidades aliadas.",
-        "chinese": "所有友方单位获得[burnout] 3。"
+        "english": "Apply [burnout] [effect0.status0.power] to friendly [burnout] units.",
+        "french": "Les unités alliées affectées par <b>Consumation</b> gagnent <b>Consumation</b> [effect0.status0.power].",
+        "german": "Wende [effect0.status0.power] <b>Ausbrennen</b> auf verbündete <b>Ausbrennen</b>-Einheiten an.",
+        "russian": "Накладывает [burnout] [effect0.status0.power] на союзников с <b>Выгоранием</b>.",
+        "portuguese": "Concede [effect0.status0.power] de <b>Derretimento</b> às unidades aliadas com <b>Derretimento</b>.",
+        "chinese": "友方[burnout]单位获得[burnout] [effect0.status0.power]。",
+        "spanish": "Añade [burnout] [effect0.status0.power] a las unidades aliadas con [burnout].",
+        "chinese_traditional": "對友方[burnout]單位施加[burnout][effect0.status0.power]。",
+        "korean": "아군 [burnout] 유닛들에게 [burnout] [effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "味方の[burnout]ユニットに[burnout] [effect0.status0.power]を付与する。"
       },
       "trigger": "on_spawn",
       "effects": [

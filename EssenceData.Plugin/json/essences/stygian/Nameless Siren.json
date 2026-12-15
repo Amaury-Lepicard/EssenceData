@@ -45,9 +45,13 @@
         "english": "Gain [rage] [effect0.status0.power].",
         "french": "Octroie [rage] [effect0.status0.power].",
         "german": "Erhalte [effect0.status0.power] [rage].",
-        "russian": "Дает [effect0.status0.power] [rage].",
-        "portuguese": "Receba [rage] [effect0.status0.power].",
-        "chinese": "获得[rage] [effect0.status0.power]。"
+        "russian": "Дает [effect0.status0.power] х[rage].",
+        "portuguese": "Concede [rage] [effect0.status0.power].",
+        "chinese": "获得[rage] [effect0.status0.power]。",
+        "spanish": "Añade [rage] [effect0.status0.power].",
+        "chinese_traditional": "獲得[rage][effect0.status0.power]。",
+        "korean": "[rage] [effect0.status0.power] 효과를 획득합니다.",
+        "japanese": "[rage] [effect0.status0.power]を得る。"
       },
       "trigger": "card_spell_played",
       "effects": [

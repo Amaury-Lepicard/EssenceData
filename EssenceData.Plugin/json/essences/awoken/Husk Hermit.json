@@ -10,12 +10,16 @@
     {
       "id": "HuskHermitSynthesis",
       "descriptions": {
-        "english": "+[bonushp][health].",
-        "french": "+[bonushp][health].",
-        "german": "+[bonushp][health].",
-        "russian": "+[bonushp][health].",
-        "portuguese": "+[bonushp] de [health].",
-        "chinese": "+[bonushp][health]。"
+        "english": "+[effect0.upgrade.bonushp][health].",
+        "french": "+[effect0.upgrade.bonushp][health].",
+        "german": "+[effect0.upgrade.bonushp][health].",
+        "russian": "+[effect0.upgrade.bonushp][health].",
+        "portuguese": "+[effect0.upgrade.bonushp][health].",
+        "chinese": "+[effect0.upgrade.bonushp][health]。",
+        "spanish": "+[effect0.upgrade.bonushp][health].",
+        "chinese_traditional": "+[effect0.upgrade.bonushp][health]。",
+        "korean": "+[effect0.upgrade.bonushp][health].",
+        "japanese": "+[effect0.upgrade.bonushp][health]。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

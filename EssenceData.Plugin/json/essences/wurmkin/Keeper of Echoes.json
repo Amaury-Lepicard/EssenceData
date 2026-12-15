@@ -10,12 +10,12 @@
     {
       "id": "MonsterKeeperOfEchoesSynthesis",
       "descriptions": {
-        "english": "+[bonushp][health] and '<b>Inspire</b>: +1[attack] and +1[health].'",
-        "french": "+[bonushp][health] et '<b>Inspiration</b> : +1[attack] et +1[health].'",
-        "german": "+[bonushp][health] und „<b>Inspiration</b>: +1[attack] und +1[health].“",
-        "russian": "+[bonushp][health] и «<b>Воодушевление</b>: +1[attack] и +1[health]».",
-        "portuguese": "+[bonushp] de [health] e <b>Inspirar</b>: +1 de [attack] e +1 de [health].",
-        "chinese": "+[bonushp][health]，'<b>激励</b>：+1[attack]，+1[health]。'"
+        "english": "+[bonushp][health] and '<b>Inspire</b>: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] and +[charactertrigger0.effect0.upgrade.bonushp][health].'",
+        "french": "+[bonushp][health] et '<b>Inspiration</b> : +[charactertrigger0.effect0.upgrade.bonusdamage][attack] et +[charactertrigger0.effect0.upgrade.bonushp][health].'",
+        "german": "+[bonushp][health] und „<b>Inspiration</b>: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] und +[charactertrigger0.effect0.upgrade.bonushp][health].“",
+        "russian": "+[bonushp][health] и «<b>Воодушевление</b>: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] и +[charactertrigger0.effect0.upgrade.bonushp][health]».",
+        "portuguese": "+[bonushp] de [health] e <b>Inspirar</b>: +[charactertrigger0.effect0.upgrade.bonusdamage] de [attack] e +[charactertrigger0.effect0.upgrade.bonushp] de [health].",
+        "chinese": "+[bonushp][health]，'<b>激励</b>：+[charactertrigger0.effect0.upgrade.bonusdamage][attack]，+[charactertrigger0.effect0.upgrade.bonushp][health]。'"
       },
       "trigger_upgrades": [
         "@MonsterKeeperOfEchoesSynthesis.triggerUpgrades0"
@@ -46,8 +46,12 @@
         "french": "+[effect0.upgrade.bonusdamage][attack] et +[effect0.upgrade.bonushp][health].",
         "german": "+[effect0.upgrade.bonusdamage][attack] und +[effect0.upgrade.bonushp][health].",
         "russian": "+[effect0.upgrade.bonusdamage][attack] и +[effect0.upgrade.bonushp][health].",
-        "portuguese": "+[effect0.upgrade.bonusdamage] de [attack] e +[effect0.upgrade.bonushp] de [health].",
-        "chinese": "+[effect0.upgrade.bonusdamage][attack]，+[effect0.upgrade.bonushp][health]。"
+        "portuguese": "+[effect0.upgrade.bonusdamage][attack] e +[effect0.upgrade.bonushp][health].",
+        "chinese": "+[effect0.upgrade.bonusdamage][attack] 以及 +[effect0.upgrade.bonushp][health]。",
+        "spanish": "+[effect0.upgrade.bonusdamage][attack] y +[effect0.upgrade.bonushp][health].",
+        "chinese_traditional": "+[effect0.upgrade.bonusdamage][attack]和+[effect0.upgrade.bonushp][health]。",
+        "korean": "+[effect0.upgrade.bonusdamage][attack] 및 +[effect0.upgrade.bonushp][health].",
+        "japanese": "+[effect0.upgrade.bonusdamage][attack]と+[effect0.upgrade.bonushp][health]。"
       },
       "trigger": "corruption_added",
       "effects": [

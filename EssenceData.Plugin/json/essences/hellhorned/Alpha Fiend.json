@@ -41,12 +41,16 @@
     {
       "id": "AlphaFiendSynthesis.triggerUpgrades0",
       "descriptions": {
-        "english": "+5[attack].",
-        "french": "+5[attack].",
-        "german": "+5[attack].",
-        "russian": "+5[attack].",
-        "portuguese": "+5 de [attack].",
-        "chinese": "+5[attack]。"
+        "english": "+[effect0.upgrade.bonusdamage][attack].",
+        "french": "+[effect0.upgrade.bonusdamage][attack].",
+        "german": "+[effect0.upgrade.bonusdamage][attack].",
+        "russian": "+[effect0.upgrade.bonusdamage][attack].",
+        "portuguese": "+[effect0.upgrade.bonusdamage][attack].",
+        "chinese": "+[effect0.upgrade.bonusdamage][attack]。",
+        "spanish": "+[effect0.upgrade.bonusdamage][attack].",
+        "chinese_traditional": "+[effect0.upgrade.bonusdamage][attack]。",
+        "korean": "+[effect0.upgrade.bonusdamage][attack].",
+        "japanese": "+[effect0.upgrade.bonusdamage][attack]。"
       },
       "trigger": "on_attacking",
       "effects": [

@@ -10,12 +10,16 @@
     {
       "id": "DraffSynthesis",
       "descriptions": {
-        "english": "[multistrike] 1 and [burnout] 1.",
-        "french": "[multistrike] 1 et [burnout] 1.",
-        "german": "1 [multistrike] und 1 [burnout].",
-        "russian": "[multistrike] и [burnout].",
-        "portuguese": "[multistrike] 1 e [burnout] 1.",
-        "chinese": "[multistrike] 1，[burnout] 1。"
+        "english": "[multistrike] [status0.power] and [burnout] [status1.power].",
+        "french": "[multistrike] [status0.power] et [burnout] [status1.power].",
+        "german": "[status0.power] [multistrike] und [burnout] [status1.power].",
+        "russian": "[multistrike] [status0.power] и [burnout] [status1.power].",
+        "portuguese": "[multistrike] [status0.power] e [burnout] [status1.power].",
+        "chinese": "[multistrike] [status0.power]，费用 [burnout] [status1.power]。",
+        "spanish": "[multistrike] [status0.power] y [burnout] [status1.power].",
+        "chinese_traditional": "[multistrike] [status0.power]和[burnout] [status1.power]。",
+        "korean": "[multistrike] [status0.power] 및 [burnout] [status1.power].",
+        "japanese": "[multistrike] [status0.power]と[burnout] [status1.power]。"
       },
       "status_effect_upgrades": [
         {

@@ -44,11 +44,15 @@
       "id": "MonsterColdstrikeSirenSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Apply [spellweakness] [effect0.status0.power] to enemy units.",
-        "french": "Inflige <nobr>[spellweakness]</nobr> [effect0.status0.power] aux unités ennemies.",
+        "french": "Inflige [spellweakness] [effect0.status0.power] aux unités ennemies.",
         "german": "Wende [effect0.status0.power] [spellweakness] auf gegnerische Einheiten an.",
-        "russian": "Накладывает на вражеских бойцов [effect0.status0.power] [spellweakness].",
-        "portuguese": "Aplica<nobr>[spellweakness]</nobr> [effect0.status0.power] às unidades inimigas.",
-        "chinese": "对所有敌方单位施加 [spellweakness] [effect0.status0.power]。"
+        "russian": "Накладывает [spellweakness] х[effect0.status0.power] на всех врагов.",
+        "portuguese": "Causa [spellweakness] [effect0.status0.power] às unidades inimigas.",
+        "chinese": "对所有敌方单位施加[spellweakness] [effect0.status0.power]。",
+        "spanish": "Añade [spellweakness] [effect0.status0.power] a las unidades enemigas.",
+        "chinese_traditional": "對敵方單位施加[spellweakness][effect0.status0.power]。",
+        "korean": "적 유닛들에게 [spellweakness] [effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "敵ユニットに[spellweakness] [effect0.status0.power]を付与する。"
       },
       "trigger": "on_turn_begin",
       "effects": [

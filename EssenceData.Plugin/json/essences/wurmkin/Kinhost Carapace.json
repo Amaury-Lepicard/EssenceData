@@ -10,12 +10,12 @@
     {
       "id": "MonsterKinhostCarapaceSynthesis",
       "descriptions": {
-        "english": "[summon]: +1[bonusdamage][attack] and +1[bonushp][health].",
-        "french": "[summon]: +1[bonusdamage][attack] et +1[bonushp][health].",
-        "german": "[summon]: +1[bonusdamage][attack] und +1[bonushp][health].",
-        "russian": "[summon]: +1[bonusdamage][attack] и +1[bonushp][health].",
-        "portuguese": "[summon]: +1[bonusdamage] de [attack] e +1[bonushp] de [health].",
-        "chinese": "[summon]：+1[bonusdamage][attack]，+1[bonushp][health]。"
+        "english": "[summon]: +[charactertriggers0.effect0.upgrade.bonusdamage][attack] and +[charactertriggers0.effect0.upgrade.bonushp][health].",
+        "french": "[summon]: +[charactertriggers0.effect0.upgrade.bonusdamage][attack] et +[charactertriggers0.effect0.upgrade.bonushp][health].",
+        "german": "[summon]: +[charactertriggers0.effect0.upgrade.bonusdamage][attack] und +[charactertriggers0.effect0.upgrade.bonushp][health].",
+        "russian": "[summon]: +[charactertriggers0.effect0.upgrade.bonusdamage][attack] и +[charactertriggers0.effect0.upgrade.bonushp][health].",
+        "portuguese": "[summon]: +[charactertriggers0.effect0.upgrade.bonusdamage] de [attack] e +[charactertriggers0.effect0.upgrade.bonushp] de [health].",
+        "chinese": "[summon]：+[charactertriggers0.effect0.upgrade.bonusdamage][attack]，+[charactertriggers0.effect0.upgrade.bonushp][health]。"
       },
       "trigger_upgrades": [
         "@MonsterKinhostCarapaceSynthesis.triggerUpgrades0"
@@ -41,12 +41,16 @@
     {
       "id": "MonsterKinhostCarapaceSynthesis.triggerUpgrades0",
       "descriptions": {
-        "english": "+10[attack] and +10[health].",
-        "french": "+10[attack] et +10[health].",
-        "german": "+10[attack] und +10[health].",
-        "russian": "+10[attack] и +10[health].",
-        "portuguese": "+10 de [attack] e +10 de [health].",
-        "chinese": "+10[attack]，+10[health]。"
+        "english": "+[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health].",
+        "french": "+[effect0.upgrade.bonusdamage][attack] et +[effect0.upgrade.bonushp][health].",
+        "german": "+[effect0.upgrade.bonusdamage][attack] und +[effect0.upgrade.bonushp][health].",
+        "russian": "+[effect0.upgrade.bonusdamage][attack] и +[effect0.upgrade.bonushp][health].",
+        "portuguese": "+[effect0.upgrade.bonusdamage][attack] e +[effect0.upgrade.bonushp][health].",
+        "chinese": "+[effect0.upgrade.bonusdamage][attack] 以及 +[effect0.upgrade.bonushp][health]。",
+        "spanish": "+[effect0.upgrade.bonusdamage][attack] y +[effect0.upgrade.bonushp][health].",
+        "chinese_traditional": "+[effect0.upgrade.bonusdamage][attack]和+[effect0.upgrade.bonushp][health]。",
+        "korean": "+[effect0.upgrade.bonusdamage][attack] 및 +[effect0.upgrade.bonushp][health].",
+        "japanese": "+[effect0.upgrade.bonusdamage][attack]と+[effect0.upgrade.bonushp][health]。"
       },
       "trigger": "on_spawn",
       "effects": [

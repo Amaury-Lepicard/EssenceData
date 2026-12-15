@@ -52,11 +52,15 @@
       "id": "ParafinEnforcerSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Apply [rage] [effect0.status0.power] to friendly [burnout] units.",
-        "french": "Confère [rage] [effect0.status0.power] aux unités alliées avec [burnout].",
+        "french": "Les unités alliées affectées par [burnout] gagnent [rage] [effect0.status0.power].",
         "german": "Wende [effect0.status0.power] [rage] auf verbündete [burnout]-Einheiten an.",
-        "russian": "Накладывает [effect0.status0.power] [rage] на союзников с [burnout].",
-        "portuguese": "Concede [effect0.status0.power] de [rage] às unidades aliadas com [burnout].",
-        "chinese": "友方[burnout]单位获得[rage] [effect0.status0.power]。"
+        "russian": "Накладывает [rage] x[effect0.status0.power] на союзников с [burnout].",
+        "portuguese": "Concede [effect0.status0.power] de [rage] às unidades aliadas com [burnout].",
+        "chinese": "友方[burnout]单位获得[rage] [effect0.status0.power]。",
+        "spanish": "Añade [rage] [effect0.status0.power] a las unidades aliadas con [burnout].",
+        "chinese_traditional": "對友方[burnout]單位施加[rage][effect0.status0.power]。",
+        "korean": "아군 [burnout] 유닛들에게 [rage] [effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "味方の[burnout]ユニットに[rage] [effect0.status0.power]を付与する。"
       },
       "trigger": "on_attacking",
       "effects": [

@@ -39,11 +39,15 @@
       "id": "MonsterMorselMadeSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "Feed on units with [eaten].",
-        "french": "Se nourrit des unités avec [eaten].",
-        "german": "Verschlingt Einheiten mit [eaten].",
-        "russian": "Поедает бойцов с [eaten].",
-        "portuguese": "Devora unidades com [eaten].",
-        "chinese": "吞食带有[eaten]的单位。"
+        "french": "Se nourrit des unités avec <b>Mangé</b>.",
+        "german": "Verschlingt Einheiten mit <b>Verschlungen</b>.",
+        "russian": "Поедает бойцов с [b]Сжиранием</b>.",
+        "portuguese": "Devora unidades com <b>Devorado</b>.",
+        "chinese": "吞食带有[eaten]的单位。",
+        "spanish": "Devora unidades con [eaten].",
+        "chinese_traditional": "以擁有[eaten]的單位為食。",
+        "korean": "[eaten] 효과를 가진 유닛들을 먹습니다.",
+        "japanese": "[eaten]のユニットを捕食する。"
       },
       "trigger": "on_food_spawn",
       "effects": [

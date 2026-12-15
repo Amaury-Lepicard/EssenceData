@@ -46,9 +46,14 @@
         "english": "Gain [armor] [effect0.status0.power].",
         "french": "Octroie [armor] [effect0.status0.power].",
         "german": "Erhalte [effect0.status0.power] [armor].",
-        "russian": "Дает [effect0.status0.power] [armor].",
-        "portuguese": "Receba [effect0.status0.power] de [armor].",
-        "chinese": "获得[armor] [effect0.status0.power]。"
+        "russian": "Дает [effect0.status0.power] х[armor].",
+        "portuguese": "Concede [armor] [effect0.status0.power].",
+        "chinese": "获得[armor] [effect0.status0.power]。",
+        "spanish": "Añade [armor] [effect0.status0.power].",
+        "chinese_traditional": "獲得[armor][effect0.status0.power]。",
+        "korean": "[armor] [effect0.status0.power] 효과를 획득합니다.",
+        "japanese": "[armor] [effect0.status0.power]を得る。"
+
       },
       "trigger": "card_spell_played",
       "effects": [

@@ -37,12 +37,16 @@
     {
       "id": "RemnantHostSynthesis.triggerUpgrades0",
       "descriptions": {
-        "english": "Summon 2 <b>Draff</b> units.",
-        "french": "Invoque 2 <b>drêches</b>.",
-        "german": "Rufe 2 <b>Harzwachser</b>-Einheiten.",
-        "russian": "Призывает 2 бойцов из <b>Отходов</b>.",
-        "portuguese": "Invoca 2 <b>Acerados</b>.",
-        "chinese": "召唤 2 个<b>重塑烛人</b>单位。"
+        "english": "Summon [effect0.power] <b>Draff</b> units.",
+        "french": "Invoque [effect0.power] <b>Drêches</b>.",
+        "german": "Rufe [effect0.power] <b>Harzwachser</b>-Einheiten.",
+        "russian": "Призывает бойцов из <b>Отходов</b> х[effect0.power].",
+        "portuguese": "Invoca [effect0.power] unidades de <b>Acerado</b>.",
+        "chinese": "召唤 [effect0.power] 个<b>重塑烛人</b>单位。",
+        "spanish": "Invoca [effect0.power] unidades <b>Sobrante</b>.",
+        "chinese_traditional": "召喚[effect0.power]<b>德拉夫</b>單位。",
+        "korean": "<b>잔해</b> 유닛 [effect0.power]명을 소환합니다.",
+        "japanese": "<b>ドラフ</b>ユニットを[effect0.power]体召喚する。"
       },
       "trigger": "on_death",
       "effects": [

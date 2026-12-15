@@ -10,40 +10,38 @@
     {
       "id": "MonsterEpicureSynthesis",
       "descriptions": {
-        "english": "+[bonushp][health] and '[feed]: +1[attack] permanently.'",
-        "french": "+[bonushp][health] et '[feed]: +1[attack] de façon permanente.'",
-        "german": "+[bonushp][health] und „[feed]: Permanent +1[attack].“",
-        "russian": "+[bonushp][health] и «[feed]: +1[attack] навсегда».",
-        "portuguese": "+[bonushp] de [health] e [feed]: +1 de [attack] permanentemente.",
-        "chinese": "+[bonushp][health]，'[feed]：永久获得 +1[attack]。'"
+        "english": "+[bonushp][health] and '[feed]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] permanently.'",
+        "french": "+[bonushp][health] et '[feed]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] de façon permanente.'",
+        "german": "+[bonushp][health] und „[feed]: Permanent +[charactertrigger0.effect0.upgrade.bonusdamage][attack].“",
+        "russian": "+[bonushp][health] и «[feed]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] навсегда».",
+        "portuguese": "+[bonushp] de [health] e [feed]: +[charactertrigger0.effect0.upgrade.bonusdamage] de [attack] permanentemente.",
+        "chinese": "+[bonushp][health]，'[feed]：永久获得 +[charactertrigger0.effect0.upgrade.bonusdamage][attack]。'"
       },
       "card_trigger_upgrades": [
-        "@MonsterEpicureSynthesis.cardTriggerUpgrades0"
+        "@MonsterEpicureSynthesis.characterTriggerUpgrades0"
       ],
       "hide_icon_on_card": true,
       "show_description_on_cards": false,
       "bonus_hp": 10
     }
   ],
-  "card_triggers": [
+  "character_triggers": [
     {
-      "id": "MonsterEpicureSynthesis.cardTriggerUpgrades0",
+      "id": "MonsterEpicureSynthesis.characterTriggerUpgrades0",
       "descriptions": {
-        "english": "+1[attack] permanently.",
-        "french": "+1[attack] de façon permanente.",
-        "german": "Permanent +1[attack].",
-        "russian": "+1[attack] навсегда.",
-        "portuguese": "+1 de [attack] permanentemente.",
-        "chinese": "永久获得 +1[attack]。"
+        "key": "CharacterData_descriptionKey-067148e67b5e9a61-140f50614a678a94c8f80092cc660fa5-v2",
+        "english": "+[effect0.upgrade.bonusdamage][attack] permanently.",
+        "french": "+[effect0.upgrade.bonusdamage][attack] définitivement.",
+        "german": "Permanent +[effect0.upgrade.bonusdamage][attack].",
+        "russian": "+[effect0.upgrade.bonusdamage][attack] навсегда.",
+        "portuguese": "+[effect0.upgrade.bonusdamage][attack] permanentemente.",
+        "chinese": "永久获得 +[effect0.upgrade.bonusdamage][attack]。",
+        "spanish": "+[effect0.upgrade.bonusdamage][attack] permanentemente.",
+        "chinese_traditional": "永久+[effect0.upgrade.bonusdamage][attack]。",
+        "korean": "영구적으로 +[effect0.upgrade.bonusdamage][attack]이 증가합니다.",
+        "japanese": "永続的に+[effect0.upgrade.bonusdamage][attack]。"
       },
       "trigger": "on_feed",
-      "trigger_effects": [
-        {
-          "persistence_mode": "single_run",
-          "trigger_effect": "CardTriggerEffectBuffCharacterDamage",
-          "param_int": 1
-        }
-      ]
     }
   ]
 }

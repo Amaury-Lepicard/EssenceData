@@ -10,12 +10,16 @@
     {
       "id": "MonsterEelGorgonSynthesis",
       "descriptions": {
-        "english": "[multistrike] 1 and +[costreductionabs][ember].",
-        "french": "[multistrike] 1 et +[costreductionabs][ember].",
-        "german": "1 [multistrike] und +[costreductionabs][ember].",
-        "russian": "[multistrike] и +[costreductionabs][ember].",
-        "portuguese": "[multistrike] 1 e +[costreductionabs] de [ember].",
-        "chinese": "[multistrike] 1，费用 +[costreductionabs][ember]。"
+        "english": "[multistrike] [status0.power] and +[costreductionabs][ember].",
+        "french": "[multistrike] [status0.power] et +[costreductionabs][ember].",
+        "german": "[status0.power] [multistrike] und +[costreductionabs][ember].",
+        "russian": "[multistrike] [status0.power] и +[costreductionabs][ember].",
+        "portuguese": "[multistrike] [status0.power] e +[costreductionabs][ember].",
+        "chinese": "[multistrike] [status0.power]，费用 +[costreductionabs][ember]。",
+        "spanish": "[multistrike] [status0.power] y +[costreductionabs][ember].",
+        "chinese_traditional": "[multistrike] [status0.power]和+[costreductionabs][ember]。",
+        "korean": "[multistrike] [status0.power] 및 +[costreductionabs][ember].",
+        "japanese": "[multistrike] [status0.power]と+[costreductionabs][ember]。"
       },
       "status_effect_upgrades": [
         {

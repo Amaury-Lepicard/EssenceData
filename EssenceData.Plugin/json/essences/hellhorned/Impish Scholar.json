@@ -42,8 +42,12 @@
         "french": "Renvoie un sort détruit aléatoire dans votre main.",
         "german": "Nimm einen zufälligen verbrauchten Zauber wieder auf die Hand.",
         "russian": "Возвращает в вашу руку случайные поглощенные чары.",
-        "portuguese": "Retorna um feitiço consumido à sua mão.",
-        "chinese": "随机将一张被消耗的法术返回到你的手牌。"
+        "portuguese": "Retorna um feitiço consumido para sua mão.",
+        "chinese": "随机将一张被消耗的法术返回到你的手牌。",
+        "spanish": "Devuelve un hechizo consumido aleatorio a tu mano.",
+        "chinese_traditional": "將一張隨機被消耗的法術返回你的手牌。",
+        "korean": "소모된 주문 카드 중 하나를 무작위로 선택해 패로 되돌립니다.",
+        "japanese": "手札にランダムな消費済みの呪文を戻す。"
       },
       "trigger": "on_spawn",
       "effects": [

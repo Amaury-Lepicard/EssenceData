@@ -1,5 +1,5 @@
 {
-  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "$schema": "https://github.com/Monster-Train-[effect0.power]-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
   "essences": [
     {
       "character": "MonsterBogChrysalis",
@@ -10,12 +10,16 @@
     {
       "id": "MonsterBogChrysalisSynthesis",
       "descriptions": {
-        "english": "[summon]: Summon 2 <b>Bog Fly</b> units.",
-        "french": "[summon]: Invoque 2 unités <b>Volant des marais</b>.",
-        "german": "[summon]: Rufe 2 <b>Sumpffliege</b>-Einheiten.",
-        "russian": "[summon]: призывает двух <b>Болотных мух</b>.",
-        "portuguese": "[summon]: invoca 2 <b>Moscas do Pântano</b>.",
-        "chinese": "[summon]：召唤 2 只<b>沼泽飞蝇</b>单位。"
+        "english": "[summon]: Summon [effect0.power] <b>Bog Fly</b> units.",
+        "french": "[summon]: Invoque <nobr>[effect0.power] unités</nobr> <b>Volant des marais</b>.",
+        "german": "[summon]: Rufe [effect0.power] <b>Sumpffliege</b>-Einheiten.",
+        "russian": "[summon]: Призывает [effect0.power] <b>Болотных мух</b>.",
+        "portuguese": "[summon]: Invoca [effect0.power] unidades de <b>Mosca do Pântano</b>.",
+        "chinese": "[summon]: 召唤 [effect0.power] 个<b>沼泽飞蝇</b>单位。",
+        "spanish": "[summon]: Invoca [effect0.power] unidades <b>Mosca del cenagal</b>.",
+        "chinese_traditional": "[summon]: 召喚[effect0.power]個<b>沼澤蒼蠅</b>單位。",
+        "korean": "[summon]: <b>늪 파리</b> 유닛 [effect0.power]개를 소환합니다.",
+        "japanese": "[summon]: <b>ボグ・フライ</b>ユニットを[effect0.power]体召喚する。"
       },
       "trigger_upgrades": [
         "@MonsterBogChrysalisSynthesis.triggerUpgrades0"
@@ -37,12 +41,16 @@
     {
       "id": "MonsterBogChrysalisSynthesis.triggerUpgrades0",
       "descriptions": {
-        "english": "Summon 2 <b>Bog Fly</b> units.",
-        "french": "Invoque 2 unités <b>Volant des marais</b>.",
-        "german": "Rufe 2 <b>Sumpffliege</b>-Einheiten.",
-        "russian": "Призывает 2 <b>Болотных мух</b>.",
-        "portuguese": "Invoca 2 <b>Moscas do Pântano</b>.",
-        "chinese": "召唤 2 只<b>沼泽飞蝇</b>单位。"
+        "english": "Summon [effect0.power] <b>Bog Fly</b> units.",
+        "french": "Invoque <nobr>[effect0.power] unités</nobr> <b>Volant des marais</b>.",
+        "german": "Rufe [effect0.power] <b>Sumpffliege</b>-Einheiten.",
+        "russian": "Призывает [effect0.power] <b>Болотных мух</b>.",
+        "portuguese": "Invoca [effect0.power] unidades de <b>Mosca do Pântano</b>.",
+        "chinese": "召唤 [effect0.power] 个<b>沼泽飞蝇</b>单位。",
+        "spanish": "Invoca [effect0.power] unidades <b>Mosca del cenagal</b>.",
+        "chinese_traditional": "召喚[effect0.power]個<b>沼澤蒼蠅</b>單位。",
+        "korean": "<b>늪 파리</b> 유닛 [effect0.power]개를 소환합니다.",
+        "japanese": "<b>ボグ・フライ</b>ユニットを[effect0.power]体召喚する。"
       },
       "trigger": "on_spawn",
       "effects": [

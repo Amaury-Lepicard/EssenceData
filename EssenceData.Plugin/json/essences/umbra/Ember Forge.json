@@ -10,12 +10,16 @@
     {
       "id": "MonsterEmberFurnaceSynthesis",
       "descriptions": {
-        "english": "+1[ember] per turn.",
-        "french": "+1[ember] par tour.",
-        "german": "+1[ember] pro Zug.",
-        "russian": "+1[ember] в ход.",
-        "portuguese": "+1 de [ember] por turno.",
-        "chinese": "每回合 +1[ember]。"
+        "english": "+[roommodifier0.power][ember] per turn.",
+        "french": "+[roommodifier0.power][ember] par tour.",
+        "german": "+[roommodifier0.power][ember] pro Zug.",
+        "russian": "+[roommodifier0.power][ember] в ход.",
+        "portuguese": "+[roommodifier0.power][ember] por turno.",
+        "chinese": "每回合 +[roommodifier0.power][ember]。",
+        "spanish": "+[roommodifier0.power][ember] por turno.",
+        "chinese_traditional": "每回合+[roommodifier0.power][ember]。",
+        "korean": "턴당 +[roommodifier0.power][ember].",
+        "japanese": "ターンごとに+[roommodifier0.power][ember]。"
       },
       "room_modifier_upgrades": [
         "@MonsterEmberFurnaceSynthesis.roomModifierUpgrades0"
@@ -28,12 +32,16 @@
     {
       "id": "MonsterEmberFurnaceSynthesis.roomModifierUpgrades0",
       "descriptions": {
-        "english": "+[paramint][ember] per turn.",
-        "french": "+[paramint][ember] par tour.",
-        "german": "+[paramint][ember] pro Zug.",
-        "russian": "+[paramint][ember] в ход.",
-        "portuguese": "+[paramint] de [ember] por turno.",
-        "chinese": "每回合 +[paramint][ember]。"
+        "english": "+[power][ember] per turn.",
+        "french": "+[power][ember] par tour.",
+        "german": "+[power][ember] pro Zug.",
+        "russian": "+[power][ember] в ход.",
+        "portuguese": "+[power][ember] por turno.",
+        "chinese": "每回合 +[power][ember]。",
+        "spanish": "+[power][ember] por turno.",
+        "chinese_traditional": "每回合+[power][ember]。",
+        "korean": "턴당 +[power][ember].",
+        "japanese": "ターンごとに+[power][ember]。"
       },
       "name": "RoomStateEnergyModifier",
       "param_int": 1

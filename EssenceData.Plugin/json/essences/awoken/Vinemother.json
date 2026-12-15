@@ -29,12 +29,7 @@
     {
       "id": "VinemotherSynthesis.triggerUpgrades0.effects0",
       "name": "CardEffectAddBattleCard",
-      "param_card_pool": {
-        "name": "StingOnlyPool",
-        "cardDataList": [
-          "Sting"
-        ]
-      },
+      "param_card_pool": "StingOnlyPool",
       "param_int": 3,
       "param_int_2": 3
     }
@@ -43,12 +38,16 @@
     {
       "id": "VinemotherSynthesis.triggerUpgrades0",
       "descriptions": {
-        "english": "Add 3 <b>Sting</b> spells to your hand.",
-        "french": "Ajoute 3 sorts <b>Piqûre</b> à votre main.",
-        "german": "Nimm 3 <b>Stachel</b>-Zauber auf die Hand.",
-        "russian": "Добавляет в руку 3 заклинания <b>«Укол»</b>.",
-        "portuguese": "Adiciona 3 feitiços <b>Ferroada</b> à sua mão.",
-        "chinese": "将 3 张<b>蛰刺</b> 法术加入你的手牌。"
+        "english": "Add [effect0.secondarypower] <b>Sting</b> spells to hand.",
+        "french": "Ajoute [effect0.secondarypower] sorts <b>Piqûre</b> à la main.",
+        "german": "Nimm [effect0.secondarypower] <b>Stachel</b>-Zauber auf die Hand.",
+        "russian": "Добавляет [effect0.secondarypower] шт. карт <b>Укол</b> в руку.",
+        "portuguese": "Adiciona [effect0.secondarypower] feitiços de <b>Ferroada</b> à mão.",
+        "chinese": "将 [effect0.secondarypower] 张<b>蛰刺</b>法术加入手牌。",
+        "spanish": "Añade [effect0.secondarypower] hechizos <b>Aguijonazo</b> a tu mano.",
+        "chinese_traditional": "將[effect0.secondarypower]張<b>蜇刺</b>法術卡加入手牌。",
+        "korean": "<b>가시 발사</b> 주문 [effect0.secondarypower]장을 패에 추가합니다.",
+        "japanese": "手札に<b>刺突</b>の呪文を[effect0.secondarypower]枚追加する。"
       },
       "trigger": "on_spawn",
       "effects": [

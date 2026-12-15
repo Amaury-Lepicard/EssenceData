@@ -10,12 +10,12 @@
     {
       "id": "MonsterBogFlySynthesis",
       "descriptions": {
-        "english": "+[bonushp][health] and '+5[attack] per [corrupt].'",
-        "french": "+[bonushp][health] et '+5[attack] par [corrupt].'",
-        "german": "+[bonushp][health] und „+5[attack] pro [corrupt].“",
-        "russian": "+[bonushp][health] и «+5[attack] за каждый заряд [corrupt]».",
-        "portuguese": "+[bonushp] de [health] e +5 de [attack] por [corrupt].",
-        "chinese": "+[bonushp][health]，'每个[corrupt] +5[attack]。'"
+        "english": "+[bonushp][health] and '+[roommodifier0.power][attack] per [corrupt].'",
+        "french": "+[bonushp][health] et '+[roommodifier0.power][attack] par [corrupt].'",
+        "german": "+[bonushp][health] und „+[roommodifier0.power][attack] pro [corrupt].“",
+        "russian": "+[bonushp][health] и «+[roommodifier0.power][attack] за каждый заряд [corrupt]».",
+        "portuguese": "+[bonushp] de [health] e +[roommodifier0.power] de [attack] por [corrupt].",
+        "chinese": "+[bonushp][health]，'每个[corrupt] +[roommodifier0.power][attack]。'"
       },
       "room_modifier_upgrades": [
         "@MonsterBogFlySynthesis.roomModifierUpgrades0"
@@ -28,23 +28,31 @@
   "room_modifiers": [
     {
       "id": "MonsterBogFlySynthesis.roomModifierUpgrades0",
+      "name": "RoomStateSelfDamagePerCorruptionModifier",
       "descriptions": {
         "english": "+[paramint][attack] per [corrupt].",
         "french": "+[paramint][attack] par [corrupt].",
         "german": "+[paramint][attack] pro [corrupt].",
-        "russian": "+[paramint][attack] за каждый заряд [corrupt].",
-        "portuguese": "+[paramint] de [attack] por [corrupt].",
-        "chinese": "每个[corrupt] +[paramint][attack]。"
+        "russian": "+[paramint][attack] за [corrupt].",
+        "portuguese": "+[paramint][attack] por [corrupt].",
+        "chinese": "每点[corrupt] +[paramint][attack]。",
+        "spanish": "+[paramint][attack] por cada [corrupt].",
+        "chinese_traditional": "每[corrupt]+[paramint][attack]。",
+        "korean": "[corrupt]당 +[paramint][attack].",
+        "japanese": "[corrupt]1つにつき+[paramint][attack]。"
       },
       "in_play_descriptions": {
         "english": "+[paramint][attack] per [corrupt].<br>(+[dynamicint][attack])",
-        "french": "+[paramint][attack] par [corrupt].<br>(+[dynamicint][attack])",
+        "french": "+[paramint][attack] par [corrupt]. <br>(+[dynamicint][attack])",
         "german": "+[paramint][attack] pro [corrupt].<br>(+[dynamicint][attack])",
-        "russian": "+[paramint][attack] за каждый заряд [corrupt].<br>(+[dynamicint][attack])",
-        "portuguese": "+[paramint] de [attack] por [corrupt].<br>(+[dynamicint][attack])",
-        "chinese": "每个[corrupt] +[paramint][attack]。<br>（+[dynamicint][attack]）"
+        "russian": "+[paramint][attack] за [corrupt].<br>(+[dynamicint][attack])",
+        "portuguese": "+[paramint][attack] por [corrupt].<br>(+[dynamicint][attack])",
+        "chinese": "每点[corrupt] +[paramint][attack]。<br>（+[dynamicint][attack]）",
+        "spanish": "+[paramint][attack] por cada [corrupt].<br>(+[dynamicint][attack]).",
+        "chinese_traditional": "每[corrupt]+[paramint][attack]。<br>（+[dynamicint][attack]）",
+        "korean": "[corrupt]당 +[paramint][attack].<br>(+[dynamicint][attack])",
+        "japanese": "[corrupt]1つにつき+[paramint][attack]。<br>（+[dynamicint][attack]）"
       },
-      "name": "RoomStateSelfDamagePerCorruptionModifier",
       "param_int": 5
     }
   ]

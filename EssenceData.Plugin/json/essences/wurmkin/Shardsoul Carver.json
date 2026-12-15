@@ -10,12 +10,12 @@
     {
       "id": "MonsterShardsoulCarverSynthesis",
       "descriptions": {
-        "english": "+[bonushp][health], +1[capacity], and '<b>Inspire</b>: +2[attack] and [armor] 2.'",
-        "french": "+[bonushp][health], +1[capacity] et '<b>Inspiration</b> : +2[attack] et [armor] 2.'",
-        "german": "+[bonushp][health], +1[capacity] und „<b>Inspiration</b>: +2[attack] und 2 [armor].“",
-        "russian": "+[bonushp][health], +1[capacity] и «<b>Воодушевление</b>: дает +2[attack] и 2 [armor]».",
-        "portuguese": "+[bonushp] de [health], +1 de [capacity] e <b>Inspirar</b>: receba +2 de [attack] e [armor] 2.",
-        "chinese": "+[bonushp][health]，+1[capacity]，'<b>激励</b>：+2[attack]，[armor] 2。'"
+        "english": "+[bonushp][health], +[bonussize][size], and '<b>Inspire</b>: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] and [armor] [charactertrigger0.effect1.status0.power].'",
+        "french": "+[bonushp][health], +[bonussize][size] et '<b>Inspiration</b>: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] et [armor] 2.'",
+        "german": "+[bonushp][health], +[bonussize][size] und „<b>Inspiration</b>: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] und 2 [armor].“",
+        "russian": "+[bonushp][health], +[bonussize][size] и «<b>Воодушевление</b>: дает +[charactertrigger0.effect0.upgrade.bonusdamage][attack] и 2 [armor]».",
+        "portuguese": "+[bonushp] de [health], +[bonussize] de [size] e <b>Inspirar</b>: receba +[charactertrigger0.effect0.upgrade.bonusdamage] de [attack] e [armor] 2.",
+        "chinese": "+[bonushp][health]，+[bonussize][size]，'<b>激励</b>：+[charactertrigger0.effect0.upgrade.bonusdamage][attack]，[armor] 2。'"
       },
       "trigger_upgrades": [
         "@MonsterShardsoulCarverSynthesis.triggerUpgrades0"
@@ -55,10 +55,14 @@
       "descriptions": {
         "english": "+[effect0.upgrade.bonusdamage][attack] and [armor] [effect1.status0.power].",
         "french": "+[effect0.upgrade.bonusdamage][attack] et [armor] [effect1.status0.power].",
-        "german": "+[effect0.upgrade.bonusdamage][attack] und [effect1.status0.power] [armor].",
-        "russian": "+[effect0.upgrade.bonusdamage][attack] и [effect1.status0.power] [armor].",
-        "portuguese": "+[effect0.upgrade.bonusdamage] de [attack] e [armor] [effect1.status0.power].",
-        "chinese": "+[effect0.upgrade.bonusdamage][attack]，[armor] [effect1.status0.power]。"
+        "german": "+[effect0.upgrade.bonusdamage][attack] und [armor] [effect1.status0.power].",
+        "russian": "+[effect0.upgrade.bonusdamage][attack] и [armor] х[effect1.status0.power].",
+        "portuguese": "+[effect0.upgrade.bonusdamage][attack] e [armor] [effect1.status0.power].",
+        "chinese": "+[effect0.upgrade.bonusdamage][attack] 以及 [armor] [effect1.status0.power]。",
+        "spanish": "+[effect0.upgrade.bonusdamage][attack] y +[armor] [effect1.status0.power].",
+        "chinese_traditional": "+[effect0.upgrade.bonusdamage][attack]和[armor][effect1.status0.power]。",
+        "korean": "+[effect0.upgrade.bonusdamage][attack] 및 [armor] [effect1.status0.power].",
+        "japanese": "+[effect0.upgrade.bonusdamage][attack]と[armor] [effect1.status0.power]。"
       },
       "trigger": "corruption_added",
       "effects": [

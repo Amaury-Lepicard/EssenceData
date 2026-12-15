@@ -14,7 +14,7 @@
         "french": "+[bonusdamage][attack] et '[slay]: Octroie 10[coin].'",
         "german": "+[bonusdamage][attack] und „[slay]: Erhalte 10[coin].“",
         "russian": "+[bonusdamage][attack] и «[slay]: дает 10[coin]».",
-        "portuguese": "A unidade aprimorada receberá +[bonusdamage] de [attack] e [slay]: receba 10 [coin].",
+        "portuguese": "+[bonusdamage][attack] e [slay]: receba 10 [coin].",
         "chinese": "+[bonusdamage][attack]，'[slay]：获得 10[coin]。'"
       },
       "trigger_upgrades": [
@@ -40,8 +40,12 @@
         "french": "Octroie [effect0.power][coin].",
         "german": "Erhalte [effect0.power][coin].",
         "russian": "Дает [effect0.power][coin].",
-        "portuguese": "Receba [effect0.power] [coin].",
-        "chinese": "获得 [effect0.power][coin]。"
+        "portuguese": "Receba [effect0.power][coin].",
+        "chinese": "获得 [effect0.power][coin]。",
+        "spanish": "Añade [effect0.power][coin].",
+        "chinese_traditional": "獲得[effect0.power][coin]。",
+        "korean": "[effect0.power][coin] 효과를 획득합니다.",
+        "japanese": "[effect0.power][coin]を得る。"
       },
       "trigger": "on_kill",
       "effects": [

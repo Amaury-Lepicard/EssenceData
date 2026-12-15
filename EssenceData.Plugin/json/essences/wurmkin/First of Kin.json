@@ -10,12 +10,12 @@
     {
       "id": "MonsterFirstOfKinSynthesis",
       "descriptions": {
-        "english": "<b>Etch</b>: +5[attack].",
-        "french": "<b>Gravure</b> : +5[attack].",
-        "german": "<b>Schnitzen</b>: +5[attack].",
-        "russian": "<b>Резьба</b>: дает +5[attack].",
-        "portuguese": "<b>Entalhar</b>: +5 de [attack].",
-        "chinese": "<b>蚀刻</b>：+5[attack]。"
+        "english": "<b>Etch</b>: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].",
+        "french": "<b>Gravure</b> : +[charactertrigger0.effect0.upgrade.bonusdamage][attack].",
+        "german": "<b>Schnitzen</b>: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].",
+        "russian": "<b>Резьба</b>: дает +[charactertrigger0.effect0.upgrade.bonusdamage][attack].",
+        "portuguese": "<b>Entalhar</b>: +[charactertrigger0.effect0.upgrade.bonusdamage] de [attack].",
+        "chinese": "<b>蚀刻</b>：+[charactertrigger0.effect0.upgrade.bonusdamage][attack]。"
       },
       "trigger_upgrades": [
         "@MonsterFirstOfKinSynthesis.triggerUpgrades0"
@@ -40,12 +40,16 @@
     {
       "id": "MonsterFirstOfKinSynthesis.triggerUpgrades0",
       "descriptions": {
-        "english": "+5[attack].",
-        "french": "+5[attack].",
-        "german": "+5[attack].",
-        "russian": "+5[attack].",
-        "portuguese": "+5 de [attack].",
-        "chinese": "+5[attack]。"
+        "english": "+[effect0.upgrade.bonusdamage][attack].",
+        "french": "+[effect0.upgrade.bonusdamage][attack].",
+        "german": "+[effect0.upgrade.bonusdamage][attack].",
+        "russian": "+[effect0.upgrade.bonusdamage][attack].",
+        "portuguese": "+[effect0.upgrade.bonusdamage][attack].",
+        "chinese": "+[effect0.upgrade.bonusdamage][attack]。",
+        "spanish": "+[effect0.upgrade.bonusdamage][attack].",
+        "chinese_traditional": "+[effect0.upgrade.bonusdamage][attack]。",
+        "korean": "+[effect0.upgrade.bonusdamage][attack].",
+        "japanese": "+[effect0.upgrade.bonusdamage][attack]。"
       },
       "trigger": "card_exhausted",
       "effects": [

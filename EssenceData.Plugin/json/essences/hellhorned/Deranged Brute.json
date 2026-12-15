@@ -10,12 +10,16 @@
     {
       "id": "DerangedBruteSynthesis",
       "descriptions": {
-        "english": "+[bonusdamage][attack] and [rage] 10.",
-        "french": "+[bonusdamage][attack] et [rage] 10.",
-        "german": "+[bonusdamage][attack] und 10 [rage].",
-        "russian": "+[bonusdamage][attack] и 10 [rage].",
-        "portuguese": "+[bonusdamage] de [attack] e [rage] 10.",
-        "chinese": "获得+[bonusdamage][attack]，[rage] 10。"
+        "english": "+[bonusdamage][attack] and [rage] [status0.power].",
+        "french": "+[bonusdamage][attack] et [rage] [status0.power].",
+        "german": "+[bonusdamage][attack] und [status0.power] [rage].",
+        "russian": "+[bonusdamage][attack] и [status0.power] [rage].",
+        "portuguese": "+[bonusdamage][attack] e [rage] [status0.power].",
+        "chinese": "+[bonusdamage][attack]，费用 [rage] [status0.power]。",
+        "spanish": "+[bonusdamage][attack] y [rage] [status0.power].",
+        "chinese_traditional": "+[bonusdamage][attack]和[rage] [status0.power]。",
+        "korean": "+[bonusdamage][attack] 및 [rage] [status0.power].",
+        "japanese": "+[bonusdamage][attack]と[rage] [status0.power]。"
       },
       "status_effect_upgrades": [
         {

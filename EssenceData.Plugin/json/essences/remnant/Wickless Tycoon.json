@@ -41,8 +41,12 @@
         "french": "Octroie [effect0.power][coin].",
         "german": "Erhalte [effect0.power][coin].",
         "russian": "Дает [effect0.power][coin].",
-        "portuguese": "Receba [effect0.power] [coin].",
-        "chinese": "获得 [effect0.power][coin]。"
+        "portuguese": "Receba [effect0.power][coin].",
+        "chinese": "获得 [effect0.power][coin]。",
+        "spanish": "Añade [effect0.power][coin].",
+        "chinese_traditional": "獲得[effect0.power][coin]。",
+        "korean": "[effect0.power][coin] 효과를 획득합니다.",
+        "japanese": "[effect0.power][coin]を得る。"
       },
       "trigger": "on_any_unit_death_on_floor",
       "effects": [

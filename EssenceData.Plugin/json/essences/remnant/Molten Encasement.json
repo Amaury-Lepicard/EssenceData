@@ -47,7 +47,11 @@
         "german": "Wende [effect0.status0.power] [stealth] auf verbündete Einheiten an.",
         "russian": "Дает союзным бойцам [effect0.status0.power] [stealth].",
         "portuguese": "Concede [stealth] [effect0.status0.power] às unidades aliadas.",
-        "chinese": "所有友方单位获得[stealth] [effect0.status0.power]。"
+        "chinese": "所有友方单位获得[stealth] [effect0.status0.power]。",
+        "spanish": "Añade [stealth] [effect0.status0.power] a las unidades aliadas.",
+        "chinese_traditional": "對友方單位施加[stealth][effect0.status0.power]。",
+        "korean": "아군 유닛들에게 [stealth] [effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "味方ユニットに[stealth] [effect0.status0.power]を付与する。"
       },
       "trigger": "on_death",
       "effects": [

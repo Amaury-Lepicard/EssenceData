@@ -48,9 +48,13 @@
         "english": "Apply [armor] [effect0.status0.power] to friendly units.",
         "french": "Confère [armor] [effect0.status0.power] aux unités alliées.",
         "german": "Wende [effect0.status0.power] [armor] auf verbündete Einheiten an.",
-        "russian": "Дает союзникам [effect0.status0.power] [armor].",
+        "russian": "На союзников накладывается [armor] х[effect0.status0.power].",
         "portuguese": "Concede [armor] [effect0.status0.power] às unidades aliadas.",
-        "chinese": "所有友方单位获得[armor] [effect0.status0.power]。"
+        "chinese": "使友方单位获得[armor] [effect0.status0.power]。",
+        "spanish": "Añade [armor] [effect0.status0.power] a las unidades aliadas.",
+        "chinese_traditional": "對友方單位施加[armor][effect0.status0.power]。",
+        "korean": "아군 유닛들에게 [armor] [effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "味方ユニットに[armor] [effect0.status0.power]を付与する。"
       },
       "trigger": "card_spell_played",
       "effects": [

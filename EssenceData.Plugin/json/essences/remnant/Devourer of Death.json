@@ -37,12 +37,16 @@
     {
       "id": "MonsterDeathEaterSynthesis.triggerUpgrades0",
       "descriptions": {
-        "english": "Deal 15 damage to enemy units.",
-        "french": "Inflige 15 dégâts aux unités ennemies.",
-        "german": "Füge gegnerischen Einheiten 15 Schaden zu.",
-        "russian": "Наносит 15 урона вражеским бойцам.",
-        "portuguese": "Causa 15 de dano às unidades inimigas.",
-        "chinese": "对所有敌方单位造成 15 点伤害。"
+        "english": "Deal [effect0.power] damage to enemy units.",
+        "french": "Inflige <nobr>[effect0.power] DGT</nobr> aux unités ennemies.",
+        "german": "Füge gegnerischen Einheiten [effect0.power] Schaden zu.",
+        "russian": "Наносит [effect0.power] урона всем врагам.",
+        "portuguese": "Causa [effect0.power] de dano às unidades inimigas.",
+        "chinese": "对所有敌方单位造成 [effect0.power] 点伤害。",
+        "spanish": "Inflige [effect0.power] de daño a las unidades enemigas.",
+        "chinese_traditional": "對敵方單位造成[effect0.power]點傷害。",
+        "korean": "적 유닛들에게 [effect0.power]의 피해를 입힙니다.",
+        "japanese": "敵ユニットに[effect0.power]のダメージを与える。"
       },
       "trigger": "on_death",
       "effects": [

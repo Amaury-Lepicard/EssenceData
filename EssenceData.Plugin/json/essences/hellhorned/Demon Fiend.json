@@ -10,13 +10,23 @@
     {
       "id": "MonsterBasherSynthesis",
       "descriptions": {
-        "english": "+[bonusdamage][attack], +[bonushp][health], and +[bonussize][size].",
-        "french": "+[bonusdamage][attack], +[bonushp][health] et +[bonussize][size].",
-        "german": "+[bonusdamage][attack], +[bonushp][health], und +[bonussize][size].",
-        "russian": "+[bonusdamage][attack], +[bonushp][health] и +[bonussize][size].",
-        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health] e +[bonussize] de [size].",
-        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，+[bonussize][size]。"
+        "english": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], and [trample].",
+        "french": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], et [trample].",
+        "german": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], und [trample].",
+        "russian": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], и [trample].",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], e [trample].",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，+[bonussize][size]，[trample]。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], y [trample].",
+        "chinese_traditional": "+[bonusdamage][attack],+[bonushp][health],+[bonussize][size],和 [trample]。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], 및 [trample].",
+        "japanese": "+[bonusdamage][attack],+[bonushp][health],+[bonussize][size],と[trample]。"
       },
+      "status_effect_upgrades": [
+        {
+          "status": "trample",
+          "count": 1
+        }
+      ],
       "hide_icon_on_card": true,
       "show_description_on_cards": false,
       "bonus_damage": 30,

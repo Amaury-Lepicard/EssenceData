@@ -15,7 +15,11 @@
         "german": "[endless].",
         "russian": "[endless].",
         "portuguese": "[endless].",
-        "chinese": "[endless]。"
+        "chinese": "[endless]。",
+        "spanish": "[endless].",
+        "chinese_traditional": "[endless]。",
+        "korean": "[endless].",
+        "japanese": "[endless]。"
       },
       "status_effect_upgrades": [
         {

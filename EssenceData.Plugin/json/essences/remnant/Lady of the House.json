@@ -10,12 +10,16 @@
     {
       "id": "LadyOfTheHouseSynthesis",
       "descriptions": {
-        "english": "+[bonusdamage][attack], +[bonushp][health], and [burnout] 3.",
-        "french": "+[bonusdamage][attack], +[bonushp][health] et [burnout] 3.",
-        "german": "+[bonusdamage][attack], +[bonushp][health] und 3 [burnout].",
-        "russian": "+[bonusdamage][attack], +[bonushp][health] и три [burnout].",
-        "portuguese": "F+[bonusdamage] de [attack], +[bonushp] de [health] e [burnout] 3.",
-        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，[burnout] 3。"
+        "english": "+[bonusdamage][attack], +[bonushp][health], and [burnout] [status0.power].",
+        "french": "+[bonusdamage][attack], +[bonushp][health], et [burnout] [status0.power].",
+        "german": "+[bonusdamage][attack], +[bonushp][health], und [burnout] [status0.power].",
+        "russian": "+[bonusdamage][attack], +[bonushp][health], и [burnout] [status0.power].",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health], e [burnout] [status0.power].",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，[burnout] [status0.power]。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health], y [burnout] [status0.power].",
+        "chinese_traditional": "+[bonusdamage][attack],+[bonushp][health],和 [burnout] [status0.power]。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health], 및 [burnout] [status0.power].",
+        "japanese": "+[bonusdamage][attack],+[bonushp][health],と[burnout] [status0.power]。"
       },
       "status_effect_upgrades": [
         {

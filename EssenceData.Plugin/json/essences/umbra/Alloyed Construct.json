@@ -51,12 +51,16 @@
     {
       "id": "AlloyedConstructSynthesis.triggerUpgrades0",
       "descriptions": {
-        "english": "Gain [spark] 1.",
-        "french": "Octroie [spark] 1.",
-        "german": "Erhalte 1 [spark].",
-        "russian": "Дает 1 [spark].",
-        "portuguese": "Receba [spark] 1.",
-        "chinese": "获得[spark] 1。"
+        "english": "Gain [spark] [effect0.status0.power].",
+        "french": "Octroie <b>Combustible</b> [effect0.status0.power].",
+        "german": "Erhalte [effect0.status0.power] <b>Brennstoff</b>.",
+        "russian": "Дает [effect0.status0.power] х[spark].",
+        "portuguese": "Concede <b>Combustível</b> [effect0.status0.power].",
+        "chinese": "获得<b>燃料</b> [effect0.status0.power]。",
+        "spanish": "Añade [spark] [effect0.status0.power].",
+        "chinese_traditional": "獲得[spark][effect0.status0.power]。",
+        "korean": "[spark] [effect0.status0.power] 효과를 획득합니다.",
+        "japanese": "[spark] [effect0.status0.power]を得る。"
       },
       "trigger": "on_feed",
       "effects": [

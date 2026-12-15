@@ -45,14 +45,6 @@
         "chinese": "随机[freeze]一张手牌。"
       },
       "trigger": "end_turn_pre_hand_discard",
-      "additional_text_on_trigger": {
-        "english": "Freezing Card!",
-        "french": "Carte gelée !",
-        "german": "Karte eingefroren!",
-        "russian": "Замораживающая карта!",
-        "portuguese": "Carta Congelante!",
-        "chinese": "冻结卡牌！"
-      },
       "effects": [
         "@MonsterHoardTotemSynthesis.triggerUpgrades0.effects0"
       ]

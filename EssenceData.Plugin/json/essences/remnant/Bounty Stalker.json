@@ -34,12 +34,16 @@
     {
       "id": "BountyStalkerSynthesis.cardTriggerUpgrades0",
       "descriptions": {
-        "english": "+4[attack] permanently.",
-        "french": "+4[attack] de façon permanente.",
-        "german": "Permanent +4[attack].",
-        "russian": "+4[attack] навсегда.",
-        "portuguese": "+4 de [attack] permanentemente.",
-        "chinese": "永久获得 +4[attack]。"
+        "english": "+[effect0.upgrade.bonusdamage][attack] permanently.",
+        "french": "+[effect0.upgrade.bonusdamage][attack] définitivement.",
+        "german": "Permanent +[effect0.upgrade.bonusdamage][attack].",
+        "russian": "+[effect0.upgrade.bonusdamage][attack] навсегда.",
+        "portuguese": "+[effect0.upgrade.bonusdamage][attack] permanentemente.",
+        "chinese": "永久获得 +[effect0.upgrade.bonusdamage][attack]。",
+        "spanish": "+[effect0.upgrade.bonusdamage][attack] permanentemente.",
+        "chinese_traditional": "永久+[effect0.upgrade.bonusdamage][attack]。",
+        "korean": "영구적으로 +[effect0.upgrade.bonusdamage][attack]이 증가합니다.",
+        "japanese": "永続的に+[effect0.upgrade.bonusdamage][attack]。"
       },
       "trigger": "on_monster_death",
       "trigger_effects": [

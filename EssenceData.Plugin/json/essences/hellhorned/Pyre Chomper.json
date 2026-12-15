@@ -14,8 +14,12 @@
         "french": "-[costreduction][ember].",
         "german": "-[costreduction][ember].",
         "russian": "-[costreduction][ember].",
-        "portuguese": "-[costreduction] de [ember].",
-        "chinese": "花费 -[costreduction][ember]。"
+        "portuguese": "-[costreduction][ember].",
+        "chinese": "花费 -[costreduction][ember]。",
+        "spanish": "-[costreduction][ember].",
+        "chinese_traditional": "-[costreduction][ember]。",
+        "korean": "-[costreduction][ember].",
+        "japanese": "-[costreduction][ember]。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

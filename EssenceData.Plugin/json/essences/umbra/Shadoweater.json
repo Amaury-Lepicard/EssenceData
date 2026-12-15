@@ -10,12 +10,12 @@
     {
       "id": "MonsterGluttonSynthesis",
       "descriptions": {
-        "english": "+[bonushp][health] and '[feed]: Restore 10 health.'",
-        "french": "+[bonushp][health] et '[feed]: Restaure 10 PV.'",
-        "german": "+[bonushp][health] und „[feed]: Stelle 10 Gesundheit wieder her.“",
-        "russian": "+[bonushp][health] и «[feed]: восстанавливает 10 здоровья».",
-        "portuguese": "+[bonushp] de [health] e [feed]: restaura 10 de vida.",
-        "chinese": "+[bonushp][health]，'[feed]：恢复 10 点生命值。'"
+        "english": "+[bonushp][health] and '[feed]: Restore [charactertrigger0.effect0.power] health.'",
+        "french": "+[bonushp][health] et '[feed]: Restaure [charactertrigger0.effect0.power] PV.'",
+        "german": "+[bonushp][health] und „[feed]: Stelle [charactertrigger0.effect0.power] Gesundheit wieder her.“",
+        "russian": "+[bonushp][health] и «[feed]: восстанавливает [charactertrigger0.effect0.power] здоровья».",
+        "portuguese": "+[bonushp] de [health] e [feed]: restaura [charactertrigger0.effect0.power] de vida.",
+        "chinese": "+[bonushp][health]，'[feed]：恢复 [charactertrigger0.effect0.power] 点生命值。'"
       },
       "trigger_upgrades": [
         "@MonsterGluttonSynthesis.triggerUpgrades0"
@@ -31,14 +31,34 @@
       "name": "CardEffectHeal",
       "target_mode": "self",
       "param_int": 10
+    },
+    {
+      "id": "MonsterGluttonSynthesis.triggerUpgrades0.effects1",
+      "name": "CardEffectDamage",
+      "target_mode": "room",
+      "target_team": "heroes",
+      "param_int": 5
     }
   ],
   "character_triggers": [
     {
       "id": "MonsterGluttonSynthesis.triggerUpgrades0",
       "trigger": "on_feed",
+      "descriptions": {
+        "english": "Restore [effect0.power] health. Deal [effect1.power] damage to enemy units.",
+        "french": "Restaure <nobr>[effect0.power] PV.</nobr> Inflige <nobr>[effect1.power] DGT</nobr> aux unités ennemies.",
+        "german": "Stelle [effect0.power] Gesundheit wieder her. Füge gegnerischen Einheiten [effect1.power] Schaden zu.",
+        "russian": "Восстанавливает [effect0.power] здоровья. Наносит [effect1.power] урона вражеским бойцам.",
+        "portuguese": "Restaura [effect0.power] de vida. Causa [effect1.power] de dano às unidades inimigas.",
+        "chinese": "恢复 [effect0.power] 点生命值。对所有敌方单位造成 [effect1.power] 点伤害。",
+        "spanish": "Restaura [effect0.power] de salud. Inflige [effect1.power] de daño a las unidades enemigas.",
+        "chinese_traditional": "恢復[effect0.power]點生命值。對敵方單位造成[effect1.power]點傷害。",
+        "korean": "체력을 [effect0.power]만큼 회복합니다. 적 유닛들에게 [effect1.power]의 피해를 입힙니다.",
+        "japanese": "体力を[effect0.power]回復する。敵ユニットに[effect1.power]のダメージを与える。"
+      },
       "effects": [
-        "@MonsterGluttonSynthesis.triggerUpgrades0.effects0"
+        "@MonsterGluttonSynthesis.triggerUpgrades0.effects0",
+        "@MonsterGluttonSynthesis.triggerUpgrades0.effects1"
       ]
     }
   ]

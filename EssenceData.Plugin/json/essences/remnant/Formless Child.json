@@ -10,12 +10,12 @@
     {
       "id": "MonsterCopycatSynthesis",
       "descriptions": {
-        "english": "[extinguish]: +2[bonusdamage][attack].",
-        "french": "[extinguish]: +2[bonusdamage][attack].",
-        "german": "[extinguish]: +2[bonusdamage][attack].",
-        "russian": "[extinguish]: +2[bonusdamage][attack].",
-        "portuguese": "[extinguish]: +2[bonusdamage] de [attack].",
-        "chinese": "[extinguish]：+2[bonusdamage][attack]。"
+        "english": "[extinguish]: +[bonusdamage][attack].",
+        "french": "[extinguish]: +[bonusdamage][attack].",
+        "german": "[extinguish]: +[bonusdamage][attack].",
+        "russian": "[extinguish]: +[bonusdamage][attack].",
+        "portuguese": "[extinguish]: +[bonusdamage][attack].",
+        "chinese": "[extinguish]：+[bonusdamage][attack]。"
       },
       "trigger_upgrades": [
         "@MonsterCopycatSynthesis.triggerUpgrades0"
@@ -40,12 +40,16 @@
     {
       "id": "MonsterCopycatSynthesis.triggerUpgrades0",
       "descriptions": {
-        "english": "+20[attack].",
-        "french": "+20[attack].",
-        "german": "+20[attack].",
-        "russian": "+20[attack].",
-        "portuguese": "+20 de [attack].",
-        "chinese": "+20[attack]。"
+        "english": "+[effect0.upgrade.bonusdamage][attack].",
+        "french": "+[effect0.upgrade.bonusdamage][attack].",
+        "german": "+[effect0.upgrade.bonusdamage][attack].",
+        "russian": "+[effect0.upgrade.bonusdamage][attack].",
+        "portuguese": "+[effect0.upgrade.bonusdamage][attack].",
+        "chinese": "+[effect0.upgrade.bonusdamage][attack]。",
+        "spanish": "+[effect0.upgrade.bonusdamage][attack].",
+        "chinese_traditional": "+[effect0.upgrade.bonusdamage][attack]。",
+        "korean": "+[effect0.upgrade.bonusdamage][attack].",
+        "japanese": "+[effect0.upgrade.bonusdamage][attack]。"
       },
       "trigger": "on_death",
       "effects": [

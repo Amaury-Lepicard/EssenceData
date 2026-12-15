@@ -10,12 +10,16 @@
     {
       "id": "WildwoodCustodianSynthesis",
       "descriptions": {
-        "english": "Draw +1 each turn.",
-        "french": "Piochez +1 à chaque tour.",
-        "german": "Ziehe jeden Zug + 1 Karte.",
-        "russian": "Берите +1 каждый ход.",
-        "portuguese": "Compre +1 a cada turno.",
-        "chinese": "每回合抽 +1 张牌。"
+        "english": "Draw +[roommodifier0.power] each turn.",
+        "french": "Piochez +[roommodifier0.power] à chaque tour.",
+        "german": "Ziehe jeden Zug +[roommodifier0.power].",
+        "russian": "Берите +[roommodifier0.power] каждый ход.",
+        "portuguese": "Compra +[roommodifier0.power] a cada turno.",
+        "chinese": "每回合抽 +[roommodifier0.power] 张牌。",
+        "spanish": "Roba +[roommodifier0.power] cada turno.",
+        "chinese_traditional": "每回合抽+[roommodifier0.power]張牌。",
+        "korean": "각 턴마다 카드를 추가로 [roommodifier0.power]장 뽑습니다.",
+        "japanese": "毎ターン、ドロー+[roommodifier0.power]。"
       },
       "room_modifier_upgrades": [
         "@WildwoodCustodianSynthesis.roomModifierUpgrades0"

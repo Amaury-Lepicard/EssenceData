@@ -43,12 +43,16 @@
     {
       "id": "MonsterDanteSynthesis.triggerUpgrades0",
       "descriptions": {
-        "english": "Add 1 <b>Dante's Candle</b> to your hand.",
-        "french": "Ajoute 1 <b>Bougie de Dante</b> à votre main.",
-        "german": "Nimm 1 <b>Dantes Kerze</b> auf die Hand.",
-        "russian": "Добавляет в руку 1 <b>Свечу Данте</b>.",
-        "portuguese": "Adiciona 1 <b>Vela de Dante</b> à sua mão.",
-        "chinese": "将 1 张<b>但丁的蜡烛</b> 加入你的手牌。"
+        "english": "Add [effect0.secondarypower] <b>Dante's Candle</b> to your hand.",
+        "french": "Ajoute [effect0.secondarypower] <b>Bougie de Dante</b> à votre main.",
+        "german": "Nimm [effect0.secondarypower] <b>Dantes Kerze</b> auf die Hand.",
+        "russian": "Добавляет в руку [effect0.secondarypower] <b>Свечу Данте</b>.",
+        "portuguese": "Adiciona [effect0.secondarypower] <b>Vela de Dante</b> à sua mão.",
+        "chinese": "将 [effect0.secondarypower] 张<b>但丁的蜡烛</b> 加入你的手牌。",
+        "spanish": "Añade [effect0.secondarypower] <b>Vela de Dante</b> a tu mano.",
+        "chinese_traditional": "將 [effect0.secondarypower] <b>但丁之燭</b>加入你的手牌。",
+        "korean": "[effect0.secondarypower] <b>단테의 양초</b>를 자신의 손에 추가합니다.",
+        "japanese": "[effect0.secondarypower] <b>ダンテの蝋燭</b>を自分の手札に加える。"
       },
       "trigger": "on_spawn",
       "effects": [

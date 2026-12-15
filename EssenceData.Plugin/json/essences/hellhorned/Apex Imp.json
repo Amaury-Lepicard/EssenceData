@@ -10,12 +10,16 @@
     {
       "id": "MonsterApexImpSynthesis",
       "descriptions": {
-        "english": "[armor] 10 and [rage] 10.",
-        "french": "[armor] 10 et [rage] 10.",
-        "german": "10 [armor] und 10 [rage].",
-        "russian": "10 [armor] и 10 [rage].",
-        "portuguese": "[armor] 10 e [rage] 10.",
-        "chinese": "[armor] 10，[rage] 10。"
+        "english": "[armor] [status0.power] and [rage] [status1.power].",
+        "french": "[armor] [status0.power] et [rage] [status1.power].",
+        "german": "[status0.power] [armor] und [status1.power] [rage].",
+        "russian": "[armor] [status0.power] и [rage] [status1.power].",
+        "portuguese": "[armor] [status0.power] e [rage] [status1.power].",
+        "chinese": "[armor] [status0.power]，费用 [rage] [status1.power]。",
+        "spanish": "[armor] [status0.power] y [rage] [status1.power].",
+        "chinese_traditional": "[armor] [status0.power]和[rage] [status1.power]。",
+        "korean": "[armor] [status0.power] 및 [rage] [status1.power].",
+        "japanese": "[armor] [status0.power]と[rage] [status1.power]。"
       },
       "status_effect_upgrades": [
         {

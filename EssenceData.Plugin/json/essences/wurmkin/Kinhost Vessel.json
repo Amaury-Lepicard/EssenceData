@@ -10,12 +10,12 @@
     {
       "id": "MonsterKinhostVesselSynthesis",
       "descriptions": {
-        "english": "[armor] 10 and '[strike]: Apply [corruptpoison] 1 to enemy units.'",
-        "french": "[armor] 10 et '[strike]: Inflige [corruptpoison] 1 aux unités ennemies.'",
-        "german": "10 [armor] und „[strike]: Wende 1 [corruptpoison] auf gegnerische Einheiten an.“",
-        "russian": "10 [armor] и «[strike]: накладывает на вражеских бойцов заряд [corruptpoison]».",
-        "portuguese": "[armor] 10 e [strike]: aplica [corruptpoison] 1 às unidades inimigas.",
-        "chinese": "[armor] 10，'[strike]：对所有敌方单位施加[corruptpoison] 1。'"
+        "english": "[armor] [status0.power] and '[strike]: Apply [corruptpoison] [charactertrigger0.effect0.status0.power] to enemy units.'",
+        "french": "[armor] [status0.power] et '[strike]: Inflige [corruptpoison] [charactertrigger0.effect0.status0.power] aux unités ennemies.'",
+        "german": "[status0.power] [armor] und „[strike]: Wende [charactertrigger0.effect0.status0.power] [corruptpoison] auf gegnerische Einheiten an.“",
+        "russian": "[status0.power] [armor] и «[strike]: накладывает на вражеских бойцов заряд [corruptpoison] [charactertrigger0.effect0.status0.power]».",
+        "portuguese": "[armor] [status0.power] e [strike]: aplica [corruptpoison] [charactertrigger0.effect0.status0.power] às unidades inimigas.",
+        "chinese": "[armor] [status0.power]，'[strike]：对所有敌方单位施加[corruptpoison] [charactertrigger0.effect0.status0.power]。'"
       },
       "status_effect_upgrades": [
         {
@@ -48,12 +48,16 @@
     {
       "id": "MonsterKinhostVesselSynthesis.triggerUpgrades0",
       "descriptions": {
-        "english": "Apply [corruptpoison] 1 to enemy units.",
-        "french": "Inflige [corruptpoison] 1 aux unités ennemies.",
-        "german": "Wende 1 [corruptpoison] auf gegnerische Einheiten an.",
-        "russian": "Накладывает на вражеских бойцов 1 [corruptpoison].",
-        "portuguese": "Aplica [corruptpoison] 1 às unidades inimigas.",
-        "chinese": "对所有敌方单位施加[corruptpoison] 1。"
+        "english": "Apply [corruptpoison] [effect0.status0.power] to enemy units.",
+        "french": "Applique [corruptpoison] [effect0.status0.power] aux unités ennemies.",
+        "german": "Wende [effect0.status0.power] [corruptpoison] auf gegnerische Einheiten an.",
+        "russian": "Накладывается [corruptpoison] х[effect0.status0.power] на всех врагов.",
+        "portuguese": "Aplica [corruptpoison] [effect0.status0.power] às unidades inimigas.",
+        "chinese": "对所有敌方单位施加 [corruptpoison] [effect0.status0.power]。",
+        "spanish": "Añade [corruptpoison] [effect0.status0.power] a las unidades enemigas.",
+        "chinese_traditional": "對敵方單位施加[corruptpoison][effect0.status0.power]。",
+        "korean": "적 유닛들에 [corruptpoison][effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "敵ユニットに[corruptpoison] [effect0.status0.power]を付与する。"
       },
       "trigger": "on_attacking",
       "effects": [

@@ -44,7 +44,11 @@
         "german": "Stelle bei verbündeten Einheiten [effect0.power] Gesundheit wieder her.",
         "russian": "восстанавливает союзникам [effect0.power] здоровья.",
         "portuguese": "restaura [effect0.power] de vida de unidades aliadas.",
-        "chinese": "使所有友方单位恢复 [effect0.power] 点生命值。"
+        "chinese": "使所有友方单位恢复 [effect0.power] 点生命值。",
+        "spanish": "Restaura [effect0.power] de salud a las unidades aliadas.",
+        "chinese_traditional": "為友方单位恢復 [effect0.power] 點生命值。",
+        "korean": "아군 유닛들의 체력을 [effect0.power]만큼 회복합니다.",
+        "japanese": "味方ユニットの体力を[effect0.power]回復する。"
       },
       "trigger": "post_combat",
       "effects": [
