@@ -25,7 +25,8 @@
       "show_description_on_cards": false,
       "bonus_damage": 10,
       "bonus_hp": 10,
-      "cost_reduction": 3
+      "cost_reduction": 3,
+      "x_cost_reduction": 3
     }
   ]
 }

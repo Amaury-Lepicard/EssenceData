@@ -42,7 +42,11 @@
         "german": "Wende [freeze] auf eine zufällige Karte auf deiner Hand an.",
         "russian": "Накладывает [freeze] на случайную карту в вашей руке.",
         "portuguese": "[freeze] uma carta aleatória na sua mão.",
-        "chinese": "随机[freeze]一张手牌。"
+        "chinese": "随机[freeze]一张手牌。",
+        "spanish": "Añade [freeze] a una carta aleatoria de tu mano.",
+        "chinese_traditional": "對你手牌中的一張隨機牌施加[freeze]。",
+        "korean": "패에 있는 무작위 카드 한 장에 [freeze] 효과를 적용합니다.",
+        "japanese": "手札のランダムなカードに[freeze]を付与する。"
       },
       "trigger": "end_turn_pre_hand_discard",
       "effects": [

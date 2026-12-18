@@ -30,28 +30,28 @@
       "id": "MonsterBogFlySynthesis.roomModifierUpgrades0",
       "name": "RoomStateSelfDamagePerCorruptionModifier",
       "descriptions": {
-        "english": "+[paramint][attack] per [corrupt].",
-        "french": "+[paramint][attack] par [corrupt].",
-        "german": "+[paramint][attack] pro [corrupt].",
-        "russian": "+[paramint][attack] за [corrupt].",
-        "portuguese": "+[paramint][attack] por [corrupt].",
-        "chinese": "每点[corrupt] +[paramint][attack]。",
-        "spanish": "+[paramint][attack] por cada [corrupt].",
-        "chinese_traditional": "每[corrupt]+[paramint][attack]。",
-        "korean": "[corrupt]당 +[paramint][attack].",
-        "japanese": "[corrupt]1つにつき+[paramint][attack]。"
+        "english": "+[power][attack] per [corrupt].",
+        "french": "+[power][attack] par [corrupt].",
+        "german": "+[power][attack] pro [corrupt].",
+        "russian": "+[power][attack] за [corrupt].",
+        "portuguese": "+[power][attack] por [corrupt].",
+        "chinese": "每点[corrupt] +[power][attack]。",
+        "spanish": "+[power][attack] por cada [corrupt].",
+        "chinese_traditional": "每[corrupt]+[power][attack]。",
+        "korean": "[corrupt]당 +[power][attack].",
+        "japanese": "[corrupt]1つにつき+[power][attack]。"
       },
       "in_play_descriptions": {
-        "english": "+[paramint][attack] per [corrupt].<br>(+[dynamicint][attack])",
-        "french": "+[paramint][attack] par [corrupt]. <br>(+[dynamicint][attack])",
-        "german": "+[paramint][attack] pro [corrupt].<br>(+[dynamicint][attack])",
-        "russian": "+[paramint][attack] за [corrupt].<br>(+[dynamicint][attack])",
-        "portuguese": "+[paramint][attack] por [corrupt].<br>(+[dynamicint][attack])",
-        "chinese": "每点[corrupt] +[paramint][attack]。<br>（+[dynamicint][attack]）",
-        "spanish": "+[paramint][attack] por cada [corrupt].<br>(+[dynamicint][attack]).",
-        "chinese_traditional": "每[corrupt]+[paramint][attack]。<br>（+[dynamicint][attack]）",
-        "korean": "[corrupt]당 +[paramint][attack].<br>(+[dynamicint][attack])",
-        "japanese": "[corrupt]1つにつき+[paramint][attack]。<br>（+[dynamicint][attack]）"
+        "english": "+[power][attack] per [corrupt].<br>(+[dynamicint][attack])",
+        "french": "+[power][attack] par [corrupt]. <br>(+[dynamicint][attack])",
+        "german": "+[power][attack] pro [corrupt].<br>(+[dynamicint][attack])",
+        "russian": "+[power][attack] за [corrupt].<br>(+[dynamicint][attack])",
+        "portuguese": "+[power][attack] por [corrupt].<br>(+[dynamicint][attack])",
+        "chinese": "每点[corrupt] +[power][attack]。<br>（+[dynamicint][attack]）",
+        "spanish": "+[power][attack] por cada [corrupt].<br>(+[dynamicint][attack]).",
+        "chinese_traditional": "每[corrupt]+[power][attack]。<br>（+[dynamicint][attack]）",
+        "korean": "[corrupt]당 +[power][attack].<br>(+[dynamicint][attack])",
+        "japanese": "[corrupt]1つにつき+[power][attack]。<br>（+[dynamicint][attack]）"
       },
       "param_int": 5
     }

@@ -23,16 +23,31 @@
           "count": 1
         }
       ],
-      "card_trigger_upgrades": [
-        "@BountyStalkerSynthesis.cardTriggerUpgrades0"
+      "trigger_upgrades": [
+        "@BountyStalkerSynthesis.triggerUpgrades0"
       ],
       "hide_icon_on_card": true,
       "show_description_on_cards": false
+    },
+    {
+      "id": "Plus4AttackScalable",
+      "bonus_damage": 4,
+      "upgrade_will_be_scaled_by_non_magic_power_trait": true
     }
   ],
-  "card_triggers": [
+  "effects": [
     {
-      "id": "BountyStalkerSynthesis.cardTriggerUpgrades0",
+      "id": "BountyStalkerSynthesis.triggerUpgrades0.effects0",
+      "name": "CardEffectAddCardUpgradeToUnits",
+      "target_mode": "self",
+      "param_upgrade": "@Plus4AttackScalable",
+      "param_int_3": 1,
+      "param_bool": true
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "BountyStalkerSynthesis.triggerUpgrades0",
       "descriptions": {
         "english": "+[effect0.upgrade.bonusdamage][attack] permanently.",
         "french": "+[effect0.upgrade.bonusdamage][attack] définitivement.",
@@ -45,14 +60,8 @@
         "korean": "영구적으로 +[effect0.upgrade.bonusdamage][attack]이 증가합니다.",
         "japanese": "永続的に+[effect0.upgrade.bonusdamage][attack]。"
       },
-      "trigger": "on_monster_death",
-      "trigger_effects": [
-        {
-          "persistence_mode": "single_run",
-          "trigger_effect": "CardTriggerEffectBuffCharacterDamage",
-          "param_int": 4
-        }
-      ]
+      "trigger": "on_death",
+      "effects": [ "@BountyStalkerSynthesis.triggerUpgrades0.effects0" ]
     }
   ]
 }

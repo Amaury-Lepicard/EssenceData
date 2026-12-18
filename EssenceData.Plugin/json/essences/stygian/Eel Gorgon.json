@@ -29,7 +29,8 @@
       ],
       "hide_icon_on_card": true,
       "show_description_on_cards": false,
-      "cost_reduction": -1
+      "cost_reduction": -1,
+      "x_cost_reduction": -1
     }
   ]
 }

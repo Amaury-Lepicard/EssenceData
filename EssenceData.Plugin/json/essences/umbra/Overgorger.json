@@ -23,13 +23,27 @@
       "hide_icon_on_card": true,
       "show_description_on_cards": false,
       "bonus_hp": 10
+    },
+    {
+      "id": "Plus1AttackScalable",
+      "bonus_damage": 1,
+      "upgrade_will_be_scaled_by_non_magic_power_trait": true
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterEpicureSynthesis.characterTriggerUpgrades0.effects0",
+      "name": "CardEffectAddCardUpgradeToUnits",
+      "target_mode": "self",
+      "param_upgrade": "@Plus1AttackScalable",
+      "param_int_3": 1,
+      "param_bool": true
     }
   ],
   "character_triggers": [
     {
       "id": "MonsterEpicureSynthesis.characterTriggerUpgrades0",
       "descriptions": {
-        "key": "CharacterData_descriptionKey-067148e67b5e9a61-140f50614a678a94c8f80092cc660fa5-v2",
         "english": "+[effect0.upgrade.bonusdamage][attack] permanently.",
         "french": "+[effect0.upgrade.bonusdamage][attack] définitivement.",
         "german": "Permanent +[effect0.upgrade.bonusdamage][attack].",
@@ -42,6 +56,7 @@
         "japanese": "永続的に+[effect0.upgrade.bonusdamage][attack]。"
       },
       "trigger": "on_feed",
+      "effects": [ "@MonsterEpicureSynthesis.characterTriggerUpgrades0.effects0" ]
     }
   ]
 }

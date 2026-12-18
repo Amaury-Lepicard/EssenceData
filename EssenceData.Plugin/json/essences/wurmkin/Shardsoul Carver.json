@@ -26,8 +26,8 @@
       "bonus_size": 1
     },
     {
-      "id": "Plus2AttackSynthesis",
-      "bonus_damage": 2
+      "id": "Plus3AttackSynthesis",
+      "bonus_damage": 3
     }
   ],
   "effects": [
@@ -35,7 +35,7 @@
       "id": "MonsterShardsoulCarverSynthesis.triggerUpgrades0.effects0",
       "name": "CardEffectAddTempCardUpgradeToUnits",
       "target_mode": "self",
-      "param_upgrade": "@Plus2AttackSynthesis"
+      "param_upgrade": "@Plus3AttackSynthesis"
     },
     {
       "id": "MonsterShardsoulCarverSynthesis.triggerUpgrades0.effects1",
@@ -44,7 +44,7 @@
       "param_status_effects": [
         {
           "status": "armor",
-          "count": 2
+          "count": 3
         }
       ]
     }

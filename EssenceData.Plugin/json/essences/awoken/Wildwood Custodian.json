@@ -32,6 +32,18 @@
     {
       "id": "WildwoodCustodianSynthesis.roomModifierUpgrades0",
       "name": "RoomStateHandSizeModifier",
+      "descriptions": {
+        "english": "Draw +[power] each turn.",
+        "french": "Piochez +[power] à chaque tour.",
+        "german": "Ziehe jeden Zug +[power].",
+        "russian": "Берите +[power] каждый ход.",
+        "portuguese": "Compra +[power] a cada turno.",
+        "chinese": "每回合抽 +[power] 张牌。",
+        "spanish": "Roba +[power] cada turno.",
+        "chinese_traditional": "每回合抽+[power]張牌。",
+        "korean": "각 턴마다 카드를 추가로 +[power]장 뽑습니다.",
+        "japanese": "毎ターン、ドロー+[power]。"
+      },
       "param_int": 1
     }
   ]
