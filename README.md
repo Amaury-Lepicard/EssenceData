@@ -43,12 +43,13 @@ Essences are defined via a simple `CardUpgradeData`.
 
 Examples of how to define an essence are in the `json/essences` folder
 
+
 ## Compatibility Note
 
 **DivineWar (by TheCinderHearth) — Soft Incompatibility**
-Both mods run together without crashing, but Essences for MT2 units defined in DivineWar will not appear in dependent mods. Essences for Custom Modded clans *will* appear in DivineWar thanks to a compatibility bridge (thanks TheCinderHearth for that!)
+Both mods should be able to be installed together without crashes, but Essences for MT2 units defined in DivineWar will not appear in dependent mods. (Do note that Essences for Custom Modded clans *will* appear in DivineWar thanks to a [compatibility bridge](https://thunderstore.io/c/monster-train-2/p/TheCinderHearth/DivineWar_Conductor_Adapter/). Thanks TheCinderHearth for that!)
 
-* **Base Game Units:** Essences for vanilla/base-game units do not cross over between the two mods, as this mod will design its own custom Essences for those units.
+* **Base Game Units:** Essences for vanilla/base-game units **will not** cross over between the two mods, as this mod has designed its own Essences for these units.
 * **Separate UI:** Each mod still uses its own distinct UI to toggle Essences.
 
 ## Credits
