@@ -10,12 +10,16 @@
     {
       "id": "MonsterQueensImpSynthesis",
       "descriptions": {
-        "english": "[summon]: Deal 40 damage to the front enemy unit.",
-        "french": "[summon]: Inflige 40 dégâts à l'unité ennemie en première ligne.",
-        "german": "[summon]: Füge der vordersten gegnerischen Einheit 40 Schaden zu.",
-        "russian": "[summon]: наносит переднему вражескому бойцу 40 урона.",
-        "portuguese": "[summon]: causa 40 de dano à unidade inimiga à frente.",
-        "chinese": "[summon]：对前排敌方单位造成 40 点伤害。"
+        "english": "[summon]: Deal [charactertrigger0.effect0.power] damage to the front enemy unit.",
+        "french": "[summon]: Inflige <nobr>[charactertrigger0.effect0.power] DGT</nobr> à l'ennemi en 1re ligne.",
+        "german": "[summon]: Füge der vordersten gegnerischen Einheit [charactertrigger0.effect0.power] Schaden zu.",
+        "russian": "[summon]: Наносит переднему вражескому бойцу [charactertrigger0.effect0.power] урона.",
+        "portuguese": "[summon]: Causa [charactertrigger0.effect0.power] de dano à unidade inimiga na frente.",
+        "chinese": "[summon]: 对前排敌方单位造成 [charactertrigger0.effect0.power] 点伤害。",
+        "spanish": "[summon]: Inflige [charactertrigger0.effect0.power] de daño a la primera unidad enemiga.",
+        "chinese_traditional": "[summon]: 對前排敵方單位造成[charactertrigger0.effect0.power]點傷害。",
+        "korean": "[summon]: 전열 적 유닛에게 [charactertrigger0.effect0.power]의 피해를 입힙니다.",
+        "japanese": "[summon]: 前列の敵ユニットに[charactertrigger0.effect0.power]のダメージを与える。"
       },
       "trigger_upgrades": [
         "@MonsterQueensImpSynthesis.triggerUpgrades0"

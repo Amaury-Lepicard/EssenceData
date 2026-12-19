@@ -10,12 +10,16 @@
     {
       "id": "MonsterEnlightenedSirenSynthesis",
       "descriptions": {
-        "english": "+[bonusdamage][attack] and '[incant]: Gain [rage] 1.'",
-        "french": "+[bonusdamage][attack] et '[incant]: Octroie [rage] 1.'",
-        "german": "+[bonusdamage][attack] und „[incant]: Erhalte 1 [rage].“",
-        "russian": "+[bonusdamage][attack] и «[incant]: дает 1 [rage]».",
-        "portuguese": "+[bonusdamage] de [attack] e [incant]: receba [rage] 1.",
-        "chinese": "+[bonusdamage][attack]，'[incant]：获得[rage] 1。'"
+        "english": "+[bonusdamage][attack] and '[incant]: Gain [rage] [charactertrigger0.effect0.status0.power].'",
+        "french": "+[bonusdamage][attack] et « [incant]: Octroie [rage] [charactertrigger0.effect0.status0.power] ».",
+        "german": "+[bonusdamage][attack] und „[incant]: Erhalte [charactertrigger0.effect0.status0.power] [rage]“.",
+        "russian": "+[bonusdamage][attack] и «[incant]: Дает [charactertrigger0.effect0.status0.power] х[rage]».",
+        "portuguese": "+[bonusdamage][attack] e '[incant]: Concede [rage] [charactertrigger0.effect0.status0.power]'.",
+        "chinese": "+[bonusdamage][attack]，“[incant]: 获得[rage] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "+[bonusdamage][attack] y «[incant]: Añade [rage] [charactertrigger0.effect0.status0.power]».",
+        "chinese_traditional": "+[bonusdamage][attack]和「[incant]: 獲得[rage][charactertrigger0.effect0.status0.power]」。",
+        "korean": "+[bonusdamage][attack] 및 “[incant]: [rage] [charactertrigger0.effect0.status0.power] 효과를 획득합니다”.",
+        "japanese": "+[bonusdamage][attack]および「[incant]: [rage] [charactertrigger0.effect0.status0.power]を得る」。"
       },
       "trigger_upgrades": [
         "@MonsterEnlightenedSirenSynthesis.triggerUpgrades0"

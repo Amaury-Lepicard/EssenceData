@@ -12,14 +12,14 @@
       "descriptions": {
         "english": "[multistrike] [status0.power] and [burnout] [status1.power].",
         "french": "[multistrike] [status0.power] et [burnout] [status1.power].",
-        "german": "[status0.power] [multistrike] und [burnout] [status1.power].",
+        "german": "[multistrike] [status0.power] und [burnout] [status1.power].",
         "russian": "[multistrike] [status0.power] и [burnout] [status1.power].",
         "portuguese": "[multistrike] [status0.power] e [burnout] [status1.power].",
-        "chinese": "[multistrike] [status0.power]，费用 [burnout] [status1.power]。",
+        "chinese": "[multistrike] [status0.power]，[burnout] [status1.power]。",
         "spanish": "[multistrike] [status0.power] y [burnout] [status1.power].",
         "chinese_traditional": "[multistrike] [status0.power]和[burnout] [status1.power]。",
         "korean": "[multistrike] [status0.power] 및 [burnout] [status1.power].",
-        "japanese": "[multistrike] [status0.power]と[burnout] [status1.power]。"
+        "japanese": "[multistrike] [status0.power]および[burnout] [status1.power]。"
       },
       "status_effect_upgrades": [
         {

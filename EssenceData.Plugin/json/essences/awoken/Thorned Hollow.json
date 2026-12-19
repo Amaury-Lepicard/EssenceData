@@ -11,15 +11,15 @@
       "id": "MonsterIronMaidenSynthesis",
       "descriptions": {
         "english": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], and [spikes] [status0.power].",
-        "french": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], et [spikes] [status0.power].",
-        "german": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], und [status0.power] [spikes].",
-        "russian": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], и [status0.power] [spikes].",
-        "portuguese": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], e [spikes] [status0.power].",
+        "french": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] et [spikes] [status0.power].",
+        "german": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] und [spikes] [status0.power].",
+        "russian": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] и [spikes] [status0.power].",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] e [spikes] [status0.power].",
         "chinese": "+[bonusdamage][attack]，+[bonushp][health]，+[bonussize][size]，[spikes] [status0.power]。",
-        "spanish": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], y [spikes] [status0.power].",
-        "chinese_traditional": "+[bonusdamage][attack],+[bonushp][health],+[bonussize][size],和 [spikes] [status0.power]。",
-        "korean": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], 및 [spikes] [status0.power].",
-        "japanese": "+[bonusdamage][attack],+[bonushp][health],+[bonussize][size],と[spikes] [status0.power]。"
+        "spanish": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] y [spikes] [status0.power].",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]、+[bonussize][size]和[spikes] [status0.power]。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] 및 [spikes] [status0.power].",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、+[bonussize][size]、および[spikes] [status0.power]。"
       },
       "status_effect_upgrades": [
         {

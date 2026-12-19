@@ -10,12 +10,16 @@
     {
       "id": "MonsterShardsoulCarverSynthesis",
       "descriptions": {
-        "english": "+[bonushp][health], +[bonussize][size], and '<b>Inspire</b>: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] and [armor] [charactertrigger0.effect1.status0.power].'",
-        "french": "+[bonushp][health], +[bonussize][size] et '<b>Inspiration</b>: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] et [armor] 2.'",
-        "german": "+[bonushp][health], +[bonussize][size] und „<b>Inspiration</b>: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] und 2 [armor].“",
-        "russian": "+[bonushp][health], +[bonussize][size] и «<b>Воодушевление</b>: дает +[charactertrigger0.effect0.upgrade.bonusdamage][attack] и 2 [armor]».",
-        "portuguese": "+[bonushp] de [health], +[bonussize] de [size] e <b>Inspirar</b>: receba +[charactertrigger0.effect0.upgrade.bonusdamage] de [attack] e [armor] 2.",
-        "chinese": "+[bonushp][health]，+[bonussize][size]，'<b>激励</b>：+[charactertrigger0.effect0.upgrade.bonusdamage][attack]，[armor] 2。'"
+        "english": "+[bonushp][health], +[bonussize][size], and '[EssenceData_inspire]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] and [armor] [charactertrigger0.effect1.status0.power].'",
+        "french": "+[bonushp][health], +[bonussize][size] et « [EssenceData_inspire]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] et [armor] [charactertrigger0.effect1.status0.power] ».",
+        "german": "+[bonushp][health], +[bonussize][size] und „[EssenceData_inspire]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] und [armor] [charactertrigger0.effect1.status0.power]“.",
+        "russian": "+[bonushp][health], +[bonussize][size] и «[EssenceData_inspire]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] и [armor] х[charactertrigger0.effect1.status0.power]».",
+        "portuguese": "+[bonushp][health], +[bonussize][size] e '[EssenceData_inspire]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] e [armor] [charactertrigger0.effect1.status0.power]'.",
+        "chinese": "+[bonushp][health]，+[bonussize][size]，“[EssenceData_inspire]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] 以及 [armor] [charactertrigger0.effect1.status0.power]”。",
+        "spanish": "+[bonushp][health], +[bonussize][size] y «[EssenceData_inspire]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] y +[armor] [charactertrigger0.effect1.status0.power]».",
+        "chinese_traditional": "+[bonushp][health]、+[bonussize][size]和「[EssenceData_inspire]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]和[armor][charactertrigger0.effect1.status0.power]」。",
+        "korean": "+[bonushp][health], +[bonussize][size] 및 “[EssenceData_inspire]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] 및 [armor] [charactertrigger0.effect1.status0.power]”.",
+        "japanese": "+[bonushp][health]、+[bonussize][size]、および「[EssenceData_inspire]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]と[armor] [charactertrigger0.effect1.status0.power]」。"
       },
       "trigger_upgrades": [
         "@MonsterShardsoulCarverSynthesis.triggerUpgrades0"

@@ -10,12 +10,16 @@
     {
       "id": "ParafinEnforcerSynthesis",
       "descriptions": {
-        "english": "[burnout] 2 and '[strike]: Apply [rage] 3 to friendly [burnout] units.'",
-        "french": "[burnout] 2 et '[strike]: Confère [rage] 3 aux unités alliées avec [burnout].'",
-        "german": "2 [burnout] und „[strike]: Wende 3 [rage] auf verbündete [burnout]-Einheiten an.“",
-        "russian": "Два [burnout] и «[strike]: накладывает на союзников с [burnout] три [rage]».",
-        "portuguese": "[burnout] 2 e [strike]: concede [rage] 3 às unidades aliadas com [burnout].",
-        "chinese": "[burnout] 2，'[strike]：友方[burnout]单位获得[rage] 3。'"
+        "english": "[burnout] [status0.power] and '[strike]: Apply [rage] [charactertrigger0.effect0.status0.power] to friendly [burnout] units.'",
+        "french": "[burnout] [status0.power] et « [strike]: Les unités alliées affectées par [burnout] gagnent [rage] [charactertrigger0.effect0.status0.power] ».",
+        "german": "[burnout] [status0.power] und „[strike]: Wende [charactertrigger0.effect0.status0.power] [rage] auf verbündete [burnout]-Einheiten an“.",
+        "russian": "[burnout] [status0.power] и «[strike]: Накладывает [rage] x[charactertrigger0.effect0.status0.power] на союзников с [burnout]».",
+        "portuguese": "[burnout] [status0.power] e '[strike]: Concede [charactertrigger0.effect0.status0.power] de [rage] às unidades aliadas com [burnout]'.",
+        "chinese": "[burnout] [status0.power]，“[strike]: 友方[burnout]单位获得[rage] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "[burnout] [status0.power] y «[strike]: Añade [rage] [charactertrigger0.effect0.status0.power] a las unidades aliadas con [burnout]».",
+        "chinese_traditional": "[burnout] [status0.power]和「[strike]: 對友方[burnout]單位施加[rage][charactertrigger0.effect0.status0.power]」。",
+        "korean": "[burnout] [status0.power] 및 “[strike]: 아군 [burnout] 유닛들에게 [rage] [charactertrigger0.effect0.status0.power] 효과를 적용합니다”.",
+        "japanese": "[burnout] [status0.power]および「[strike]: 味方の[burnout]ユニットに[rage] [charactertrigger0.effect0.status0.power]を付与する」。"
       },
       "status_effect_upgrades": [
         {

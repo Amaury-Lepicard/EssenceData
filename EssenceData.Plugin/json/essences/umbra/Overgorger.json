@@ -11,13 +11,17 @@
       "id": "MonsterEpicureSynthesis",
       "descriptions": {
         "english": "+[bonushp][health] and '[feed]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] permanently.'",
-        "french": "+[bonushp][health] et '[feed]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] de façon permanente.'",
-        "german": "+[bonushp][health] und „[feed]: Permanent +[charactertrigger0.effect0.upgrade.bonusdamage][attack].“",
+        "french": "+[bonushp][health] et « [feed]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] définitivement ».",
+        "german": "+[bonushp][health] und „[feed]: Permanent +[charactertrigger0.effect0.upgrade.bonusdamage][attack]“.",
         "russian": "+[bonushp][health] и «[feed]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] навсегда».",
-        "portuguese": "+[bonushp] de [health] e [feed]: +[charactertrigger0.effect0.upgrade.bonusdamage] de [attack] permanentemente.",
-        "chinese": "+[bonushp][health]，'[feed]：永久获得 +[charactertrigger0.effect0.upgrade.bonusdamage][attack]。'"
+        "portuguese": "+[bonushp][health] e '[feed]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] permanentemente'.",
+        "chinese": "+[bonushp][health]，“[feed]: 永久获得 +[charactertrigger0.effect0.upgrade.bonusdamage][attack]”。",
+        "spanish": "+[bonushp][health] y «[feed]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] permanentemente».",
+        "chinese_traditional": "+[bonushp][health]和「[feed]: 永久+[charactertrigger0.effect0.upgrade.bonusdamage][attack]」。",
+        "korean": "+[bonushp][health] 및 “[feed]: 영구적으로 +[charactertrigger0.effect0.upgrade.bonusdamage][attack]이 증가합니다”.",
+        "japanese": "+[bonushp][health]および「[feed]: 永続的に+[charactertrigger0.effect0.upgrade.bonusdamage][attack]」。"
       },
-      "card_trigger_upgrades": [
+      "trigger_upgrades": [
         "@MonsterEpicureSynthesis.characterTriggerUpgrades0"
       ],
       "hide_icon_on_card": true,
@@ -56,7 +60,9 @@
         "japanese": "永続的に+[effect0.upgrade.bonusdamage][attack]。"
       },
       "trigger": "on_feed",
-      "effects": [ "@MonsterEpicureSynthesis.characterTriggerUpgrades0.effects0" ]
+      "effects": [
+        "@MonsterEpicureSynthesis.characterTriggerUpgrades0.effects0"
+      ]
     }
   ]
 }

@@ -10,12 +10,16 @@
     {
       "id": "ShatteredShellSynthesis",
       "descriptions": {
-        "english": "+[bonusdamage][attack], +[bonushp][health], and '[slay]: +[bonusdamage][attack].'",
-        "french": "+[bonusdamage][attack], +[bonushp][health] et '[slay]: +[bonusdamage][attack].'",
-        "german": "+[bonusdamage][attack], +[bonushp][health] und „[slay]: +[bonusdamage][attack].“",
-        "russian": "+[bonusdamage][attack], +[bonushp][health] и «[slay]: +[bonusdamage][attack]».",
-        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health] e [slay]: +[bonusdamage] de [attack].",
-        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，'[slay]：+[bonusdamage][attack]。'"
+        "english": "+[bonusdamage][attack], +[bonushp][health], and '[slay]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].'",
+        "french": "+[bonusdamage][attack], +[bonushp][health] et « [slay]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] ».",
+        "german": "+[bonusdamage][attack], +[bonushp][health] und „[slay]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]“.",
+        "russian": "+[bonusdamage][attack], +[bonushp][health] и «[slay]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]».",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health] e '[slay]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]'.",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，“[slay]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]”。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health] y «[slay]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]».",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]和「[slay]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]」。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health] 및 “[slay]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]”.",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、および「[slay]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]」。"
       },
       "trigger_upgrades": [
         "@ShatteredShellSynthesis.triggerUpgrades0"

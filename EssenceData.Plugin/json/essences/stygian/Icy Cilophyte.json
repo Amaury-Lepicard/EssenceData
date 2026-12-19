@@ -10,12 +10,16 @@
     {
       "id": "MonsterColdstrikeSirenSynthesis",
       "descriptions": {
-        "english": "+[bonushp][health] and '[action]: Apply [spellweakness] 1 to enemy units.'",
-        "french": "+[bonushp][health] et '[action]: Inflige [spellweakness] 1 aux unités ennemies.'",
-        "german": "+[bonushp][health] und „[action]: Wende 1 <nobr>[spellweakness]</nobr> auf gegnerische Einheiten an.“",
-        "russian": "+[bonushp][health] и «[action]: накладывает на вражеских бойцов 1 <nobr>[spellweakness]</nobr>».",
-        "portuguese": "+[bonushp] de [health] e [action]: aplica [spellweakness] 1 às unidades inimigas.",
-        "chinese": "+[bonushp][health]，'[action]：对所有敌方单位施加[spellweakness] 1。'"
+        "english": "+[bonushp][health] and '[action]: Apply [spellweakness] [charactertrigger0.effect0.status0.power] to enemy units.'",
+        "french": "+[bonushp][health] et « [action]: Inflige [spellweakness] [charactertrigger0.effect0.status0.power] aux unités ennemies ».",
+        "german": "+[bonushp][health] und „[action]: Wende [charactertrigger0.effect0.status0.power] [spellweakness] auf gegnerische Einheiten an“.",
+        "russian": "+[bonushp][health] и «[action]: Накладывает [spellweakness] х[charactertrigger0.effect0.status0.power] на всех врагов».",
+        "portuguese": "+[bonushp][health] e '[action]: Causa [spellweakness] [charactertrigger0.effect0.status0.power] às unidades inimigas'.",
+        "chinese": "+[bonushp][health]，“[action]: 对所有敌方单位施加[spellweakness] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "+[bonushp][health] y «[action]: Añade [spellweakness] [charactertrigger0.effect0.status0.power] a las unidades enemigas».",
+        "chinese_traditional": "+[bonushp][health]和「[action]: 對敵方單位施加[spellweakness][charactertrigger0.effect0.status0.power]」。",
+        "korean": "+[bonushp][health] 및 “[action]: 적 유닛들에게 [spellweakness] [charactertrigger0.effect0.status0.power] 효과를 적용합니다”.",
+        "japanese": "+[bonushp][health]および「[action]: 敵ユニットに[spellweakness] [charactertrigger0.effect0.status0.power]を付与する」。"
       },
       "trigger_upgrades": [
         "@MonsterColdstrikeSirenSynthesis.triggerUpgrades0"

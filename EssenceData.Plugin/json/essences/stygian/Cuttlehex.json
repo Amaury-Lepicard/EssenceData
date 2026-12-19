@@ -10,12 +10,16 @@
     {
       "id": "MonsterHoardTotemSynthesis",
       "descriptions": {
-        "english": "+[bonusdamage][attack], +[bonushp][health], and '<b>End of Turn</b>: Apply [freeze] to a random card in your hand.'",
-        "french": "+[bonusdamage][attack], +[bonushp][health] et '<b>Fin du tour</b> : Confère [freeze] à une carte aléatoire dans votre main.'",
-        "german": "+[bonusdamage][attack], +[bonushp][health] und „<b>Am Ende des Zuges</b>: Wende [freeze] auf eine zufällige Karte auf deiner Hand an.“",
-        "russian": "+[bonusdamage][attack], +[bonushp][health] и «<nobr><b>Конец хода</b></nobr>: накладывает [freeze] на случайную карту в вашей руке».",
-        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health] e ao <b>Fim do Turno</b>: [freeze] uma carta aleatória na sua mão.",
-        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，'<b>回合结束</b>：随机[freeze]一张手牌。'"
+        "english": "+[bonusdamage][attack], +[bonushp][health], and '[EssenceData_endofturn]: Apply [freeze] to a random card in your hand.'",
+        "french": "+[bonusdamage][attack], +[bonushp][health] et « [EssenceData_endofturn]: Confère [freeze] à une carte aléatoire dans votre main ».",
+        "german": "+[bonusdamage][attack], +[bonushp][health] und „[EssenceData_endofturn]: Wende [freeze] auf eine zufällige Karte auf deiner Hand an“.",
+        "russian": "+[bonusdamage][attack], +[bonushp][health] и «[EssenceData_endofturn]: Накладывает [freeze] на случайную карту в вашей руке».",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health] e '[EssenceData_endofturn]: [freeze] uma carta aleatória na sua mão'.",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，“[EssenceData_endofturn]: 随机[freeze]一张手牌”。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health] y «[EssenceData_endofturn]: Añade [freeze] a una carta aleatoria de tu mano».",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]和「[EssenceData_endofturn]: 對你手牌中的一張隨機牌施加[freeze]」。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health] 및 “[EssenceData_endofturn]: 패에 있는 무작위 카드 한 장에 [freeze] 효과를 적용합니다”.",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、および「[EssenceData_endofturn]: 手札のランダムなカードに[freeze]を付与する」。"
       },
       "trigger_upgrades": [
         "@MonsterHoardTotemSynthesis.triggerUpgrades0"

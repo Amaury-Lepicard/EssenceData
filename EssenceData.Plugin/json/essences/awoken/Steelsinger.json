@@ -10,12 +10,16 @@
     {
       "id": "MonsterSteelsingerSynthesis",
       "descriptions": {
-        "english": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], and '[rejuvenate]: +1[attack].'",
-        "french": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] et '[rejuvenate] : +1[attack].'",
-        "german": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] und „[rejuvenate]: +1[attack].“",
-        "russian": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] и «[rejuvenate]: +1[attack]».",
-        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health], +[bonussize] de [size] e [rejuvenate]: +1 de [attack].",
-        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，+[bonussize][size]，'[rejuvenate]：+1 [attack]。'"
+        "english": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], and '[rejuvenate]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].'",
+        "french": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] et « [rejuvenate]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] ».",
+        "german": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] und „[rejuvenate]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]“.",
+        "russian": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] и «[rejuvenate]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]».",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] e '[rejuvenate]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]'.",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，+[bonussize][size]，“[rejuvenate]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]”。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] y «[rejuvenate]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]».",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]、+[bonussize][size]和「[rejuvenate]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]」。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] 및 “[rejuvenate]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]”.",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、+[bonussize][size]、および「[rejuvenate]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]」。"
       },
       "trigger_upgrades": [
         "@MonsterSteelsingerSynthesis.triggerUpgrades0"

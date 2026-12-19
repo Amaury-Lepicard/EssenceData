@@ -14,8 +14,12 @@
         "french": "+[bonusdamage][attack], +[bonushp][health] et +[bonussize][size].",
         "german": "+[bonusdamage][attack], +[bonushp][health] und +[bonussize][size].",
         "russian": "+[bonusdamage][attack], +[bonushp][health] и +[bonussize][size].",
-        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health] e +[bonussize] de [size].",
-        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，+[bonussize][size]。"
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health] e +[bonussize][size].",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，+[bonussize][size]。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health] y +[bonussize][size].",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]和+[bonussize][size]。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health] 및 +[bonussize][size].",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、および+[bonussize][size]。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

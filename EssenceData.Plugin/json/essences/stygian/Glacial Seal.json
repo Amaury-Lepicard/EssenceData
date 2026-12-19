@@ -10,12 +10,16 @@
     {
       "id": "MonsterBlightedTotemSynthesis",
       "descriptions": {
-        "english": "[incant]: Apply [frostbite] 2 to enemy units.",
-        "french": "[incant]: Inflige [frostbite] 2 aux unités ennemies.",
-        "german": "[incant]: Wende 2 [frostbite] auf gegnerische Einheiten an.",
-        "russian": "[incant]: накладывает на вражеских бойцов 2 [frostbite].",
-        "portuguese": "[incant]: aplica [frostbite] 2 às unidades inimigas.",
-        "chinese": "[incant]：对所有敌方单位施加[frostbite] 2。"
+        "english": "[incant]: Apply [frostbite] [charactertrigger0.effect0.status0.power] to enemy units.",
+        "french": "[incant]: Inflige [frostbite] [charactertrigger0.effect0.status0.power] aux unités ennemies.",
+        "german": "[incant]: Wende [charactertrigger0.effect0.status0.power] [frostbite] auf gegnerische Einheiten an.",
+        "russian": "[incant]: Накладывает [frostbite] х[charactertrigger0.effect0.status0.power] на всех врагов.",
+        "portuguese": "[incant]: Causa [frostbite] [charactertrigger0.effect0.status0.power] às unidades inimigas.",
+        "chinese": "[incant]: 对所有敌方单位施加[frostbite] [charactertrigger0.effect0.status0.power]。",
+        "spanish": "[incant]: Añade [frostbite] [charactertrigger0.effect0.status0.power] a las unidades enemigas.",
+        "chinese_traditional": "[incant]: 對敵方單位施加[frostbite][charactertrigger0.effect0.status0.power]。",
+        "korean": "[incant]: 적 유닛들에게 [frostbite] [charactertrigger0.effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "[incant]: 敵ユニットに[frostbite] [charactertrigger0.effect0.status0.power]を付与する。"
       },
       "trigger_upgrades": [
         "@MonsterBlightedTotemSynthesis.triggerUpgrades0"

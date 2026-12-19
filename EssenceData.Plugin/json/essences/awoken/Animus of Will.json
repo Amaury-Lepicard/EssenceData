@@ -12,14 +12,14 @@
       "descriptions": {
         "english": "[bonusdamage][attack] and [multistrike] [status0.power].",
         "french": "[bonusdamage][attack] et [multistrike] [status0.power].",
-        "german": "[bonusdamage][attack] und [status0.power] [multistrike].",
+        "german": "[bonusdamage][attack] und [multistrike] [status0.power].",
         "russian": "[bonusdamage][attack] и [multistrike] [status0.power].",
         "portuguese": "[bonusdamage][attack] e [multistrike] [status0.power].",
         "chinese": "[bonusdamage][attack]，[multistrike] [status0.power]。",
         "spanish": "[bonusdamage][attack] y [multistrike] [status0.power].",
-        "chinese_traditional": "[bonusdamage][attack]和 [multistrike] [status0.power]。",
+        "chinese_traditional": "[bonusdamage][attack]和[multistrike] [status0.power]。",
         "korean": "[bonusdamage][attack] 및 [multistrike] [status0.power].",
-        "japanese": "[bonusdamage][attack]と[multistrike] [status0.power]。"
+        "japanese": "[bonusdamage][attack]および[multistrike] [status0.power]。"
       },
       "status_effect_upgrades": [
         {

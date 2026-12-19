@@ -18,7 +18,7 @@
         "chinese": "每回合抽 +[roommodifier0.power] 张牌。",
         "spanish": "Roba +[roommodifier0.power] cada turno.",
         "chinese_traditional": "每回合抽+[roommodifier0.power]張牌。",
-        "korean": "각 턴마다 카드를 추가로 [roommodifier0.power]장 뽑습니다.",
+        "korean": "각 턴마다 카드를 추가로 +[roommodifier0.power]장 뽑습니다.",
         "japanese": "毎ターン、ドロー+[roommodifier0.power]。"
       },
       "room_modifier_upgrades": [

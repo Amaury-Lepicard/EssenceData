@@ -13,9 +13,13 @@
         "english": "[summon]: Return a random consumed spell to your hand.",
         "french": "[summon]: Renvoie un sort détruit aléatoire dans votre main.",
         "german": "[summon]: Nimm einen zufälligen verbrauchten Zauber wieder auf die Hand.",
-        "russian": "[summon]: возвращает в вашу руку случайные поглощенные чары.",
-        "portuguese": "[summon]: retorna um feitiço consumido à sua mão.",
-        "chinese": "[summon]：随机将一张被消耗的法术返回到你的手牌。"
+        "russian": "[summon]: Возвращает в вашу руку случайные поглощенные чары.",
+        "portuguese": "[summon]: Retorna um feitiço consumido para sua mão.",
+        "chinese": "[summon]: 随机将一张被消耗的法术返回到你的手牌。",
+        "spanish": "[summon]: Devuelve un hechizo consumido aleatorio a tu mano.",
+        "chinese_traditional": "[summon]: 將一張隨機被消耗的法術返回你的手牌。",
+        "korean": "[summon]: 소모된 주문 카드 중 하나를 무작위로 선택해 패로 되돌립니다.",
+        "japanese": "[summon]: 手札にランダムな消費済みの呪文を戻す。"
       },
       "trigger_upgrades": [
         "@MonsterEnlightenedInferySynthesis.triggerUpgrades0"

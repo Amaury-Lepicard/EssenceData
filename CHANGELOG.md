@@ -1,3 +1,8 @@
+## V0.2.3
+- Essences are now translated to all of the natively supported languages for MT2.
+- Some slight adjustments made to specific Essences. Molluscmage uses Conduit, Demonfiend gets Trample
+- Architectural changes made to make iterating on essences easier.
+
 ## V0.2.2
 - Fix README.
 

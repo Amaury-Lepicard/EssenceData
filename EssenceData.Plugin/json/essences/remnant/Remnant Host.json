@@ -10,12 +10,16 @@
     {
       "id": "RemnantHostSynthesis",
       "descriptions": {
-        "english": "[extinguish]: Summon 2 <b>Draff</b> units.",
-        "french": "[extinguish]: Invoque 2 <b>drêches</b>.",
-        "german": "[extinguish]: Rufe 2 <b>Harzwachser</b>-Einheiten.",
-        "russian": "[extinguish]: призывает двух бойцов из <b>Отходов</b>.",
-        "portuguese": "[extinguish]: invoca 2 <b>Acerados</b>.",
-        "chinese": "[extinguish]：召唤 2 个<b>重塑烛人</b>单位。"
+        "english": "[extinguish]: Summon [charactertrigger0.effect0.power] <b>Draff</b> units.",
+        "french": "[extinguish]: Invoque [charactertrigger0.effect0.power] <b>Drêches</b>.",
+        "german": "[extinguish]: Rufe [charactertrigger0.effect0.power] <b>Harzwachser</b>-Einheiten.",
+        "russian": "[extinguish]: Призывает бойцов из <b>Отходов</b> х[charactertrigger0.effect0.power].",
+        "portuguese": "[extinguish]: Invoca [charactertrigger0.effect0.power] unidades de <b>Acerado</b>.",
+        "chinese": "[extinguish]: 召唤 [charactertrigger0.effect0.power] 个<b>重塑烛人</b>单位。",
+        "spanish": "[extinguish]: Invoca [charactertrigger0.effect0.power] unidades <b>Sobrante</b>.",
+        "chinese_traditional": "[extinguish]: 召喚[charactertrigger0.effect0.power]<b>德拉夫</b>單位。",
+        "korean": "[extinguish]: <b>잔해</b> 유닛 [charactertrigger0.effect0.power]명을 소환합니다.",
+        "japanese": "[extinguish]: <b>ドラフ</b>ユニットを[charactertrigger0.effect0.power]体召喚する。"
       },
       "trigger_upgrades": [
         "@RemnantHostSynthesis.triggerUpgrades0"

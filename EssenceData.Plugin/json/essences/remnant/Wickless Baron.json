@@ -10,12 +10,16 @@
     {
       "id": "WicklessBaronSynthesis",
       "descriptions": {
-        "english": "[harvest]: +2[attack] and +2[health].",
-        "french": "[harvest]: +2[attack] et +2[health].",
-        "german": "[harvest]: +2[attack] und +2[health].",
-        "russian": "[harvest]: +2[attack] и +2[health].",
-        "portuguese": "[harvest]: +2 de [attack] e +2 de [health]",
-        "chinese": "[harvest]：+2[attack]，+2[health]。"
+        "english": "[harvest]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] and +[charactertrigger0.effect0.upgrade.bonushp][health].",
+        "french": "[harvest]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] et +[charactertrigger0.effect0.upgrade.bonushp][health].",
+        "german": "[harvest]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] und +[charactertrigger0.effect0.upgrade.bonushp][health].",
+        "russian": "[harvest]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] и +[charactertrigger0.effect0.upgrade.bonushp][health].",
+        "portuguese": "[harvest]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] e +[charactertrigger0.effect0.upgrade.bonushp][health].",
+        "chinese": "[harvest]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] 以及 +[charactertrigger0.effect0.upgrade.bonushp][health]。",
+        "spanish": "[harvest]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] y +[charactertrigger0.effect0.upgrade.bonushp][health].",
+        "chinese_traditional": "[harvest]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]和+[charactertrigger0.effect0.upgrade.bonushp][health]。",
+        "korean": "[harvest]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] 및 +[charactertrigger0.effect0.upgrade.bonushp][health].",
+        "japanese": "[harvest]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]と+[charactertrigger0.effect0.upgrade.bonushp][health]。"
       },
       "trigger_upgrades": [
         "@WicklessBaronSynthesis.triggerUpgrades0"

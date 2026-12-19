@@ -10,12 +10,16 @@
     {
       "id": "LadyOfTheReformedSynthesis",
       "descriptions": {
-        "english": "+[bonushp][health] and '[summon]: Apply [burnout] 3 to friendly units.'",
-        "french": "+[bonushp][health] et '[summon]: Confère [burnout] 3 aux unités alliées.'",
-        "german": "+[bonushp][health] und „[summon]: Wende 3 [burnout] auf verbündete Einheiten an.“",
-        "russian": "+[bonushp][health] и «[summon]: дает союзникам 3 [burnout]».",
-        "portuguese": "+[bonushp] de [health] e [summon]: concede [burnout] 3 às unidades aliadas.",
-        "chinese": "+[bonushp][health]，'[summon]：所有友方单位获得[burnout] 3。'"
+        "english": "+[bonushp][health] and '[summon]: Apply [burnout] [charactertrigger0.effect0.status0.power] to friendly [burnout] units.'",
+        "french": "+[bonushp][health] et « [summon]: Les unités alliées affectées par [burnout] gagnent [burnout] [charactertrigger0.effect0.status0.power] ».",
+        "german": "+[bonushp][health] und „[summon]: Wende [charactertrigger0.effect0.status0.power] [burnout] auf verbündete [burnout]-Einheiten an“.",
+        "russian": "+[bonushp][health] и «[summon]: Накладывает [burnout] [charactertrigger0.effect0.status0.power] на союзников с [burnout]».",
+        "portuguese": "+[bonushp][health] e '[summon]: Concede [charactertrigger0.effect0.status0.power] de [burnout] às unidades aliadas com [burnout]'.",
+        "chinese": "+[bonushp][health]，“[summon]: 友方[burnout]单位获得[burnout] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "+[bonushp][health] y «[summon]: Añade [burnout] [charactertrigger0.effect0.status0.power] a las unidades aliadas con [burnout]».",
+        "chinese_traditional": "+[bonushp][health]和「[summon]: 對友方[burnout]單位施加[burnout][charactertrigger0.effect0.status0.power]」。",
+        "korean": "+[bonushp][health] 및 “[summon]: 아군 [burnout] 유닛들에게 [burnout] [charactertrigger0.effect0.status0.power] 효과를 적용합니다”.",
+        "japanese": "+[bonushp][health]および「[summon]: 味方の[burnout]ユニットに[burnout] [charactertrigger0.effect0.status0.power]を付与する」。"
       },
       "trigger_upgrades": [
         "@LadyOfTheReformedSynthesis.triggerUpgrades0"

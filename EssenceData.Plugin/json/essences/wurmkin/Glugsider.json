@@ -10,12 +10,16 @@
     {
       "id": "MonsterGlugsiderSynthesis",
       "descriptions": {
-        "english": "+[bonushp][health], +[bonussize][size], and '[revenge]: Apply [corruptpoison] [charactertrigger0.effect0.status0.power] to the attacking unit.'",
-        "french": "+[bonushp][health], +[bonussize][size] et '[revenge]: Inflige [corruptpoison] [charactertrigger0.effect0.status0.power] à l'unité qui attaque.'",
-        "german": "+[bonushp][health], +[bonussize][size] und „[revenge]: Wende [charactertrigger0.effect0.status0.power] [corruptpoison] auf die angreifende Einheit an.“",
-        "russian": "+[bonushp][health], +[bonussize][size] и «[revenge]: накладывает на атакующего бойца [charactertrigger0.effect0.status0.power] зарядов [corruptpoison]».",
-        "portuguese": "+[bonushp] de [health], +[bonussize] de [size] e [revenge]: aplica [corruptpoison] [charactertrigger0.effect0.status0.power] à unidade atacante.",
-        "chinese": "+[bonushp][health]，+[bonussize][size]，'[revenge]：对发起攻击的单位施加[corruptpoison] [charactertrigger0.effect0.status0.power]。'"
+        "english": "+[bonushp][health], +[bonussize][size], and '[revenge]: Apply [corruptpoison] [charactertrigger0.effect0.status0.power] to the attacker.'",
+        "french": "+[bonushp][health], +[bonussize][size] et « [revenge]: Inflige [corruptpoison] [charactertrigger0.effect0.status0.power] à l'attaquant ».",
+        "german": "+[bonushp][health], +[bonussize][size] und „[revenge]: Wende [corruptpoison] [charactertrigger0.effect0.status0.power] auf den Angreifer an“.",
+        "russian": "+[bonushp][health], +[bonussize][size] и «[revenge]: Накладывает на атакующего [corruptpoison] х[charactertrigger0.effect0.status0.power]».",
+        "portuguese": "+[bonushp][health], +[bonussize][size] e '[revenge]: Aplica [corruptpoison] [charactertrigger0.effect0.status0.power] ao atacante'.",
+        "chinese": "+[bonushp][health]，+[bonussize][size]，“[revenge]: 对攻击者施加 [corruptpoison] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "+[bonushp][health], +[bonussize][size] y «[revenge]: Añade [corruptpoison] [charactertrigger0.effect0.status0.power] al atacante».",
+        "chinese_traditional": "+[bonushp][health]、+[bonussize][size]和「[revenge]: 對攻擊者施加[corruptpoison][charactertrigger0.effect0.status0.power]」。",
+        "korean": "+[bonushp][health], +[bonussize][size] 및 “[revenge]: 공격자에 [corruptpoison] [charactertrigger0.effect0.status0.power] 효과를 적용합니다”.",
+        "japanese": "+[bonushp][health]、+[bonussize][size]、および「[revenge]: 攻撃者に[corruptpoison] [charactertrigger0.effect0.status0.power]を付与する」。"
       },
       "trigger_upgrades": [
         "@MonsterGlugsiderSynthesis.triggerUpgrades0"

@@ -11,11 +11,15 @@
       "id": "MonsterKinhostVesselSynthesis",
       "descriptions": {
         "english": "[armor] [status0.power] and '[strike]: Apply [corruptpoison] [charactertrigger0.effect0.status0.power] to enemy units.'",
-        "french": "[armor] [status0.power] et '[strike]: Inflige [corruptpoison] [charactertrigger0.effect0.status0.power] aux unités ennemies.'",
-        "german": "[status0.power] [armor] und „[strike]: Wende [charactertrigger0.effect0.status0.power] [corruptpoison] auf gegnerische Einheiten an.“",
-        "russian": "[status0.power] [armor] и «[strike]: накладывает на вражеских бойцов заряд [corruptpoison] [charactertrigger0.effect0.status0.power]».",
-        "portuguese": "[armor] [status0.power] e [strike]: aplica [corruptpoison] [charactertrigger0.effect0.status0.power] às unidades inimigas.",
-        "chinese": "[armor] [status0.power]，'[strike]：对所有敌方单位施加[corruptpoison] [charactertrigger0.effect0.status0.power]。'"
+        "french": "[armor] [status0.power] et « [strike]: Applique [corruptpoison] [charactertrigger0.effect0.status0.power] aux unités ennemies ».",
+        "german": "[armor] [status0.power] und „[strike]: Wende [charactertrigger0.effect0.status0.power] [corruptpoison] auf gegnerische Einheiten an“.",
+        "russian": "[armor] [status0.power] и «[strike]: Накладывается [corruptpoison] х[charactertrigger0.effect0.status0.power] на всех врагов».",
+        "portuguese": "[armor] [status0.power] e '[strike]: Aplica [corruptpoison] [charactertrigger0.effect0.status0.power] às unidades inimigas'.",
+        "chinese": "[armor] [status0.power]，“[strike]: 对所有敌方单位施加 [corruptpoison] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "[armor] [status0.power] y «[strike]: Añade [corruptpoison] [charactertrigger0.effect0.status0.power] a las unidades enemigas».",
+        "chinese_traditional": "[armor] [status0.power]和「[strike]: 對敵方單位施加[corruptpoison][charactertrigger0.effect0.status0.power]」。",
+        "korean": "[armor] [status0.power] 및 “[strike]: 적 유닛들에 [corruptpoison][charactertrigger0.effect0.status0.power] 효과를 적용합니다”.",
+        "japanese": "[armor] [status0.power]および「[strike]: 敵ユニットに[corruptpoison] [charactertrigger0.effect0.status0.power]を付与する」。"
       },
       "status_effect_upgrades": [
         {

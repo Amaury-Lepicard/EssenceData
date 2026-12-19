@@ -12,14 +12,14 @@
       "descriptions": {
         "english": "+[bonusdamage][attack] and [rage] [status0.power].",
         "french": "+[bonusdamage][attack] et [rage] [status0.power].",
-        "german": "+[bonusdamage][attack] und [status0.power] [rage].",
-        "russian": "+[bonusdamage][attack] и [status0.power] [rage].",
+        "german": "+[bonusdamage][attack] und [rage] [status0.power].",
+        "russian": "+[bonusdamage][attack] и [rage] [status0.power].",
         "portuguese": "+[bonusdamage][attack] e [rage] [status0.power].",
-        "chinese": "+[bonusdamage][attack]，费用 [rage] [status0.power]。",
+        "chinese": "+[bonusdamage][attack]，[rage] [status0.power]。",
         "spanish": "+[bonusdamage][attack] y [rage] [status0.power].",
         "chinese_traditional": "+[bonusdamage][attack]和[rage] [status0.power]。",
         "korean": "+[bonusdamage][attack] 및 [rage] [status0.power].",
-        "japanese": "+[bonusdamage][attack]と[rage] [status0.power]。"
+        "japanese": "+[bonusdamage][attack]および[rage] [status0.power]。"
       },
       "status_effect_upgrades": [
         {

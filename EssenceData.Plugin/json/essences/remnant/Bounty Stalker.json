@@ -10,12 +10,16 @@
     {
       "id": "BountyStalkerSynthesis",
       "descriptions": {
-        "english": "[stealth] 1 and '[extinguish]: +4[attack] permanently.'",
-        "french": "[stealth] 1 et '[extinguish]: +4[attack] de façon permanente.'",
-        "german": "1 [stealth] und „[extinguish]: Permanent +4[attack].“",
-        "russian": "1 [stealth] и «[extinguish]: +4[attack] навсегда».",
-        "portuguese": "[stealth] 1 e [extinguish]: +4 de [attack] permanentemente.",
-        "chinese": "[stealth] 1，'[extinguish]：永久获得 +4[attack]。'"
+        "english": "[stealth] [status0.power] and '[extinguish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] permanently.'",
+        "french": "[stealth] [status0.power] et « [extinguish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] définitivement ».",
+        "german": "[stealth] [status0.power] und „[extinguish]: Permanent +[charactertrigger0.effect0.upgrade.bonusdamage][attack]“.",
+        "russian": "[stealth] [status0.power] и «[extinguish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] навсегда».",
+        "portuguese": "[stealth] [status0.power] e '[extinguish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] permanentemente'.",
+        "chinese": "[stealth] [status0.power]，“[extinguish]: 永久获得 +[charactertrigger0.effect0.upgrade.bonusdamage][attack]”。",
+        "spanish": "[stealth] [status0.power] y «[extinguish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] permanentemente».",
+        "chinese_traditional": "[stealth] [status0.power]和「[extinguish]: 永久+[charactertrigger0.effect0.upgrade.bonusdamage][attack]」。",
+        "korean": "[stealth] [status0.power] 및 “[extinguish]: 영구적으로 +[charactertrigger0.effect0.upgrade.bonusdamage][attack]이 증가합니다”.",
+        "japanese": "[stealth] [status0.power]および「[extinguish]: 永続的に+[charactertrigger0.effect0.upgrade.bonusdamage][attack]」。"
       },
       "status_effect_upgrades": [
         {
@@ -61,7 +65,9 @@
         "japanese": "永続的に+[effect0.upgrade.bonusdamage][attack]。"
       },
       "trigger": "on_death",
-      "effects": [ "@BountyStalkerSynthesis.triggerUpgrades0.effects0" ]
+      "effects": [
+        "@BountyStalkerSynthesis.triggerUpgrades0.effects0"
+      ]
     }
   ]
 }

@@ -10,12 +10,16 @@
     {
       "id": "MonsterRuneboundGuardianSynthesis",
       "descriptions": {
-        "english": "+[bonushp][health] and '[incant]: [armor] 2.'",
-        "french": "+[bonushp][health] et '[incant]: [armor] 2.'",
-        "german": "+[bonushp][health] und „[incant]: 2 [armor].“",
-        "russian": "+[bonushp][health] и «[incant]: 2 [armor]».",
-        "portuguese": "+[bonushp] de [health] e [incant]: [armor] 2.",
-        "chinese": "+[bonushp][health]，'[incant]：[armor] 2。'"
+        "english": "+[bonushp][health] and '[incant]: Gain [armor] [charactertrigger0.effect0.status0.power].'",
+        "french": "+[bonushp][health] et « [incant]: Octroie [armor] [charactertrigger0.effect0.status0.power] ».",
+        "german": "+[bonushp][health] und „[incant]: Erhalte [charactertrigger0.effect0.status0.power] [armor]“.",
+        "russian": "+[bonushp][health] и «[incant]: Дает [charactertrigger0.effect0.status0.power] х[armor]».",
+        "portuguese": "+[bonushp][health] e '[incant]: Concede [armor] [charactertrigger0.effect0.status0.power]'.",
+        "chinese": "+[bonushp][health]，“[incant]: 获得[armor] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "+[bonushp][health] y «[incant]: Añade [armor] [charactertrigger0.effect0.status0.power]».",
+        "chinese_traditional": "+[bonushp][health]和「[incant]: 獲得[armor][charactertrigger0.effect0.status0.power]」。",
+        "korean": "+[bonushp][health] 및 “[incant]: [armor] [charactertrigger0.effect0.status0.power] 효과를 획득합니다”.",
+        "japanese": "+[bonushp][health]および「[incant]: [armor] [charactertrigger0.effect0.status0.power]を得る」。"
       },
       "trigger_upgrades": [
         "@MonsterRuneboundGuardianSynthesis.triggerUpgrades0"
@@ -53,7 +57,6 @@
         "chinese_traditional": "獲得[armor][effect0.status0.power]。",
         "korean": "[armor] [effect0.status0.power] 효과를 획득합니다.",
         "japanese": "[armor] [effect0.status0.power]を得る。"
-
       },
       "trigger": "card_spell_played",
       "effects": [

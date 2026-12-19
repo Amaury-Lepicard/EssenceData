@@ -10,12 +10,16 @@
     {
       "id": "AlloyedConstructSynthesis",
       "descriptions": {
-        "english": "[inert], [multistrike] 1, and '[feed]: Gain [spark] 1.'",
-        "french": "[inert], [multistrike] 1 et '[feed]: Octroie [spark] 1.'",
-        "german": "[inert], 1 [multistrike] und „[feed]: Erhalte 1 [spark].“",
-        "russian": "[inert], [multistrike] и «[feed]: дает 1 [spark]».",
-        "portuguese": "[inert], [multistrike] 1 e [feed]: receba [spark] 1.",
-        "chinese": "[inert]，[multistrike] 1，'[feed]：获得[spark] 1。'"
+        "english": "[inert], [multistrike] [status1.power], and '[feed]: Gain [spark] [charactertrigger0.effect0.status0.power].'",
+        "french": "[inert], [multistrike] [status1.power] et « [feed]: Octroie [spark] [charactertrigger0.effect0.status0.power] ».",
+        "german": "[inert], [multistrike] [status1.power] und „[feed]: Erhalte [charactertrigger0.effect0.status0.power] [spark]“.",
+        "russian": "[inert], [multistrike] [status1.power] и «[feed]: Дает [charactertrigger0.effect0.status0.power] х[spark]».",
+        "portuguese": "[inert], [multistrike] [status1.power] e '[feed]: Concede [spark] [charactertrigger0.effect0.status0.power]'.",
+        "chinese": "[inert]，[multistrike] [status1.power]，“[feed]: 获得[spark] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "[inert], [multistrike] [status1.power] y «[feed]: Añade [spark] [charactertrigger0.effect0.status0.power]».",
+        "chinese_traditional": "[inert]、[multistrike] [status1.power]和「[feed]: 獲得[spark][charactertrigger0.effect0.status0.power]」。",
+        "korean": "[inert], [multistrike] [status1.power] 및 “[feed]: [spark] [charactertrigger0.effect0.status0.power] 효과를 획득합니다”.",
+        "japanese": "[inert]、[multistrike] [status1.power]、および「[feed]: [spark] [charactertrigger0.effect0.status0.power]を得る」。"
       },
       "status_effect_upgrades": [
         {

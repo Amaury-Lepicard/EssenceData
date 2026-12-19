@@ -10,11 +10,11 @@
     {
       "id": "MonsterDevourerSynthesis",
       "descriptions": {
-        "english": "When you summon a [snack] unit on this floor, create a copy.",
-        "french": "Lorsque vous invoquez un sous-bistre à ce niveau, crée une copie.",
-        "german": "Erzeuge eine Kopie, wenn du auf dieser Ebene eine Nugget-Einheit rufst.",
-        "russian": "Призвав на этот этаж заморыша, создайте его копию.",
-        "portuguese": "Ao invocar um Lancho neste andar, crie uma cópia dele.",
+        "english": "When you summon a [snack] on this floor, create a copy.",
+        "french": "Lorsque vous invoquez un [snack] à ce niveau, crée une copie.",
+        "german": "Erzeuge eine Kopie, wenn du auf dieser Ebene eine [snack] rufst.",
+        "russian": "Призвав на этот этаж [snack], создайте его копию.",
+        "portuguese": "Ao invocar um [snack] neste andar, crie uma cópia dele.",
         "chinese": "当你在本层召唤一个[snack]单位时，可产生一个复制品。",
         "spanish": "Al invocar una unidad [snack] en este piso, crea una copia.",
         "chinese_traditional": "當你在此樓層召喚一個[snack]單位時，創造一個複製體。",
@@ -32,11 +32,11 @@
     {
       "id": "MonsterDevourerSynthesis.roomModifierUpgrades0",
       "descriptions": {
-        "english": "When you summon a [snack] unit on this floor, create a copy.",
-        "french": "Lorsque vous invoquez un sous-bistre à ce niveau, crée une copie.",
-        "german": "Erzeuge eine Kopie, wenn du auf dieser Ebene eine Nugget-Einheit rufst.",
-        "russian": "Призвав на этот этаж заморыша, создайте его копию.",
-        "portuguese": "Ao invocar um Lancho neste andar, crie uma cópia dele.",
+        "english": "When you summon a [snack] on this floor, create a copy.",
+        "french": "Lorsque vous invoquez un [snack] à ce niveau, crée une copie.",
+        "german": "Erzeuge eine Kopie, wenn du auf dieser Ebene eine [snack] rufst.",
+        "russian": "Призвав на этот этаж [snack], создайте его копию.",
+        "portuguese": "Ao invocar um [snack] neste andar, crie uma cópia dele.",
         "chinese": "当你在本层召唤一个[snack]单位时，可产生一个复制品。",
         "spanish": "Al invocar una unidad [snack] en este piso, crea una copia.",
         "chinese_traditional": "當你在此樓層召喚一個[snack]單位時，創造一個複製體。",

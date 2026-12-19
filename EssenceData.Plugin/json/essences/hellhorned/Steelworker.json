@@ -10,12 +10,16 @@
     {
       "id": "SteelworkerSynthesis",
       "descriptions": {
-        "english": "[resolve]: Apply [armor] 5 to friendly units.",
-        "french": "[resolve]: Confère [armor] 5 aux unités alliées.",
-        "german": "[resolve]: Wende 5 [armor] auf verbündete Einheiten an.",
-        "russian": "[resolve]: дает союзникам 5 [armor].",
-        "portuguese": "[resolve]: concede [armor] 5 às unidades aliadas.",
-        "chinese": "[resolve]：使友方单位获得[armor] 5。"
+        "english": "[resolve]: Apply [armor] [charactertrigger0.effect0.status0.power] to friendly units.",
+        "french": "[resolve]: Confère [armor] [charactertrigger0.effect0.status0.power] aux unités alliées.",
+        "german": "[resolve]: Wende [charactertrigger0.effect0.status0.power] [armor] auf verbündete Einheiten an.",
+        "russian": "[resolve]: На союзников накладывается [armor] х[charactertrigger0.effect0.status0.power].",
+        "portuguese": "[resolve]: Concede [armor] [charactertrigger0.effect0.status0.power] às unidades aliadas.",
+        "chinese": "[resolve]: 使友方单位获得[armor] [charactertrigger0.effect0.status0.power]。",
+        "spanish": "[resolve]: Añade [armor] [charactertrigger0.effect0.status0.power] a las unidades aliadas.",
+        "chinese_traditional": "[resolve]: 對友方單位施加[armor][charactertrigger0.effect0.status0.power]。",
+        "korean": "[resolve]: 아군 유닛들에게 [armor] [charactertrigger0.effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "[resolve]: 味方ユニットに[armor] [charactertrigger0.effect0.status0.power]を付与する。"
       },
       "trigger_upgrades": [
         "@SteelworkerSynthesis.triggerUpgrades0"

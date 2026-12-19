@@ -10,12 +10,16 @@
     {
       "id": "MonsterCombatativeSirenSynthesis",
       "descriptions": {
-        "english": "+[bonusdamage][attack] and '[incant]: +1[attack] and +1[health].'",
-        "french": "+[bonusdamage][attack] et '[incant]: +1[attack] et +1[health].'",
-        "german": "+[bonusdamage][attack] und „[incant]: +1[attack] und +1[health].“",
-        "russian": "+[bonusdamage][attack] и «[incant]: +1[attack] и +1[health]».",
-        "portuguese": "+[bonusdamage] de [attack] e [incant]: +1 de [attack] e +1 de [health].",
-        "chinese": "+[bonusdamage][attack]，'[incant]：+1[attack]，+1[health]。'"
+        "english": "+[bonusdamage][attack] and '[incant]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] and +[charactertrigger0.effect0.upgrade.bonushp][health].'",
+        "french": "+[bonusdamage][attack] et « [incant]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] et +[charactertrigger0.effect0.upgrade.bonushp][health] ».",
+        "german": "+[bonusdamage][attack] und „[incant]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] und +[charactertrigger0.effect0.upgrade.bonushp][health]“.",
+        "russian": "+[bonusdamage][attack] и «[incant]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] и +[charactertrigger0.effect0.upgrade.bonushp][health]».",
+        "portuguese": "+[bonusdamage][attack] e '[incant]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] e +[charactertrigger0.effect0.upgrade.bonushp][health]'.",
+        "chinese": "+[bonusdamage][attack]，“[incant]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]，+[charactertrigger0.effect0.upgrade.bonushp][health]”。",
+        "spanish": "+[bonusdamage][attack] y «[incant]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] y +[charactertrigger0.effect0.upgrade.bonushp][health]».",
+        "chinese_traditional": "+[bonusdamage][attack]和「[incant]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]和+[charactertrigger0.effect0.upgrade.bonushp][health]」。",
+        "korean": "+[bonusdamage][attack] 및 “[incant]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] 및 +[charactertrigger0.effect0.upgrade.bonushp][health]”.",
+        "japanese": "+[bonusdamage][attack]および「[incant]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]と+[charactertrigger0.effect0.upgrade.bonushp][health]」。"
       },
       "trigger_upgrades": [
         "@MonsterCombatativeSirenSynthesis.triggerUpgrades0"

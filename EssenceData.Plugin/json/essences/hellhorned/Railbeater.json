@@ -12,8 +12,8 @@
       "descriptions": {
         "english": "[armor] [status0.power].",
         "french": "[armor] [status0.power].",
-        "german": "[status0.power] [armor].",
-        "russian": "[status0.power] [armor].",
+        "german": "[armor] [status0.power].",
+        "russian": "[armor] [status0.power].",
         "portuguese": "[armor] [status0.power].",
         "chinese": "[armor] [status0.power]。",
         "spanish": "[armor] [status0.power].",

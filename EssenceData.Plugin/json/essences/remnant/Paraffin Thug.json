@@ -10,12 +10,16 @@
     {
       "id": "ParaffinThugSynthesis",
       "descriptions": {
-        "english": "+[bonusdamage][attack] and '[slay]: Gain 10[coin].'",
-        "french": "+[bonusdamage][attack] et '[slay]: Octroie 10[coin].'",
-        "german": "+[bonusdamage][attack] und „[slay]: Erhalte 10[coin].“",
-        "russian": "+[bonusdamage][attack] и «[slay]: дает 10[coin]».",
-        "portuguese": "+[bonusdamage][attack] e [slay]: receba 10 [coin].",
-        "chinese": "+[bonusdamage][attack]，'[slay]：获得 10[coin]。'"
+        "english": "+[bonusdamage][attack] and '[slay]: Gain [charactertrigger0.effect0.power][coin].'",
+        "french": "+[bonusdamage][attack] et « [slay]: Octroie [charactertrigger0.effect0.power][coin] ».",
+        "german": "+[bonusdamage][attack] und „[slay]: Erhalte [charactertrigger0.effect0.power][coin]“.",
+        "russian": "+[bonusdamage][attack] и «[slay]: Дает [charactertrigger0.effect0.power][coin]».",
+        "portuguese": "+[bonusdamage][attack] e '[slay]: Receba [charactertrigger0.effect0.power][coin]'.",
+        "chinese": "+[bonusdamage][attack]，“[slay]: 获得 [charactertrigger0.effect0.power][coin]”。",
+        "spanish": "+[bonusdamage][attack] y «[slay]: Añade [charactertrigger0.effect0.power][coin]».",
+        "chinese_traditional": "+[bonusdamage][attack]和「[slay]: 獲得[charactertrigger0.effect0.power][coin]」。",
+        "korean": "+[bonusdamage][attack] 및 “[slay]: [charactertrigger0.effect0.power][coin] 효과를 획득합니다”.",
+        "japanese": "+[bonusdamage][attack]および「[slay]: [charactertrigger0.effect0.power][coin]を得る」。"
       },
       "trigger_upgrades": [
         "@ParaffinThugSynthesis.triggerUpgrades0"

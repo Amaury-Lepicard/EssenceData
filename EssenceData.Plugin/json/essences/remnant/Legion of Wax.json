@@ -10,12 +10,16 @@
     {
       "id": "MonsterSplitterLargeSynthesis",
       "descriptions": {
-        "english": "+[bonusdamage][attack], +[bonushp][health], and '[revenge]: Summon 1 basic copy of <b>Mote of Wax</b>.'",
-        "french": "+[bonusdamage][attack], +[bonushp][health] et [revenge]: invoque 1 version de base de <b>Paillette de cire</b>.",
-        "german": "+[bonusdamage][attack], +[bonushp][health] und „[revenge]: Beschwöre 1 einfache Kopie von <b>Wachsklumpen</b>.“",
-        "russian": "+[bonusdamage][attack], +[bonushp][health] и «[revenge]: призывает базовую копию <b>Восковой головы</b>».",
-        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health] e [revenge]: invoca 1 cópia básica de <b>Partículas Céreas</b>.'",
-        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，'[revenge]：召唤 1 只<b>微尘烛人</b>的基础复制品。'"
+        "english": "+[bonusdamage][attack], +[bonushp][health], and '[revenge]: Summon [charactertrigger0.effect0.power] basic copy of <b>Mote of Wax</b>.'",
+        "french": "+[bonusdamage][attack], +[bonushp][health] et « [revenge]: Invoque [charactertrigger0.effect0.power] version de base de <b>Paillette de cire</b> ».",
+        "german": "+[bonusdamage][attack], +[bonushp][health] und „[revenge]: Beschwöre [charactertrigger0.effect0.power] einfache Kopie von <b>Wachsklumpen</b>“.",
+        "russian": "+[bonusdamage][attack], +[bonushp][health] и «[revenge]: Призывает [charactertrigger0.effect0.power] базовую копию <nobr><b>Восковую голову</b></nobr>».",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health] e '[revenge]: Invoca [charactertrigger0.effect0.power] cópia básica de <b>Partículas Céreas</b>'.",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，“[revenge]: 召唤 [charactertrigger0.effect0.power] 只<b>微尘烛人</b>的基础复制品”。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health] y «[revenge]: Invoca [charactertrigger0.effect0.power] copia básica de <nobr><b>Mota de cera</b></nobr>».",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]和「[revenge]: 呼叫 [charactertrigger0.effect0.power] 個基本副本<nobr><b>蠟燭微粒</b></nobr>」。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health] 및 “[revenge]: <nobr><b>밀랍 분진</b></nobr> 의 기본 복사본 [charactertrigger0.effect0.power]개를 호출합니다.”.",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、および「[revenge]: <nobr><b>蝋の小人</b></nobr>の基本コピーを[charactertrigger0.effect0.power]つ呼び出しま」。"
       },
       "trigger_upgrades": [
         "@MonsterSplitterLargeSynthesis.triggerUpgrades0"

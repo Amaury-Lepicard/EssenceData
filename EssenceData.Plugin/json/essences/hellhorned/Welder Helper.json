@@ -10,12 +10,16 @@
     {
       "id": "WelderHelperSynthesis",
       "descriptions": {
-        "english": "[armor] 10 and '[summon]: Apply [armor] 10 to friendly units.'",
-        "french": "[armor] 10 et '[summon]: Confère [armor] 10 aux unités alliées.'",
-        "german": "10 [armor] und „[summon]: Wende 10 [armor] auf verbündete Einheiten an.“",
-        "russian": "10 [armor] и «[summon]: дает союзникам 10 [armor]».",
-        "portuguese": "[armor]10 e [summon]: concede [armor] 10 às unidades aliadas.",
-        "chinese": "[armor] 10，'[summon]：使所有友方单位获得[armor] 10。'"
+        "english": "[armor] [status0.power] and '[summon]: Apply [armor] [charactertrigger0.effect0.status0.power] to friendly units.'",
+        "french": "[armor] [status0.power] et « [summon]: Confère [armor] [charactertrigger0.effect0.status0.power] aux unités alliées ».",
+        "german": "[armor] [status0.power] und „[summon]: Wende [charactertrigger0.effect0.status0.power] [armor] auf verbündete Einheiten an“.",
+        "russian": "[armor] [status0.power] и «[summon]: На союзников накладывается [armor] х[charactertrigger0.effect0.status0.power]».",
+        "portuguese": "[armor] [status0.power] e '[summon]: Concede [armor] [charactertrigger0.effect0.status0.power] às unidades aliadas'.",
+        "chinese": "[armor] [status0.power]，“[summon]: 使友方单位获得[armor] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "[armor] [status0.power] y «[summon]: Añade [armor] [charactertrigger0.effect0.status0.power] a las unidades aliadas».",
+        "chinese_traditional": "[armor] [status0.power]和「[summon]: 對友方單位施加[armor][charactertrigger0.effect0.status0.power]」。",
+        "korean": "[armor] [status0.power] 및 “[summon]: 아군 유닛들에게 [armor] [charactertrigger0.effect0.status0.power] 효과를 적용합니다”.",
+        "japanese": "[armor] [status0.power]および「[summon]: 味方ユニットに[armor] [charactertrigger0.effect0.status0.power]を付与する」。"
       },
       "status_effect_upgrades": [
         {

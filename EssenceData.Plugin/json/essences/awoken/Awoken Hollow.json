@@ -10,12 +10,16 @@
     {
       "id": "MonsterHollowGolemSynthesis",
       "descriptions": {
-        "english": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], and '[rejuvenate]: <b>Cultivate [charactertrigger0.effect0.upgrade.bonusdamage]</b>.'",
-        "french": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] et '[rejuvenate]: <b>Culture [charactertrigger0.effect0.upgrade.bonusdamage]</b>.'",
-        "german": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] und „[rejuvenate]: <b>Kultivieren [charactertrigger0.effect0.upgrade.bonusdamage]</b>.“",
-        "russian": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] и «[rejuvenate]: <b>культивация [charactertrigger0.effect0.upgrade.bonusdamage]</b>».",
-        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health], +[bonussize] de [size] e [rejuvenate]: <b>Cultivar [charactertrigger0.effect0.upgrade.bonusdamage]</b>.",
-        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，+[bonussize][size]，'[rejuvenate]：<b>滋养 [charactertrigger0.effect0.upgrade.bonusdamage]</b>。'"
+        "english": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], and '[rejuvenate]: <b>Cultivate [charactertrigger0.effect0.upgrade.bonusdamage]</b>'.",
+        "french": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] et « [rejuvenate]: <b>Culture [charactertrigger0.effect0.upgrade.bonusdamage]</b> ».",
+        "german": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] und „[rejuvenate]: <b>Kultivieren [charactertrigger0.effect0.upgrade.bonusdamage]</b>“.",
+        "russian": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] и «[rejuvenate]: <b>Культивация [charactertrigger0.effect0.upgrade.bonusdamage]</b>».",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] e '[rejuvenate]: <b>Cultivar [charactertrigger0.effect0.upgrade.bonusdamage]</b>'.",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，+[bonussize][size]，“[rejuvenate]: <b>滋养 [charactertrigger0.effect0.upgrade.bonusdamage]</b>”。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] y «[rejuvenate]: <b>Cultivo [charactertrigger0.effect0.upgrade.bonusdamage]</b>».",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]、+[bonussize][size]和「[rejuvenate]: <b>培育 [charactertrigger0.effect0.upgrade.bonusdamage]</b>」。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] 및 “[rejuvenate]: <b>배양 [charactertrigger0.effect0.upgrade.bonusdamage]</b>”.",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、+[bonussize][size]、および「[rejuvenate]: <b>培養 [charactertrigger0.effect0.upgrade.bonusdamage]</b>」。"
       },
       "trigger_upgrades": [
         "@MonsterHollowGolemSynthesis.triggerUpgrades0"

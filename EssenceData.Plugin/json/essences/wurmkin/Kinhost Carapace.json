@@ -10,12 +10,16 @@
     {
       "id": "MonsterKinhostCarapaceSynthesis",
       "descriptions": {
-        "english": "[summon]: +[charactertriggers0.effect0.upgrade.bonusdamage][attack] and +[charactertriggers0.effect0.upgrade.bonushp][health].",
-        "french": "[summon]: +[charactertriggers0.effect0.upgrade.bonusdamage][attack] et +[charactertriggers0.effect0.upgrade.bonushp][health].",
-        "german": "[summon]: +[charactertriggers0.effect0.upgrade.bonusdamage][attack] und +[charactertriggers0.effect0.upgrade.bonushp][health].",
-        "russian": "[summon]: +[charactertriggers0.effect0.upgrade.bonusdamage][attack] и +[charactertriggers0.effect0.upgrade.bonushp][health].",
-        "portuguese": "[summon]: +[charactertriggers0.effect0.upgrade.bonusdamage] de [attack] e +[charactertriggers0.effect0.upgrade.bonushp] de [health].",
-        "chinese": "[summon]：+[charactertriggers0.effect0.upgrade.bonusdamage][attack]，+[charactertriggers0.effect0.upgrade.bonushp][health]。"
+        "english": "[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] and +[charactertrigger0.effect0.upgrade.bonushp][health].",
+        "french": "[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] et +[charactertrigger0.effect0.upgrade.bonushp][health].",
+        "german": "[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] und +[charactertrigger0.effect0.upgrade.bonushp][health].",
+        "russian": "[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] и +[charactertrigger0.effect0.upgrade.bonushp][health].",
+        "portuguese": "[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] e +[charactertrigger0.effect0.upgrade.bonushp][health].",
+        "chinese": "[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] 以及 +[charactertrigger0.effect0.upgrade.bonushp][health]。",
+        "spanish": "[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] y +[charactertrigger0.effect0.upgrade.bonushp][health].",
+        "chinese_traditional": "[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]和+[charactertrigger0.effect0.upgrade.bonushp][health]。",
+        "korean": "[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] 및 +[charactertrigger0.effect0.upgrade.bonushp][health].",
+        "japanese": "[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]と+[charactertrigger0.effect0.upgrade.bonushp][health]。"
       },
       "trigger_upgrades": [
         "@MonsterKinhostCarapaceSynthesis.triggerUpgrades0"

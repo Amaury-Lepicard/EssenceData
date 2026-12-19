@@ -10,12 +10,16 @@
     {
       "id": "MonsterRuneboundProtectorSynthesis",
       "descriptions": {
-        "english": "+[bonushp][health] and '[revenge]: Apply [frostbite] 3 to enemy units.'",
-        "french": "+[bonushp][health] et '[revenge]: Inflige [frostbite] 3 aux unités ennemies.'",
-        "german": "+[bonushp][health] und „[revenge]: Wende 3 [frostbite] auf gegnerische Einheiten an.“",
-        "russian": "+[bonushp][health] и «[revenge]: накладывает на вражеских бойцов 3 [frostbite]».",
-        "portuguese": "+[bonushp] de [health] e [revenge]: aplica [frostbite] 3 às unidades inimigas.",
-        "chinese": "+[bonushp][health]，'[revenge]：对所有敌方单位施加[frostbite] 3。'"
+        "english": "+[bonushp][health] and '[revenge]: Apply [frostbite] [charactertrigger0.effect0.status0.power] to enemy units.'",
+        "french": "+[bonushp][health] et « [revenge]: Inflige [frostbite] [charactertrigger0.effect0.status0.power] aux unités ennemies ».",
+        "german": "+[bonushp][health] und „[revenge]: Wende [charactertrigger0.effect0.status0.power] [frostbite] auf gegnerische Einheiten an“.",
+        "russian": "+[bonushp][health] и «[revenge]: Накладывает [frostbite] х[charactertrigger0.effect0.status0.power] на всех врагов».",
+        "portuguese": "+[bonushp][health] e '[revenge]: Causa [frostbite] [charactertrigger0.effect0.status0.power] às unidades inimigas'.",
+        "chinese": "+[bonushp][health]，“[revenge]: 对所有敌方单位施加[frostbite] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "+[bonushp][health] y «[revenge]: Añade [frostbite] [charactertrigger0.effect0.status0.power] a las unidades enemigas».",
+        "chinese_traditional": "+[bonushp][health]和「[revenge]: 對敵方單位施加[frostbite][charactertrigger0.effect0.status0.power]」。",
+        "korean": "+[bonushp][health] 및 “[revenge]: 적 유닛들에게 [frostbite] [charactertrigger0.effect0.status0.power] 효과를 적용합니다”.",
+        "japanese": "+[bonushp][health]および「[revenge]: 敵ユニットに[frostbite] [charactertrigger0.effect0.status0.power]を付与する」。"
       },
       "trigger_upgrades": [
         "@MonsterRuneboundProtectorSynthesis.triggerUpgrades0"

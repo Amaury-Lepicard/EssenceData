@@ -10,12 +10,16 @@
     {
       "id": "MonsterAggressiveImpSynthesis",
       "descriptions": {
-        "english": "[summon]: Apply [rage] 5 to friendly units.",
-        "french": "[summon]: Confère [rage] 5 aux unités alliées.",
-        "german": "[summon] Wende 5 [rage] auf verbündete Einheiten an.",
-        "russian": "[summon]: дает союзникам 5 [rage].",
-        "portuguese": "[summon]: concede [rage] 5 às unidades aliadas.",
-        "chinese": "[summon]：使友方单位获得[rage] 5。"
+        "english": "[summon]: Apply [rage] [charactertrigger0.effect0.status0.power] to friendly units.",
+        "french": "[summon]: Confère [rage] [charactertrigger0.effect0.status0.power] aux unités alliées.",
+        "german": "[summon]: Wende [charactertrigger0.effect0.status0.power] [rage] auf verbündete Einheiten an.",
+        "russian": "[summon]: На союзников накладывается [rage] х[charactertrigger0.effect0.status0.power].",
+        "portuguese": "[summon]: Concede [rage] [charactertrigger0.effect0.status0.power] às unidades aliadas.",
+        "chinese": "[summon]: 使友方单位获得[rage] [charactertrigger0.effect0.status0.power]。",
+        "spanish": "[summon]: Añade [rage] [charactertrigger0.effect0.status0.power] a las unidades aliadas.",
+        "chinese_traditional": "[summon]: 對友方單位施加[rage][charactertrigger0.effect0.status0.power]。",
+        "korean": "[summon]: 아군 유닛들에게 [rage] [charactertrigger0.effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "[summon]: 味方ユニットに[rage] [charactertrigger0.effect0.status0.power]を付与する。"
       },
       "trigger_upgrades": [
         "@MonsterAggressiveImpSynthesis.triggerUpgrades0"

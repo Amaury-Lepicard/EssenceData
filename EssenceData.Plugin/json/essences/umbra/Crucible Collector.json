@@ -10,12 +10,16 @@
     {
       "id": "MonsterDrainingHunterSynthesis",
       "descriptions": {
-        "english": "+[bonusdamage][attack], +[bonushp][health], and [lifesteal] 5.",
-        "french": "+[bonusdamage][attack], +[bonushp][health] et [lifesteal] 5.",
-        "german": "+[bonusdamage][attack], +[bonushp][health] und 5 [lifesteal].",
-        "russian": "+[bonusdamage][attack], +[bonushp][health] и 5 <nobr>[lifesteal]</nobr>.",
-        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health] e [lifesteal] 5.",
-        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，[lifesteal] 5。"
+        "english": "+[bonusdamage][attack], +[bonushp][health], and [lifesteal] [status0.power].",
+        "french": "+[bonusdamage][attack], +[bonushp][health] et [lifesteal] [status0.power].",
+        "german": "+[bonusdamage][attack], +[bonushp][health] und [lifesteal] [status0.power].",
+        "russian": "+[bonusdamage][attack], +[bonushp][health] и [lifesteal] [status0.power].",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health] e [lifesteal] [status0.power].",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，[lifesteal] [status0.power]。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health] y [lifesteal] [status0.power].",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]和[lifesteal] [status0.power]。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health] 및 [lifesteal] [status0.power].",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、および[lifesteal] [status0.power]。"
       },
       "status_effect_upgrades": [
         {

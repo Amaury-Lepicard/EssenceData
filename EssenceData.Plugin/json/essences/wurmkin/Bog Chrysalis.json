@@ -10,16 +10,16 @@
     {
       "id": "MonsterBogChrysalisSynthesis",
       "descriptions": {
-        "english": "[summon]: Summon [effect0.power] <b>Bog Fly</b> units.",
-        "french": "[summon]: Invoque <nobr>[effect0.power] unités</nobr> <b>Volant des marais</b>.",
-        "german": "[summon]: Rufe [effect0.power] <b>Sumpffliege</b>-Einheiten.",
-        "russian": "[summon]: Призывает [effect0.power] <b>Болотных мух</b>.",
-        "portuguese": "[summon]: Invoca [effect0.power] unidades de <b>Mosca do Pântano</b>.",
-        "chinese": "[summon]: 召唤 [effect0.power] 个<b>沼泽飞蝇</b>单位。",
-        "spanish": "[summon]: Invoca [effect0.power] unidades <b>Mosca del cenagal</b>.",
-        "chinese_traditional": "[summon]: 召喚[effect0.power]個<b>沼澤蒼蠅</b>單位。",
-        "korean": "[summon]: <b>늪 파리</b> 유닛 [effect0.power]개를 소환합니다.",
-        "japanese": "[summon]: <b>ボグ・フライ</b>ユニットを[effect0.power]体召喚する。"
+        "english": "[summon]: Summon [charactertrigger0.effect0.power] <b>Bog Fly</b> units.",
+        "french": "[summon]: Invoque <nobr>[charactertrigger0.effect0.power] unités</nobr> <b>Volant des marais</b>.",
+        "german": "[summon]: Rufe [charactertrigger0.effect0.power] <b>Sumpffliege</b>-Einheiten.",
+        "russian": "[summon]: Призывает [charactertrigger0.effect0.power] <b>Болотных мух</b>.",
+        "portuguese": "[summon]: Invoca [charactertrigger0.effect0.power] unidades de <b>Mosca do Pântano</b>.",
+        "chinese": "[summon]: 召唤 [charactertrigger0.effect0.power] 个<b>沼泽飞蝇</b>单位。",
+        "spanish": "[summon]: Invoca [charactertrigger0.effect0.power] unidades <b>Mosca del cenagal</b>.",
+        "chinese_traditional": "[summon]: 召喚[charactertrigger0.effect0.power]個<b>沼澤蒼蠅</b>單位。",
+        "korean": "[summon]: <b>늪 파리</b> 유닛 [charactertrigger0.effect0.power]개를 소환합니다.",
+        "japanese": "[summon]: <b>ボグ・フライ</b>ユニットを[charactertrigger0.effect0.power]体召喚する。"
       },
       "trigger_upgrades": [
         "@MonsterBogChrysalisSynthesis.triggerUpgrades0"

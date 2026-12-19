@@ -10,12 +10,16 @@
     {
       "id": "MonsterCopycatSynthesis",
       "descriptions": {
-        "english": "[extinguish]: +[bonusdamage][attack].",
-        "french": "[extinguish]: +[bonusdamage][attack].",
-        "german": "[extinguish]: +[bonusdamage][attack].",
-        "russian": "[extinguish]: +[bonusdamage][attack].",
-        "portuguese": "[extinguish]: +[bonusdamage][attack].",
-        "chinese": "[extinguish]：+[bonusdamage][attack]。"
+        "english": "[extinguish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].",
+        "french": "[extinguish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].",
+        "german": "[extinguish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].",
+        "russian": "[extinguish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].",
+        "portuguese": "[extinguish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].",
+        "chinese": "[extinguish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]。",
+        "spanish": "[extinguish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].",
+        "chinese_traditional": "[extinguish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]。",
+        "korean": "[extinguish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].",
+        "japanese": "[extinguish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]。"
       },
       "trigger_upgrades": [
         "@MonsterCopycatSynthesis.triggerUpgrades0"

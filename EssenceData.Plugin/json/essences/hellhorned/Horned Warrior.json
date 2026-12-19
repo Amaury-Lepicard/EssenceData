@@ -12,14 +12,14 @@
       "descriptions": {
         "english": "[multistrike] [status0.power] and [fragile].",
         "french": "[multistrike] [status0.power] et [fragile].",
-        "german": "[status0.power] [multistrike] und [fragile].",
+        "german": "[multistrike] [status0.power] und [fragile].",
         "russian": "[multistrike] [status0.power] и [fragile].",
         "portuguese": "[multistrike] [status0.power] e [fragile].",
-        "chinese": "[multistrike] [status0.power]，费用 [fragile]。",
+        "chinese": "[multistrike] [status0.power]，[fragile]。",
         "spanish": "[multistrike] [status0.power] y [fragile].",
         "chinese_traditional": "[multistrike] [status0.power]和[fragile]。",
         "korean": "[multistrike] [status0.power] 및 [fragile].",
-        "japanese": "[multistrike] [status0.power]と[fragile]。"
+        "japanese": "[multistrike] [status0.power]および[fragile]。"
       },
       "status_effect_upgrades": [
         {

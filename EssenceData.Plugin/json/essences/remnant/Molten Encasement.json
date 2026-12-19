@@ -10,12 +10,16 @@
     {
       "id": "MoltenEncasementSynthesis",
       "descriptions": {
-        "english": "[extinguish]: Apply [stealth] 2 to friendly units.",
-        "french": "[extinguish]: Confère [stealth] 2 aux unités alliées.",
-        "german": "[extinguish]: Wende 2 [stealth] auf verbündete Einheiten an.",
-        "russian": "[extinguish]: дает 2 [stealth].",
-        "portuguese": "[extinguish]: concede [stealth] 2 às unidades aliadas.",
-        "chinese": "[extinguish]：使所有友方单位获得[stealth] 2。"
+        "english": "[extinguish]: Apply [stealth] [charactertrigger0.effect0.status0.power] to friendly units.",
+        "french": "[extinguish]: Confère [stealth] [charactertrigger0.effect0.status0.power] aux unités alliées.",
+        "german": "[extinguish]: Wende [charactertrigger0.effect0.status0.power] [stealth] auf verbündete Einheiten an.",
+        "russian": "[extinguish]: Дает союзным бойцам [charactertrigger0.effect0.status0.power] [stealth].",
+        "portuguese": "[extinguish]: Concede [stealth] [charactertrigger0.effect0.status0.power] às unidades aliadas.",
+        "chinese": "[extinguish]: 所有友方单位获得[stealth] [charactertrigger0.effect0.status0.power]。",
+        "spanish": "[extinguish]: Añade [stealth] [charactertrigger0.effect0.status0.power] a las unidades aliadas.",
+        "chinese_traditional": "[extinguish]: 對友方單位施加[stealth][charactertrigger0.effect0.status0.power]。",
+        "korean": "[extinguish]: 아군 유닛들에게 [stealth] [charactertrigger0.effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "[extinguish]: 味方ユニットに[stealth] [charactertrigger0.effect0.status0.power]を付与する。"
       },
       "trigger_upgrades": [
         "@MoltenEncasementSynthesis.triggerUpgrades0"

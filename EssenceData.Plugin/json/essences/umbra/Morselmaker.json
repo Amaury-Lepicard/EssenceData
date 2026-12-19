@@ -10,12 +10,16 @@
     {
       "id": "MonsterGorgerSynthesis",
       "descriptions": {
-        "english": "+[bonushp][health] and '[resolve]: +6[attack] and +6[health].'",
-        "french": "+[bonushp][health] et '[resolve]: +6[attack] et +6[health].'",
-        "german": "+[bonushp][health] und „[resolve]: +6[attack] und +6[health].“",
-        "russian": "+[bonushp][health] и «[resolve]: +6[attack] и +6[health]».",
-        "portuguese": "+[bonushp] de [health] e [resolve]: +6 de [attack] e +6 de [health].",
-        "chinese": "+[bonushp][health]，'[resolve]：+6[attack]，+6[health]。'"
+        "english": "+[bonushp][health] and '[resolve]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] and +[charactertrigger0.effect0.upgrade.bonushp][health].'",
+        "french": "+[bonushp][health] et « [resolve]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] et +[charactertrigger0.effect0.upgrade.bonushp][health] ».",
+        "german": "+[bonushp][health] und „[resolve]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] und +[charactertrigger0.effect0.upgrade.bonushp][health]“.",
+        "russian": "+[bonushp][health] и «[resolve]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] и +[charactertrigger0.effect0.upgrade.bonushp][health]».",
+        "portuguese": "+[bonushp][health] e '[resolve]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] e +[charactertrigger0.effect0.upgrade.bonushp][health]'.",
+        "chinese": "+[bonushp][health]，“[resolve]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] 以及 +[charactertrigger0.effect0.upgrade.bonushp][health]”。",
+        "spanish": "+[bonushp][health] y «[resolve]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] y +[charactertrigger0.effect0.upgrade.bonushp][health]».",
+        "chinese_traditional": "+[bonushp][health]和「[resolve]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]和+[charactertrigger0.effect0.upgrade.bonushp][health]」。",
+        "korean": "+[bonushp][health] 및 “[resolve]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] 및 +[charactertrigger0.effect0.upgrade.bonushp][health]”.",
+        "japanese": "+[bonushp][health]および「[resolve]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]と+[charactertrigger0.effect0.upgrade.bonushp][health]」。"
       },
       "trigger_upgrades": [
         "@MonsterGorgerSynthesis.triggerUpgrades0"

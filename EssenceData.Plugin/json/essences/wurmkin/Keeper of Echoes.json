@@ -10,12 +10,16 @@
     {
       "id": "MonsterKeeperOfEchoesSynthesis",
       "descriptions": {
-        "english": "+[bonushp][health] and '<b>Inspire</b>: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] and +[charactertrigger0.effect0.upgrade.bonushp][health].'",
-        "french": "+[bonushp][health] et '<b>Inspiration</b> : +[charactertrigger0.effect0.upgrade.bonusdamage][attack] et +[charactertrigger0.effect0.upgrade.bonushp][health].'",
-        "german": "+[bonushp][health] und „<b>Inspiration</b>: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] und +[charactertrigger0.effect0.upgrade.bonushp][health].“",
-        "russian": "+[bonushp][health] и «<b>Воодушевление</b>: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] и +[charactertrigger0.effect0.upgrade.bonushp][health]».",
-        "portuguese": "+[bonushp] de [health] e <b>Inspirar</b>: +[charactertrigger0.effect0.upgrade.bonusdamage] de [attack] e +[charactertrigger0.effect0.upgrade.bonushp] de [health].",
-        "chinese": "+[bonushp][health]，'<b>激励</b>：+[charactertrigger0.effect0.upgrade.bonusdamage][attack]，+[charactertrigger0.effect0.upgrade.bonushp][health]。'"
+        "english": "+[bonushp][health] and '[EssenceData_inspire]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] and +[charactertrigger0.effect0.upgrade.bonushp][health].'",
+        "french": "+[bonushp][health] et « [EssenceData_inspire]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] et +[charactertrigger0.effect0.upgrade.bonushp][health] ».",
+        "german": "+[bonushp][health] und „[EssenceData_inspire]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] und +[charactertrigger0.effect0.upgrade.bonushp][health]“.",
+        "russian": "+[bonushp][health] и «[EssenceData_inspire]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] и +[charactertrigger0.effect0.upgrade.bonushp][health]».",
+        "portuguese": "+[bonushp][health] e '[EssenceData_inspire]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] e +[charactertrigger0.effect0.upgrade.bonushp][health]'.",
+        "chinese": "+[bonushp][health]，“[EssenceData_inspire]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] 以及 +[charactertrigger0.effect0.upgrade.bonushp][health]”。",
+        "spanish": "+[bonushp][health] y «[EssenceData_inspire]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] y +[charactertrigger0.effect0.upgrade.bonushp][health]».",
+        "chinese_traditional": "+[bonushp][health]和「[EssenceData_inspire]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]和+[charactertrigger0.effect0.upgrade.bonushp][health]」。",
+        "korean": "+[bonushp][health] 및 “[EssenceData_inspire]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] 및 +[charactertrigger0.effect0.upgrade.bonushp][health]”.",
+        "japanese": "+[bonushp][health]および「[EssenceData_inspire]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]と+[charactertrigger0.effect0.upgrade.bonushp][health]」。"
       },
       "trigger_upgrades": [
         "@MonsterKeeperOfEchoesSynthesis.triggerUpgrades0"

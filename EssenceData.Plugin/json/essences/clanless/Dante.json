@@ -10,12 +10,16 @@
     {
       "id": "MonsterDanteSynthesis",
       "descriptions": {
-        "english": "[multistrike] [status0.power] and '[summon]: Add 1 <b>Dante's Candle</b> to your hand.'",
-        "french": "[multistrike] [status0.power] et '[summon]: Ajoute 1 <b>Bougie de Dante</b> à votre main.'",
-        "german": "[multistrike] [status0.power] und „[summon]: Nimm 1 <b>Dantes Kerze</b> auf die Hand.“",
-        "russian": "[multistrike] [status0.power] и «[summon]: добавляет в руку <b>\"Свечу Данте\"</b>».",
-        "portuguese": "[multistrike] [status0.power] e [summon]: adiciona 1 <b>Vela de Dante</b> à sua mão.",
-        "chinese": "[multistrike] [status0.power]，'[summon]：将 1 张<b>但丁的蜡烛</b> 加入你的手牌。'"
+        "english": "[multistrike] [status0.power] and '[summon]: Add [charactertrigger0.effect0.secondarypower] <b>Dante's Candle</b> to your hand.'",
+        "french": "[multistrike] [status0.power] et « [summon]: Ajoute [charactertrigger0.effect0.secondarypower] <b>Bougie de Dante</b> à votre main ».",
+        "german": "[multistrike] [status0.power] und „[summon]: Nimm [charactertrigger0.effect0.secondarypower] <b>Dantes Kerze</b> auf die Hand“.",
+        "russian": "[multistrike] [status0.power] и «[summon]: Добавляет в руку [charactertrigger0.effect0.secondarypower] <b>Свечу Данте</b>».",
+        "portuguese": "[multistrike] [status0.power] e '[summon]: Adiciona [charactertrigger0.effect0.secondarypower] <b>Vela de Dante</b> à sua mão'.",
+        "chinese": "[multistrike] [status0.power]，“[summon]: 将 [charactertrigger0.effect0.secondarypower] 张<b>但丁的蜡烛</b> 加入你的手牌”。",
+        "spanish": "[multistrike] [status0.power] y «[summon]: Añade [charactertrigger0.effect0.secondarypower] <b>Vela de Dante</b> a tu mano».",
+        "chinese_traditional": "[multistrike] [status0.power]和「[summon]: 將 [charactertrigger0.effect0.secondarypower] <b>但丁之燭</b>加入你的手牌」。",
+        "korean": "[multistrike] [status0.power] 및 “[summon]: [charactertrigger0.effect0.secondarypower] <b>단테의 양초</b>를 자신의 손에 추가합니다”.",
+        "japanese": "[multistrike] [status0.power]および「[summon]: [charactertrigger0.effect0.secondarypower] <b>ダンテの蝋燭</b>を自分の手札に加える」。"
       },
       "status_effect_upgrades": [
         {

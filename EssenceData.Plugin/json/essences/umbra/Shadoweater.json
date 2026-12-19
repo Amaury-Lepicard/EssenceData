@@ -10,12 +10,16 @@
     {
       "id": "MonsterGluttonSynthesis",
       "descriptions": {
-        "english": "+[bonushp][health] and '[feed]: Restore [charactertrigger0.effect0.power] health.'",
-        "french": "+[bonushp][health] et '[feed]: Restaure [charactertrigger0.effect0.power] PV.'",
-        "german": "+[bonushp][health] und „[feed]: Stelle [charactertrigger0.effect0.power] Gesundheit wieder her.“",
-        "russian": "+[bonushp][health] и «[feed]: восстанавливает [charactertrigger0.effect0.power] здоровья».",
-        "portuguese": "+[bonushp] de [health] e [feed]: restaura [charactertrigger0.effect0.power] de vida.",
-        "chinese": "+[bonushp][health]，'[feed]：恢复 [charactertrigger0.effect0.power] 点生命值。'"
+        "english": "+[bonushp][health] and '[feed]: Restore [charactertrigger0.effect0.power] health. Deal [charactertrigger0.effect1.power] damage to enemy units.'",
+        "french": "+[bonushp][health] et « [feed]: Restaure <nobr>[charactertrigger0.effect0.power] PV.</nobr> Inflige <nobr>[charactertrigger0.effect1.power] DGT</nobr> aux unités ennemies ».",
+        "german": "+[bonushp][health] und „[feed]: Stelle [charactertrigger0.effect0.power] Gesundheit wieder her. Füge gegnerischen Einheiten [charactertrigger0.effect1.power] Schaden zu“.",
+        "russian": "+[bonushp][health] и «[feed]: Восстанавливает [charactertrigger0.effect0.power] здоровья. Наносит [charactertrigger0.effect1.power] урона вражеским бойцам».",
+        "portuguese": "+[bonushp][health] e '[feed]: Restaura [charactertrigger0.effect0.power] de vida. Causa [charactertrigger0.effect1.power] de dano às unidades inimigas'.",
+        "chinese": "+[bonushp][health]，“[feed]: 恢复 [charactertrigger0.effect0.power] 点生命值。对所有敌方单位造成 [charactertrigger0.effect1.power] 点伤害”。",
+        "spanish": "+[bonushp][health] y «[feed]: Restaura [charactertrigger0.effect0.power] de salud. Inflige [charactertrigger0.effect1.power] de daño a las unidades enemigas».",
+        "chinese_traditional": "+[bonushp][health]和「[feed]: 恢復[charactertrigger0.effect0.power]點生命值。對敵方單位造成[charactertrigger0.effect1.power]點傷害」。",
+        "korean": "+[bonushp][health] 및 “[feed]: 체력을 [charactertrigger0.effect0.power]만큼 회복합니다. 적 유닛들에게 [charactertrigger0.effect1.power]의 피해를 입힙니다”.",
+        "japanese": "+[bonushp][health]および「[feed]: 体力を[charactertrigger0.effect0.power]回復する。敵ユニットに[charactertrigger0.effect1.power]のダメージを与える」。"
       },
       "trigger_upgrades": [
         "@MonsterGluttonSynthesis.triggerUpgrades0"

@@ -1,5 +1,82 @@
 {
   "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "replacement_texts": [
+    {
+      "key": "inspire",
+      "texts": {
+        "english": "<b>Inspire</b>",
+        "french": "<b>Inspiration</b>",
+        "german": "<b>Inspiration</b>",
+        "russian": "<b>Воодушевление</b>",
+        "portuguese": "<b>Inspirar</b>",
+        "chinese": "<b>激励</b>",
+        "spanish": "<b>Inspiración</b>",
+        "chinese_traditional": "<b>鼓舞</b>",
+        "japanese": "<b>격려</b>",
+        "korean": "<b>鼓舞</b>"
+      }
+    },
+    {
+      "key": "enchant",
+      "texts": {
+        "english": "<b>Enchant</b>",
+        "french": "<b>Enchantement</b>",
+        "german": "<b>Begeisterung</b>",
+        "russian": "<b>Усиление</b>",
+        "portuguese": "<b>Encantamento</b>",
+        "chinese": "<b>附魔</b>",
+        "spanish": "<b>Hechizar</b>",
+        "chinese_traditional": "<b>附魔</b>",
+        "korean": "<b>마법 부여</b>",
+        "japanese": "<b>エンチャント</b>"
+      }
+    },
+    {
+      "key": "endofturn",
+      "texts": {
+        "english": "<b>End of Turn</b>",
+        "french": "<b>Fin du tour</b>",
+        "german": "<b>Ende des Zuges</b>",
+        "russian": "<b>Конец хода</b>",
+        "portuguese": "<b>Fim do Turno</b>",
+        "chinese": "<b>回合结束</b>",
+        "spanish": "<b>Fin del turno</b>",
+        "chinese_traditional": "<b>回合結束</b>",
+        "korean": "<b>턴 종료</b>",
+        "japanese": "<b>ターン終了</b>"
+      }
+    },
+    {
+      "key": "etch",
+      "texts": {
+        "english": "<b>Etch</b>",
+        "french": "<b>Gravure</b>",
+        "german": "<b>Schnitzen</b>",
+        "russian": "<b>Резьба</b>",
+        "portuguese": "<b>Entalhar</b>",
+        "chinese": "<b>蚀刻</b>",
+        "spanish": "<b>Corte</b>",
+        "chinese_traditional": "<b>蝕刻</b>",
+        "korean": "<b>각인</b>",
+        "japanese": "<b>食刻</b>"
+      }
+    },
+    {
+      "key": "hunger",
+      "texts": {
+        "english": "<b>Hunger</b>",
+        "french": "<b>Faim</b>",
+        "german": "<b>Hunger</b>",
+        "russian": "<b>Голод</b>",
+        "portuguese": "<b>Fome</b>",
+        "chinese": "<b>饥饿</b>",
+        "spanish": "<b>Hambre</b>",
+        "chinese_traditional": "<b>飢餓</b>",
+        "korean": "<b>허기</b>",
+        "japanese": "<b>空腹</b>"
+      }
+    }
+  ],
   "localization_terms": [
     {
       "key": "TextFormat_Fused",

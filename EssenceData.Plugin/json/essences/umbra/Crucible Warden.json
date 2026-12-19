@@ -10,12 +10,16 @@
     {
       "id": "MonsterDrainingSalvagerSynthesis",
       "descriptions": {
-        "english": "+[bonusdamage][attack], +[bonushp][health], and [damageshield] 5.",
-        "french": "+[bonusdamage][attack], +[bonushp][health] et [damageshield] 5.",
-        "german": "+[bonusdamage][attack], +[bonushp][health] und 5 <nobr>[damageshield]</nobr>.",
-        "russian": "+[bonusdamage][attack], +[bonushp][health] и 5 <nobr>[damageshield]</nobr>.",
-        "portuguese": "+[bonusdamage] de [attack], +[bonushp] de [health] e [damageshield] 5.",
-        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，[damageshield] 5。"
+        "english": "+[bonusdamage][attack], +[bonushp][health], and [damageshield] [status0.power].",
+        "french": "+[bonusdamage][attack], +[bonushp][health] et [damageshield] [status0.power].",
+        "german": "+[bonusdamage][attack], +[bonushp][health] und [damageshield] [status0.power].",
+        "russian": "+[bonusdamage][attack], +[bonushp][health] и [damageshield] [status0.power].",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health] e [damageshield] [status0.power].",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，[damageshield] [status0.power]。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health] y [damageshield] [status0.power].",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]和[damageshield] [status0.power]。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health] 및 [damageshield] [status0.power].",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、および[damageshield] [status0.power]。"
       },
       "status_effect_upgrades": [
         {

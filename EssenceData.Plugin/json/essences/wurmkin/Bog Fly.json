@@ -10,12 +10,16 @@
     {
       "id": "MonsterBogFlySynthesis",
       "descriptions": {
-        "english": "+[bonushp][health] and '+[roommodifier0.power][attack] per [corrupt].'",
-        "french": "+[bonushp][health] et '+[roommodifier0.power][attack] par [corrupt].'",
-        "german": "+[bonushp][health] und „+[roommodifier0.power][attack] pro [corrupt].“",
-        "russian": "+[bonushp][health] и «+[roommodifier0.power][attack] за каждый заряд [corrupt]».",
-        "portuguese": "+[bonushp] de [health] e +[roommodifier0.power] de [attack] por [corrupt].",
-        "chinese": "+[bonushp][health]，'每个[corrupt] +[roommodifier0.power][attack]。'"
+        "english": "+[bonushp][health] and +[roommodifier0.power][attack] per [corrupt].",
+        "french": "+[bonushp][health] et +[roommodifier0.power][attack] par [corrupt].",
+        "german": "+[bonushp][health] und +[roommodifier0.power][attack] pro [corrupt].",
+        "russian": "+[bonushp][health] и +[roommodifier0.power][attack] за [corrupt].",
+        "portuguese": "+[bonushp][health] e +[roommodifier0.power][attack] por [corrupt].",
+        "chinese": "+[bonushp][health]，每点[corrupt] +[roommodifier0.power][attack]。",
+        "spanish": "+[bonushp][health] y +[roommodifier0.power][attack] por cada [corrupt].",
+        "chinese_traditional": "+[bonushp][health]和每[corrupt]+[roommodifier0.power][attack]。",
+        "korean": "+[bonushp][health] 및 [corrupt]당 +[roommodifier0.power][attack].",
+        "japanese": "+[bonushp][health]および[corrupt]1つにつき+[roommodifier0.power][attack]。"
       },
       "room_modifier_upgrades": [
         "@MonsterBogFlySynthesis.roomModifierUpgrades0"

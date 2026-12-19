@@ -10,12 +10,16 @@
     {
       "id": "MonsterColdstingSirenSynthesis",
       "descriptions": {
-        "english": "+[bonushp][health] and '[strike]: Apply [frostbite] 3 to the attacked unit.'",
-        "french": "+[bonushp][health] et [strike]: inflige [frostbite] 3 à l'unité attaquée.",
-        "german": "+[bonushp][health] und „[strike]: Wende 3 [frostbite] auf die angegriffene Einheit an.“",
-        "russian": "+[bonushp][health] и «[strike]: накладывает 3 [frostbite] на атакованного бойца».",
-        "portuguese": "+[bonushp] de [health] e [strike]: aplica [frostbite] 3 à unidade atacada.'",
-        "chinese": "+[bonushp][health]，'[strike]：对被攻击的单位施加[frostbite] 3。"
+        "english": "+[bonushp][health] and '[strike]: Apply [frostbite] [charactertrigger0.effect0.status0.power].'",
+        "french": "+[bonushp][health] et « [strike]: Applique [frostbite] [charactertrigger0.effect0.status0.power] ».",
+        "german": "+[bonushp][health] und „[strike]: Wende [frostbite] an [charactertrigger0.effect0.status0.power]“.",
+        "russian": "+[bonushp][health] и «[strike]: Накладывается [frostbite] [charactertrigger0.effect0.status0.power]».",
+        "portuguese": "+[bonushp][health] e '[strike]: Aplica [frostbite] [charactertrigger0.effect0.status0.power]'.",
+        "chinese": "+[bonushp][health]，“[strike]: 施加 [frostbite] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "+[bonushp][health] y «[strike]: Añade [frostbite] [charactertrigger0.effect0.status0.power]».",
+        "chinese_traditional": "+[bonushp][health]和「[strike]: 施加[frostbite][charactertrigger0.effect0.status0.power]」。",
+        "korean": "+[bonushp][health] 및 “[strike]: [frostbite] [charactertrigger0.effect0.status0.power] 효과를 적용합니다”.",
+        "japanese": "+[bonushp][health]および「[strike]: [frostbite] [charactertrigger0.effect0.status0.power]を付与する」。"
       },
       "trigger_upgrades": [
         "@MonsterColdstingSirenSynthesis.triggerUpgrades0"

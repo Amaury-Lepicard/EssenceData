@@ -10,12 +10,16 @@
     {
       "id": "MonsterUnstableInferySynthesis",
       "descriptions": {
-        "english": "[summon]: Deal 15 damage to enemy units.",
-        "french": "[summon]: Inflige 15 dégâts aux unités ennemies.",
-        "german": "[summon]: Füge gegnerischen Einheiten 15 Schaden zu.",
-        "russian": "[summon]: наносит 15 урона вражеским бойцам.",
-        "portuguese": "[summon]: causa 15 de dano às unidades inimigas.",
-        "chinese": "[summon]：对所有敌方单位造成 15 点伤害。"
+        "english": "[summon]: Deal [charactertrigger0.effect0.power] damage to enemy units.",
+        "french": "[summon]: Inflige <nobr>[charactertrigger0.effect0.power] DGT</nobr> aux unités ennemies.",
+        "german": "[summon]: Füge gegnerischen Einheiten [charactertrigger0.effect0.power] Schaden zu.",
+        "russian": "[summon]: Наносит [charactertrigger0.effect0.power] урона всем врагам.",
+        "portuguese": "[summon]: Causa [charactertrigger0.effect0.power] de dano às unidades inimigas.",
+        "chinese": "[summon]: 对所有敌方单位造成 [charactertrigger0.effect0.power] 点伤害。",
+        "spanish": "[summon]: Inflige [charactertrigger0.effect0.power] de daño a las unidades enemigas.",
+        "chinese_traditional": "[summon]: 對敵方單位造成[charactertrigger0.effect0.power]點傷害。",
+        "korean": "[summon]: 적 유닛들에게 [charactertrigger0.effect0.power]의 피해를 입힙니다.",
+        "japanese": "[summon]: 敵ユニットに[charactertrigger0.effect0.power]のダメージを与える。"
       },
       "trigger_upgrades": [
         "@MonsterUnstableInferySynthesis.triggerUpgrades0"

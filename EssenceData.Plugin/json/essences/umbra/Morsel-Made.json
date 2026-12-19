@@ -10,12 +10,16 @@
     {
       "id": "MonsterMorselMadeSynthesis",
       "descriptions": {
-        "english": "+[bonushp][health] and '<b>Hunger</b>: Feed on units with [eaten].'",
-        "french": "+[bonushp][health] et '<b>Faim</b> : Se nourrit des unités avec [eaten].'",
-        "german": "+[bonushp][health] und „<b>Hunger</b>: Verschlingt Einheiten mit [eaten]“",
-        "russian": "+[bonushp][health] и «<b>Голод</b>: поедает бойцов с [eaten]».",
-        "portuguese": "+[bonushp] de [health] e <b>Fome</b>: devora unidades com [eaten].",
-        "chinese": "+[bonushp][health]，'<b>饥饿</b>：立刻吞食带有[eaten]的单位。'"
+        "english": "+[bonushp][health] and '[EssenceData_hunger]: Feed on units with [eaten].'",
+        "french": "+[bonushp][health] et « [EssenceData_hunger]: Se nourrit des unités avec <b>Mangé</b> ».",
+        "german": "+[bonushp][health] und „[EssenceData_hunger]: Verschlingt Einheiten mit <b>Verschlungen</b>“.",
+        "russian": "+[bonushp][health] и «[EssenceData_hunger]: Поедает бойцов с [b]Сжиранием</b>».",
+        "portuguese": "+[bonushp][health] e '[EssenceData_hunger]: Devora unidades com <b>Devorado</b>'.",
+        "chinese": "+[bonushp][health]，“[EssenceData_hunger]: 吞食带有[eaten]的单位”。",
+        "spanish": "+[bonushp][health] y «[EssenceData_hunger]: Devora unidades con [eaten]».",
+        "chinese_traditional": "+[bonushp][health]和「[EssenceData_hunger]: 以擁有[eaten]的單位為食」。",
+        "korean": "+[bonushp][health] 및 “[EssenceData_hunger]: [eaten] 효과를 가진 유닛들을 먹습니다”.",
+        "japanese": "+[bonushp][health]および「[EssenceData_hunger]: [eaten]のユニットを捕食する」。"
       },
       "trigger_upgrades": [
         "@MonsterMorselMadeSynthesis.triggerUpgrades0"

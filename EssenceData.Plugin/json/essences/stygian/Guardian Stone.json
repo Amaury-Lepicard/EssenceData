@@ -10,12 +10,16 @@
     {
       "id": "MonsterTotemHealingSynthesis",
       "descriptions": {
-        "english": "[bonusdamage][attack] and '[incant]: Apply [armor] 1 to friendly units.'",
-        "french": "[bonusdamage][attack] et '[incant]: Confère [armor] 1 aux unités alliées.'",
-        "german": "[bonusdamage][attack] und „[incant]: Wende 1 [armor] auf verbündete Einheiten an.",
-        "russian": "[bonusdamage][attack] и «[incant]: дает союзникам 1 [armor]».",
-        "portuguese": "[bonusdamage] de [attack] e [incant]: concede [armor] 1 às unidades aliadas.",
-        "chinese": "[bonusdamage][attack]，'[incant]：使所有友方单位获得[armor] 1。'"
+        "english": "[bonusdamage][attack] and '[incant]: Apply [armor] [charactertrigger0.effect0.status0.power] to friendly units.'",
+        "french": "[bonusdamage][attack] et « [incant]: Confère [armor] [charactertrigger0.effect0.status0.power] aux unités alliées ».",
+        "german": "[bonusdamage][attack] und „[incant]: Wende [charactertrigger0.effect0.status0.power] [armor] auf verbündete Einheiten an“.",
+        "russian": "[bonusdamage][attack] и «[incant]: На союзников накладывается [armor] х[charactertrigger0.effect0.status0.power]».",
+        "portuguese": "[bonusdamage][attack] e '[incant]: Concede [armor] [charactertrigger0.effect0.status0.power] às unidades aliadas'.",
+        "chinese": "[bonusdamage][attack]，“[incant]: 使友方单位获得[armor] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "[bonusdamage][attack] y «[incant]: Añade [armor] [charactertrigger0.effect0.status0.power] a las unidades aliadas».",
+        "chinese_traditional": "[bonusdamage][attack]和「[incant]: 對友方單位施加[armor][charactertrigger0.effect0.status0.power]」。",
+        "korean": "[bonusdamage][attack] 및 “[incant]: 아군 유닛들에게 [armor] [charactertrigger0.effect0.status0.power] 효과를 적용합니다”.",
+        "japanese": "[bonusdamage][attack]および「[incant]: 味方ユニットに[armor] [charactertrigger0.effect0.status0.power]を付与する」。"
       },
       "trigger_upgrades": [
         "@MonsterTotemHealingSynthesis.triggerUpgrades0"

@@ -10,12 +10,16 @@
     {
       "id": "MonsterFirstOfKinSynthesis",
       "descriptions": {
-        "english": "<b>Etch</b>: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].",
-        "french": "<b>Gravure</b> : +[charactertrigger0.effect0.upgrade.bonusdamage][attack].",
-        "german": "<b>Schnitzen</b>: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].",
-        "russian": "<b>Резьба</b>: дает +[charactertrigger0.effect0.upgrade.bonusdamage][attack].",
-        "portuguese": "<b>Entalhar</b>: +[charactertrigger0.effect0.upgrade.bonusdamage] de [attack].",
-        "chinese": "<b>蚀刻</b>：+[charactertrigger0.effect0.upgrade.bonusdamage][attack]。"
+        "english": "[EssenceData_etch]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].",
+        "french": "[EssenceData_etch]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].",
+        "german": "[EssenceData_etch]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].",
+        "russian": "[EssenceData_etch]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].",
+        "portuguese": "[EssenceData_etch]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].",
+        "chinese": "[EssenceData_etch]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]。",
+        "spanish": "[EssenceData_etch]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].",
+        "chinese_traditional": "[EssenceData_etch]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]。",
+        "korean": "[EssenceData_etch]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].",
+        "japanese": "[EssenceData_etch]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]。"
       },
       "trigger_upgrades": [
         "@MonsterFirstOfKinSynthesis.triggerUpgrades0"

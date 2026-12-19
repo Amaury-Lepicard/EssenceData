@@ -10,12 +10,16 @@
     {
       "id": "AlphaFiendSynthesis",
       "descriptions": {
-        "english": "+[bonussize][size] and '[strike]: +5[attack].'",
-        "french": "+[bonussize][size] et '[strike]: +5[attack].'",
-        "german": "+[bonussize][size] und „[strike]: +5[attack].“",
-        "russian": "+[bonussize][size] и «[strike]: +5[attack]».",
-        "portuguese": "+[bonussize] de [size] e [strike]: +5 de [attack].",
-        "chinese": "+[bonussize][size]，'[strike]： +5[attack]。'"
+        "english": "+[bonussize][size] and '[strike]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].'",
+        "french": "+[bonussize][size] et « [strike]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] ».",
+        "german": "+[bonussize][size] und „[strike]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]“.",
+        "russian": "+[bonussize][size] и «[strike]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]».",
+        "portuguese": "+[bonussize][size] e '[strike]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]'.",
+        "chinese": "+[bonussize][size]，“[strike]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]”。",
+        "spanish": "+[bonussize][size] y «[strike]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]».",
+        "chinese_traditional": "+[bonussize][size]和「[strike]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]」。",
+        "korean": "+[bonussize][size] 및 “[strike]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]”.",
+        "japanese": "+[bonussize][size]および「[strike]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]」。"
       },
       "trigger_upgrades": [
         "@AlphaFiendSynthesis.triggerUpgrades0"

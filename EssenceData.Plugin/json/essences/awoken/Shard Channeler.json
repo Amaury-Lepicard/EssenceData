@@ -10,12 +10,16 @@
     {
       "id": "ShardChannelerSynthesis",
       "descriptions": {
-        "english": "[spikes] 5 and '[resolve]: Apply [spikes] 2 to friendly units.'",
-        "french": "[spikes] 5 et '[resolve]: Confère [spikes] 2 aux unités alliées.'",
-        "german": "5 [spikes] und „[resolve]: Wende 2 [spikes] auf verbündete Einheiten an.“",
-        "russian": "5 [spikes] и «[resolve]: дает союзникам 2 слоя [spikes]».",
-        "portuguese": "[spikes] 5 e [resolve]: concede [spikes] 2 às unidades aliadas.",
-        "chinese": "[spikes] 5，'[resolve]：使所有友方单位获得[spikes] 2。'"
+        "english": "[spikes] [status0.power] and '[resolve]: Apply [spikes] [charactertrigger0.effect0.status0.power] to friendly units.'",
+        "french": "[spikes] [status0.power] et « [resolve]: Confère [spikes] [charactertrigger0.effect0.status0.power] aux unités alliées ».",
+        "german": "[spikes] [status0.power] und „[resolve]: Wende [charactertrigger0.effect0.status0.power] [spikes] auf verbündete Einheiten an“.",
+        "russian": "[spikes] [status0.power] и «[resolve]: На союзников накладывается [spikes] х[charactertrigger0.effect0.status0.power]».",
+        "portuguese": "[spikes] [status0.power] e '[resolve]: Concede [spikes] [charactertrigger0.effect0.status0.power] às unidades aliadas'.",
+        "chinese": "[spikes] [status0.power]，“[resolve]: 使友方单位获得[spikes] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "[spikes] [status0.power] y «[resolve]: Añade [spikes] [charactertrigger0.effect0.status0.power] a las unidades aliadas».",
+        "chinese_traditional": "[spikes] [status0.power]和「[resolve]: 對友方單位施加[spikes][charactertrigger0.effect0.status0.power]」。",
+        "korean": "[spikes] [status0.power] 및 “[resolve]: 아군 유닛들에게 [spikes] [charactertrigger0.effect0.status0.power] 효과를 적용합니다”.",
+        "japanese": "[spikes] [status0.power]および「[resolve]: 味方ユニットに[spikes] [charactertrigger0.effect0.status0.power]を付与する」。"
       },
       "status_effect_upgrades": [
         {

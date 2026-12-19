@@ -10,12 +10,16 @@
     {
       "id": "MonsterGlareminderSynthesis",
       "descriptions": {
-        "english": "+[bonushp][health] and '<b>Etch</b>: Apply [corruptpoison] [charactertrigger0.effect0.status0.power] to enemy units.'",
-        "french": "+[bonushp][health] et '<b>Gravure</b> : Inflige [corruptpoison] [charactertrigger0.effect0.status0.power] aux unités ennemies.'",
-        "german": "+[bonushp][health] und „<b>Schnitzen</b>: Wende [charactertrigger0.effect0.status0.power] [corruptpoison] auf gegnerische Einheiten an.“",
-        "russian": "+[bonushp][health] и «<b>Резьба</b>: накладывает на вражеских бойцов [charactertrigger0.effect0.status0.power] заряда [corruptpoison]».",
-        "portuguese": "+[bonushp] de [health] e <b>Entalhar</b>: aplica [corruptpoison] [charactertrigger0.effect0.status0.power] às unidades inimigas.",
-        "chinese": "+[bonushp][health]，'<b>蚀刻</b>：对所有敌方单位施加[corruptpoison] [charactertrigger0.effect0.status0.power]。'"
+        "english": "+[bonushp][health] and '[EssenceData_etch]: Apply [corruptpoison] [charactertrigger0.effect0.status0.power] to enemy units.'",
+        "french": "+[bonushp][health] et « [EssenceData_etch]: Inflige [corruptpoison] [charactertrigger0.effect0.status0.power] aux unités ennemies ».",
+        "german": "+[bonushp][health] und „[EssenceData_etch]: Wende [charactertrigger0.effect0.status0.power] [corruptpoison] auf gegnerische Einheiten an“.",
+        "russian": "+[bonushp][health] и «[EssenceData_etch]: Накладывает [corruptpoison] х[charactertrigger0.effect0.status0.power] на всех врагов».",
+        "portuguese": "+[bonushp][health] e '[EssenceData_etch]: Causa [corruptpoison] [charactertrigger0.effect0.status0.power] às unidades inimigas'.",
+        "chinese": "+[bonushp][health]，“[EssenceData_etch]: 对所有敌方单位施加[corruptpoison] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "+[bonushp][health] y «[EssenceData_etch]: Añade [corruptpoison] [charactertrigger0.effect0.status0.power] a las unidades enemigas».",
+        "chinese_traditional": "+[bonushp][health]和「[EssenceData_etch]: 對敵方單位施加[corruptpoison][charactertrigger0.effect0.status0.power]」。",
+        "korean": "+[bonushp][health] 및 “[EssenceData_etch]: 적 유닛들에게 [corruptpoison] [charactertrigger0.effect0.status0.power] 효과를 적용합니다”.",
+        "japanese": "+[bonushp][health]および「[EssenceData_etch]: 敵ユニットに[corruptpoison] [charactertrigger0.effect0.status0.power]を付与する」。"
       },
       "trigger_upgrades": [
         "@MonsterGlareminderSynthesis.triggerUpgrades0"

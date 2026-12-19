@@ -10,12 +10,16 @@
     {
       "id": "MonsterFrozenTotemSynthesis",
       "descriptions": {
-        "english": "+[costreductionabs][ember] and '[incant]: Apply [sap] 1 to enemy units.'",
-        "french": "+[costreductionabs][ember] et [incant]: inflige [sap] 1 aux unités ennemies.",
-        "german": "+[costreductionabs][ember] und „[incant]: Wende 1 [sap] auf gegnerische Einheiten an.“",
-        "russian": "+[costreductionabs][ember] и «[incant]: накладывает на вражеских бойцов 1 [sap]».",
-        "portuguese": "+[costreductionabs] de [ember] e [incant]: aplica [sap] 1 às unidades inimigas.'",
-        "chinese": "+[costreductionabs][ember]，'[incant]：对所有敌方单位施加[sap] 1。'"
+        "english": "[costreduction][ember] and '[incant]: Apply [sap] [charactertrigger0.effect0.status0.power] to enemy units.'",
+        "french": "[costreduction][ember] et « [incant]: Inflige [sap] [charactertrigger0.effect0.status0.power] aux unités ennemies ».",
+        "german": "[costreduction][ember] und „[incant]: Wende [charactertrigger0.effect0.status0.power] [sap] auf gegnerische Einheiten an“.",
+        "russian": "[costreduction][ember] и «[incant]: Накладывает [sap] х[charactertrigger0.effect0.status0.power] на всех врагов».",
+        "portuguese": "[costreduction][ember] e '[incant]: Causa [sap] [charactertrigger0.effect0.status0.power] às unidades inimigas'.",
+        "chinese": "[costreduction][ember]，“[incant]: 对所有敌方单位施加[sap] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "[costreduction][ember] y «[incant]: Añade [sap] [charactertrigger0.effect0.status0.power] a las unidades enemigas».",
+        "chinese_traditional": "[costreduction][ember]和「[incant]: 對敵方單位施加[sap][charactertrigger0.effect0.status0.power]」。",
+        "korean": "[costreduction][ember] 및 “[incant]: 적 유닛들에게 [sap] [charactertrigger0.effect0.status0.power] 효과를 적용합니다”.",
+        "japanese": "[costreduction][ember]および「[incant]: 敵ユニットに[sap] [charactertrigger0.effect0.status0.power]を付与する」。"
       },
       "trigger_upgrades": [
         "@MonsterFrozenTotemSynthesis.triggerUpgrades0"
