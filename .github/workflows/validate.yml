@@ -6,11 +6,13 @@ on:
       - main
     paths:
       - EssenceData.Plugin/json/**
+      - .github/workflows/validate.yml
   pull_request:
     branches:
       - main
     paths:
       - EssenceData.Plugin/json/**
+      - .github/workflows/validate.yml
 
 jobs:
   validate:
@@ -18,10 +20,13 @@ jobs:
 
     steps:
     - name: Checkout repository
-      uses: actions/checkout@v4
+      uses: actions/checkout@v5
 
     - name: Install check-jsonschema
-      run: pip install check-jsonschema
+      run: pip install check-jsonschema json5
 
     - name: Validate JSON Schema
-      run: check-jsonschema EssenceData.Plugin/json/**/*.json --schemafile=https://raw.githubusercontent.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/refs/heads/main/schemas/base.json
+      shell: bash
+      run: |
+        shopt -s globstar
+        check-jsonschema --force-filetype json5 EssenceData.Plugin/json/**/*.json --schemafile https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json
