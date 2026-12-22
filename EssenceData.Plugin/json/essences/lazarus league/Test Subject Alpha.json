@@ -10,16 +10,16 @@
     {
       "id": "MonsterTestSubjectAlphaSynthesis",
       "descriptions": {
-        "english": "[bonusdamage][attack], [costreduction][ember], [quick], and [{\"id\"=>\"@skewer\", \"mod_reference\"=>\"Conductor\"}] [status1.power].",
-        "french": "[bonusdamage][attack], [costreduction][ember], [quick] et [{\"id\"=>\"@skewer\", \"mod_reference\"=>\"Conductor\"}] [status1.power].",
-        "german": "[bonusdamage][attack], [costreduction][ember], [quick] und [{\"id\"=>\"@skewer\", \"mod_reference\"=>\"Conductor\"}] [status1.power].",
-        "russian": "[bonusdamage][attack], [costreduction][ember], [quick] и [{\"id\"=>\"@skewer\", \"mod_reference\"=>\"Conductor\"}] [status1.power].",
-        "portuguese": "[bonusdamage][attack], [costreduction][ember], [quick] e [{\"id\"=>\"@skewer\", \"mod_reference\"=>\"Conductor\"}] [status1.power].",
-        "chinese": "[bonusdamage][attack]，[costreduction][ember]，[quick]，[{\"id\"=>\"@skewer\", \"mod_reference\"=>\"Conductor\"}] [status1.power]。",
-        "spanish": "[bonusdamage][attack], [costreduction][ember], [quick] y [{\"id\"=>\"@skewer\", \"mod_reference\"=>\"Conductor\"}] [status1.power].",
-        "chinese_traditional": "[bonusdamage][attack]、[costreduction][ember]、[quick]和[{\"id\"=>\"@skewer\", \"mod_reference\"=>\"Conductor\"}] [status1.power]。",
-        "korean": "[bonusdamage][attack], [costreduction][ember], [quick] 및 [{\"id\"=>\"@skewer\", \"mod_reference\"=>\"Conductor\"}] [status1.power].",
-        "japanese": "[bonusdamage][attack]、[costreduction][ember]、[quick]、および[{\"id\"=>\"@skewer\", \"mod_reference\"=>\"Conductor\"}] [status1.power]。"
+        "english": "[bonusdamage][attack], +[costreductionabs][ember], [quick], and [Conductor_skewer] [status1.power].",
+        "french": "[bonusdamage][attack], +[costreductionabs][ember], [quick] et [Conductor_skewer] [status1.power].",
+        "german": "[bonusdamage][attack], +[costreductionabs][ember], [quick] und [Conductor_skewer] [status1.power].",
+        "russian": "[bonusdamage][attack], +[costreductionabs][ember], [quick] и [Conductor_skewer] [status1.power].",
+        "portuguese": "[bonusdamage][attack], +[costreductionabs][ember], [quick] e [Conductor_skewer] [status1.power].",
+        "chinese": "[bonusdamage][attack]，+[costreductionabs][ember]，[quick]，[Conductor_skewer] [status1.power]。",
+        "spanish": "[bonusdamage][attack], +[costreductionabs][ember], [quick] y [Conductor_skewer] [status1.power].",
+        "chinese_traditional": "[bonusdamage][attack]、+[costreductionabs][ember]、[quick]和[Conductor_skewer] [status1.power]。",
+        "korean": "[bonusdamage][attack], +[costreductionabs][ember], [quick] 및 [Conductor_skewer] [status1.power].",
+        "japanese": "[bonusdamage][attack]、+[costreductionabs][ember]、[quick]、および[Conductor_skewer] [status1.power]。"
       },
       "bonus_damage": -10,
       "cost_reduction": -1,

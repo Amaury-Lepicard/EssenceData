@@ -10,16 +10,16 @@
     {
       "id": "MonsterAvengerSynthesis",
       "descriptions": {
-        "english": "+[bonushp][health], [costreduction][ember], and '[revenge]: Apply [meleeweakness] [charactertrigger0.effect0.status0.power] to the attacker.'",
-        "french": "+[bonushp][health], [costreduction][ember] et « [revenge]: Inflige [meleeweakness] [charactertrigger0.effect0.status0.power] à l'attaquant ».",
-        "german": "+[bonushp][health], [costreduction][ember] und „[revenge]: Wende [meleeweakness] [charactertrigger0.effect0.status0.power] auf den Angreifer an“.",
-        "russian": "+[bonushp][health], [costreduction][ember] и «[revenge]: Накладывает на атакующего [meleeweakness] х[charactertrigger0.effect0.status0.power]».",
-        "portuguese": "+[bonushp][health], [costreduction][ember] e '[revenge]: Aplica [meleeweakness] [charactertrigger0.effect0.status0.power] ao atacante'.",
-        "chinese": "+[bonushp][health]，[costreduction][ember]，“[revenge]: 对攻击者施加 [meleeweakness] [charactertrigger0.effect0.status0.power]”。",
-        "spanish": "+[bonushp][health], [costreduction][ember] y «[revenge]: Añade [meleeweakness] [charactertrigger0.effect0.status0.power] al atacante».",
-        "chinese_traditional": "+[bonushp][health]、[costreduction][ember]和「[revenge]: 對攻擊者施加[meleeweakness][charactertrigger0.effect0.status0.power]」。",
-        "korean": "+[bonushp][health], [costreduction][ember] 및 “[revenge]: 공격자에 [meleeweakness] [charactertrigger0.effect0.status0.power] 효과를 적용합니다”.",
-        "japanese": "+[bonushp][health]、[costreduction][ember]、および「[revenge]: 攻撃者に[meleeweakness] [charactertrigger0.effect0.status0.power]を付与する」。"
+        "english": "+[bonushp][health], +[costreductionabs][ember], and '[revenge]: Apply [meleeweakness] [charactertrigger0.effect0.status0.power] to the attacker.'",
+        "french": "+[bonushp][health], +[costreductionabs][ember] et « [revenge]: Inflige [meleeweakness] [charactertrigger0.effect0.status0.power] à l'attaquant ».",
+        "german": "+[bonushp][health], +[costreductionabs][ember] und „[revenge]: Wende [meleeweakness] [charactertrigger0.effect0.status0.power] auf den Angreifer an“.",
+        "russian": "+[bonushp][health], +[costreductionabs][ember] и «[revenge]: Накладывает на атакующего [meleeweakness] х[charactertrigger0.effect0.status0.power]».",
+        "portuguese": "+[bonushp][health], +[costreductionabs][ember] e '[revenge]: Aplica [meleeweakness] [charactertrigger0.effect0.status0.power] ao atacante'.",
+        "chinese": "+[bonushp][health]，+[costreductionabs][ember]，“[revenge]: 对攻击者施加 [meleeweakness] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "+[bonushp][health], +[costreductionabs][ember] y «[revenge]: Añade [meleeweakness] [charactertrigger0.effect0.status0.power] al atacante».",
+        "chinese_traditional": "+[bonushp][health]、+[costreductionabs][ember]和「[revenge]: 對攻擊者施加[meleeweakness][charactertrigger0.effect0.status0.power]」。",
+        "korean": "+[bonushp][health], +[costreductionabs][ember] 및 “[revenge]: 공격자에 [meleeweakness] [charactertrigger0.effect0.status0.power] 효과를 적용합니다”.",
+        "japanese": "+[bonushp][health]、+[costreductionabs][ember]、および「[revenge]: 攻撃者に[meleeweakness] [charactertrigger0.effect0.status0.power]を付与する」。"
       },
       "bonus_hp": 20,
       "cost_reduction": -1,

@@ -30,15 +30,15 @@
   ],
   "cards": [
     {
-      "id": "HotHeadSythesisAbility",
+      "id": "HotHeadSynthesisAbility",
       "names": {
-        "english": "Ember breath",
-        "french": "Souffle de braise",
+        "english": "Ember Breath",
+        "french": "Souffle de Braise",
         "german": "Glutatem",
         "russian": "Дыхание углей",
-        "portuguese": "Sopro de brasa",
+        "portuguese": "Sopro de Brasa",
         "chinese": "余烬吐息",
-        "spanish": "Aliento de brasas",
+        "spanish": "Aliento de Brasas",
         "chinese_traditional": "餘燼吐息",
         "korean": "잿불 숨결",
         "japanese": "残り火の吐息"

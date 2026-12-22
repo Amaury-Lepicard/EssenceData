@@ -10,16 +10,16 @@
     {
       "id": "ConsumerOfCrownsSynthesis",
       "descriptions": {
-        "english": "+[bonusdamage][attack], +[bonushp][health], and +[costreduction][ember].",
-        "french": "+[bonusdamage][attack], +[bonushp][health] et +[costreduction][ember].",
-        "german": "+[bonusdamage][attack], +[bonushp][health] und +[costreduction][ember].",
-        "russian": "+[bonusdamage][attack], +[bonushp][health] и +[costreduction][ember].",
-        "portuguese": "+[bonusdamage][attack], +[bonushp][health] e +[costreduction][ember].",
-        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，+[costreduction][ember]。",
-        "spanish": "+[bonusdamage][attack], +[bonushp][health] y +[costreduction][ember].",
-        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]和+[costreduction][ember]。",
-        "korean": "+[bonusdamage][attack], +[bonushp][health] 및 +[costreduction][ember].",
-        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、および+[costreduction][ember]。"
+        "english": "+[bonusdamage][attack], +[bonushp][health], and -[costreduction][ember].",
+        "french": "+[bonusdamage][attack], +[bonushp][health] et -[costreduction][ember].",
+        "german": "+[bonusdamage][attack], +[bonushp][health] und -[costreduction][ember].",
+        "russian": "+[bonusdamage][attack], +[bonushp][health] и -[costreduction][ember].",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health] e -[costreduction][ember].",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，-[costreduction][ember]。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health] y -[costreduction][ember].",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]和-[costreduction][ember]。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health] 및 -[costreduction][ember].",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、および-[costreduction][ember]。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

@@ -32,6 +32,36 @@
       }
     },
     {
+      "key": "onroundstart",
+      "texts": {
+        "english": "<b>Turn Start</b>",
+        "french": "<b>Début du tour</b>",
+        "german": "<b>Beginn des Zuges</b>",
+        "russian": "<b>Начало хода</b>",
+        "portuguese": "<b>Início do Turno</b>",
+        "chinese": "<b>回合开始</b>",
+        "spanish": "<b>Inicio del turno</b>",
+        "chinese_traditional": "<b>回合開始</b>",
+        "korean": "<b>턴 시작</b>",
+        "japanese": "<b>ターン開始</b>"
+      }
+    },
+    {
+      "key": "bloodshed",
+      "texts": {
+        "english": "<b>Bloodshed</b>",
+        "french": "<b>Effusion de sang</b>",
+        "german": "<b>Blutvergießen</b>",
+        "russian": "<b>Бойня</b>",
+        "portuguese": "<b>Derramamento de Sangue</b>",
+        "chinese": "<b>流血</b>",
+        "spanish": "<b>Sangría</b>",
+        "chinese_traditional": "<b>流血</b>",
+        "korean": "<b>유혈</b>",
+        "japanese": "<b>虐殺</b>"
+      }
+    },
+    {
       "key": "endofturn",
       "texts": {
         "english": "<b>End of Turn</b>",
@@ -132,6 +162,5 @@
         "chinese": "精华"
       }
     }
-
   ]
 }

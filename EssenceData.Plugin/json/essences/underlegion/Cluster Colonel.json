@@ -39,16 +39,16 @@
     {
       "id": "MonsterClusterColonel.triggers0",
       "descriptions": {
-        "english": "[spawn] [effect0.power].",
-        "french": "<b>Génère</b> [effect0.power].",
-        "german": "[spawn] [effect0.power].",
-        "russian": "[spawn] х[effect0.power].",
-        "portuguese": "[spawn] [effect0.power].",
-        "chinese": "[spawn] [effect0.power]。",
-        "spanish": "[spawn] [effect0.power].",
-        "chinese_traditional": "[spawn][effect0.power]。",
-        "korean": "[spawn] [effect0.power].",
-        "japanese": "[spawn] [effect0.power]。"
+        "english": "[spawn] [effect0.status0.power].",
+        "french": "<b>Génère</b> [effect0.status0.power].",
+        "german": "[spawn] [effect0.status0.power].",
+        "russian": "[spawn] х[effect0.status0.power].",
+        "portuguese": "[spawn] [effect0.status0.power].",
+        "chinese": "[spawn] [effect0.status0.power]。",
+        "spanish": "[spawn] [effect0.status0.power].",
+        "chinese_traditional": "[spawn][effect0.status0.power]。",
+        "korean": "[spawn] [effect0.status0.power].",
+        "japanese": "[spawn] [effect0.status0.power]。"
       },
       "trigger": "post_combat",
       "effects": [
@@ -63,7 +63,7 @@
       "target_mode": "room",
       "target_team": "both",
       "target_subtype": "SubtypesData_Horde",
-      "param_character": "@MonsterFunguy",
+      "param_character": "MonsterFunguy",
       "param_status_effects": [
         {
           "status": "horde",

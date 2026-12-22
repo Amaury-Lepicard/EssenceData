@@ -61,7 +61,7 @@
   ],
   "effects": [
     {
-      "id": "@MonsterSeleneAcolyte.triggers0.effects0",
+      "id": "MonsterSeleneAcolyte.triggers0.effects0",
       "name": "CardEffectAddStatusEffect",
       "target_mode": "self",
       "param_status_effects": [

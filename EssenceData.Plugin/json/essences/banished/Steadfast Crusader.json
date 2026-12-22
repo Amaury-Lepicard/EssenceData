@@ -26,22 +26,5 @@
       "show_description_on_cards": false,
       "ability_upgrade": "SlamAbility"
     }
-  ],
-  "cards": [
-    {
-      "id": "SlamAbility",
-      "names": {
-        "english": "Slam",
-        "french": "Ruée",
-        "german": "Schlag",
-        "russian": "Рывок",
-        "portuguese": "Investida",
-        "chinese": "猛击",
-        "spanish": "Carga",
-        "chinese_traditional": "猛擊",
-        "korean": "충돌",
-        "japanese": "叩きつけ"
-      }
-    }
   ]
 }

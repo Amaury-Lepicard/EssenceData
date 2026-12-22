@@ -10,16 +10,16 @@
     {
       "id": "MonsterLunarPriestessSynthesis",
       "descriptions": {
-        "english": "[]: [phase].",
-        "french": "[]: [phase].",
-        "german": "[]: [phase].",
-        "russian": "[]: [phase].",
-        "portuguese": "[]: [phase].",
-        "chinese": "[]: [phase]。",
-        "spanish": "[]: [phase].",
-        "chinese_traditional": "[]: [phase]。",
-        "korean": "[]: [phase].",
-        "japanese": "[]: [phase]。"
+        "english": "[EssenceData_onroundstart]: [phase].",
+        "french": "[EssenceData_onroundstart]: [phase].",
+        "german": "[EssenceData_onroundstart]: [phase].",
+        "russian": "[EssenceData_onroundstart]: [phase].",
+        "portuguese": "[EssenceData_onroundstart]: [phase].",
+        "chinese": "[EssenceData_onroundstart]: [phase]。",
+        "spanish": "[EssenceData_onroundstart]: [phase].",
+        "chinese_traditional": "[EssenceData_onroundstart]: [phase]。",
+        "korean": "[EssenceData_onroundstart]: [phase].",
+        "japanese": "[EssenceData_onroundstart]: [phase]。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

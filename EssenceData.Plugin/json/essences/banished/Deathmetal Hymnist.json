@@ -28,10 +28,7 @@
         }
       ],
       "hide_icon_on_card": true,
-      "show_description_on_cards": false,
-      "trigger_upgrades": [
-        "@MonsterHymnist.triggers0"
-      ]
+      "show_description_on_cards": false
     }
   ]
 }

@@ -10,16 +10,16 @@
     {
       "id": "MonsterReformingOozeSynthesis",
       "descriptions": {
-        "english": "[reanimate] [status0.power] and '[reanimated]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].'",
-        "french": "[reanimate] [status0.power] et « [reanimated]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] ».",
-        "german": "[reanimate] [status0.power] und „[reanimated]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]“.",
-        "russian": "[reanimate] [status0.power] и «[reanimated]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]».",
-        "portuguese": "[reanimate] [status0.power] e '[reanimated]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]'.",
-        "chinese": "[reanimate] [status0.power]，“[reanimated]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]”。",
-        "spanish": "[reanimate] [status0.power] y «[reanimated]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]».",
-        "chinese_traditional": "[reanimate] [status0.power]和「[reanimated]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]」。",
-        "korean": "[reanimate] [status0.power] 및 “[reanimated]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]”.",
-        "japanese": "[reanimate] [status0.power]および「[reanimated]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]」。"
+        "english": "[undying] [status0.power] and '[reanimated]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].'",
+        "french": "[undying] [status0.power] et « [reanimated]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] ».",
+        "german": "[undying] [status0.power] und „[reanimated]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]“.",
+        "russian": "[undying] [status0.power] и «[reanimated]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]».",
+        "portuguese": "[undying] [status0.power] e '[reanimated]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]'.",
+        "chinese": "[undying] [status0.power]，“[reanimated]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]”。",
+        "spanish": "[undying] [status0.power] y «[reanimated]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]».",
+        "chinese_traditional": "[undying] [status0.power]和「[reanimated]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]」。",
+        "korean": "[undying] [status0.power] 및 “[reanimated]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]”.",
+        "japanese": "[undying] [status0.power]および「[reanimated]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]」。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

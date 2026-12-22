@@ -10,16 +10,16 @@
     {
       "id": "MonsterBurdenedDiscipleSynthesis",
       "descriptions": {
-        "english": "+[bonusdamage][attack], +[bonushp][health], [restricted], '[revenge]: Reduce [cooldown] by [charactertrigger0.effect0.status0.power].', and '[ability]: Sow Suffering'.",
-        "french": "+[bonusdamage][attack], +[bonushp][health], [restricted], « [revenge]: Réduit le [cooldown] de [charactertrigger0.effect0.status0.power]. » et « [ability]: Germes de souffrance ».",
-        "german": "+[bonusdamage][attack], +[bonushp][health], [restricted], „[revenge]: Verringert [cooldown] um [charactertrigger0.effect0.status0.power].“ und „[ability]: Leid säen“.",
-        "russian": "+[bonusdamage][attack], +[bonushp][health], [restricted], «[revenge]: [cooldown] уменьшается на [charactertrigger0.effect0.status0.power].» и «[ability]: Семя страданий».",
-        "portuguese": "+[bonusdamage][attack], +[bonushp][health], [restricted], '[revenge]: Reduz o [cooldown] em [charactertrigger0.effect0.status0.power].' e '[ability]: Semear Sofrimento'.",
-        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，[restricted]，“[revenge]: [cooldown] 缩短 [charactertrigger0.effect0.status0.power]。”，“[ability]: 播种痛苦”。",
-        "spanish": "+[bonusdamage][attack], +[bonushp][health], [restricted], «[revenge]: Reduce el [cooldown] en [charactertrigger0.effect0.status0.power].» y «[ability]: Sembrar sufrimiento».",
-        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]、[restricted]、「[revenge]: [cooldown]減少[charactertrigger0.effect0.status0.power]。」和「[ability]: 散播苦難」。",
-        "korean": "+[bonusdamage][attack], +[bonushp][health], [restricted], “[revenge]: [cooldown]이 [charactertrigger0.effect0.status0.power]만큼 감소합니다.” 및 “[ability]: 고통 전파”.",
-        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、[restricted]、「[revenge]: [cooldown]を[charactertrigger0.effect0.status0.power]減少させる。」、および「[ability]: 苦痛の種」。"
+        "english": "+[bonusdamage][attack], +[bonushp][health], [suppressed], '[revenge]: Reduce [cooldown] by [charactertrigger0.effect0.status0.power].', and '[ability]: Sow Suffering'.",
+        "french": "+[bonusdamage][attack], +[bonushp][health], [suppressed], « [revenge]: Réduit le [cooldown] de [charactertrigger0.effect0.status0.power]. » et « [ability]: Germes de souffrance ».",
+        "german": "+[bonusdamage][attack], +[bonushp][health], [suppressed], „[revenge]: Verringert [cooldown] um [charactertrigger0.effect0.status0.power].“ und „[ability]: Leid säen“.",
+        "russian": "+[bonusdamage][attack], +[bonushp][health], [suppressed], «[revenge]: [cooldown] уменьшается на [charactertrigger0.effect0.status0.power].» и «[ability]: Семя страданий».",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health], [suppressed], '[revenge]: Reduz o [cooldown] em [charactertrigger0.effect0.status0.power].' e '[ability]: Semear Sofrimento'.",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，[suppressed]，“[revenge]: [cooldown] 缩短 [charactertrigger0.effect0.status0.power]。”，“[ability]: 播种痛苦”。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health], [suppressed], «[revenge]: Reduce el [cooldown] en [charactertrigger0.effect0.status0.power].» y «[ability]: Sembrar sufrimiento».",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]、[suppressed]、「[revenge]: [cooldown]減少[charactertrigger0.effect0.status0.power]。」和「[ability]: 散播苦難」。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health], [suppressed], “[revenge]: [cooldown]이 [charactertrigger0.effect0.status0.power]만큼 감소합니다.” 및 “[ability]: 고통 전파”.",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、[suppressed]、「[revenge]: [cooldown]を[charactertrigger0.effect0.status0.power]減少させる。」、および「[ability]: 苦痛の種」。"
       },
       "bonus_damage": 40,
       "bonus_hp": 10,
@@ -35,23 +35,6 @@
         }
       ],
       "ability_upgrade": "GrimDiscipleAbility"
-    }
-  ],
-  "cards": [
-    {
-      "id": "GrimDiscipleAbility",
-      "names": {
-        "english": "Sow Suffering",
-        "french": "Germes de souffrance",
-        "german": "Leid säen",
-        "russian": "Семя страданий",
-        "portuguese": "Semear Sofrimento",
-        "chinese": "播种痛苦",
-        "spanish": "Sembrar sufrimiento",
-        "chinese_traditional": "散播苦難",
-        "korean": "고통 전파",
-        "japanese": "苦痛の種"
-      }
     }
   ],
   "character_triggers": [

@@ -10,20 +10,19 @@
     {
       "id": "MonsterGreedDragonSynthesis",
       "descriptions": {
-        "english": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], and '[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] and +[charactertrigger0.effect0.upgrade.bonushp][health] for each [dragonshoardicon].'",
-        "french": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] et « [summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] et +[charactertrigger0.effect0.upgrade.bonushp][health] pour chaque [dragonshoardicon] ».",
-        "german": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] und „[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] und +[charactertrigger0.effect0.upgrade.bonushp][health] pro [dragonshoardicon]“.",
-        "russian": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] и «[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] и +[charactertrigger0.effect0.upgrade.bonushp][health] за каждый [dragonshoardicon]».",
-        "portuguese": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] e '[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] e +[charactertrigger0.effect0.upgrade.bonushp][health] para cada [dragonshoardicon]'.",
-        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，+[bonussize][size]，“[summon]: 每有一个[dragonshoardicon]就+[charactertrigger0.effect0.upgrade.bonusdamage][attack]并+[charactertrigger0.effect0.upgrade.bonushp][health]”。",
-        "spanish": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] y «[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] y +[charactertrigger0.effect0.upgrade.bonushp][health] por cada [dragonshoardicon]».",
-        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]、+[bonussize][size]和「[summon]: 每個[dragonshoardicon]賦予+[charactertrigger0.effect0.upgrade.bonusdamage][attack]和+[charactertrigger0.effect0.upgrade.bonushp][health]」。",
-        "korean": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] 및 “[summon]: [dragonshoardicon] 하나당 +[charactertrigger0.effect0.upgrade.bonusdamage][attack] 및 +[charactertrigger0.effect0.upgrade.bonushp][health]”.",
-        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、+[bonussize][size]、および「[summon]: [dragonshoardicon]1つにつき、+[charactertrigger0.effect0.upgrade.bonusdamage][attack]と+[charactertrigger0.effect0.upgrade.bonushp][health]」。"
+        "english": "+[bonusdamage][attack], +[bonushp][health], and '[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] and +[charactertrigger0.effect0.upgrade.bonushp][health] for each [dragonshoardicon].'",
+        "french": "+[bonusdamage][attack], +[bonushp][health] et « [summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] et +[charactertrigger0.effect0.upgrade.bonushp][health] pour chaque [dragonshoardicon] ».",
+        "german": "+[bonusdamage][attack], +[bonushp][health] und „[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] und +[charactertrigger0.effect0.upgrade.bonushp][health] pro [dragonshoardicon]“.",
+        "russian": "+[bonusdamage][attack], +[bonushp][health] и «[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] и +[charactertrigger0.effect0.upgrade.bonushp][health] за каждый [dragonshoardicon]».",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health] e '[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] e +[charactertrigger0.effect0.upgrade.bonushp][health] para cada [dragonshoardicon]'.",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，“[summon]: 每有一个[dragonshoardicon]就+[charactertrigger0.effect0.upgrade.bonusdamage][attack]并+[charactertrigger0.effect0.upgrade.bonushp][health]”。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health] y «[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] y +[charactertrigger0.effect0.upgrade.bonushp][health] por cada [dragonshoardicon]».",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]和「[summon]: 每個[dragonshoardicon]賦予+[charactertrigger0.effect0.upgrade.bonusdamage][attack]和+[charactertrigger0.effect0.upgrade.bonushp][health]」。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health] 및 “[summon]: [dragonshoardicon] 하나당 +[charactertrigger0.effect0.upgrade.bonusdamage][attack] 및 +[charactertrigger0.effect0.upgrade.bonushp][health]”.",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、および「[summon]: [dragonshoardicon]1つにつき、+[charactertrigger0.effect0.upgrade.bonusdamage][attack]と+[charactertrigger0.effect0.upgrade.bonushp][health]」。"
       },
       "bonus_hp": 20,
       "bonus_damage": 10,
-      "bonus_size": 1,
       "hide_icon_on_card": true,
       "show_description_on_cards": false,
       "trigger_upgrades": [
@@ -62,7 +61,7 @@
       "id": "MonsterGreedDragon.triggers0.effects0",
       "name": "CardEffectAddCardUpgradeToUnitsPerDragonsHoard",
       "target_mode": "self",
-      "param_upgrade": "@GreedDragonSynnthesisSpawn_Upgrade",
+      "param_upgrade": "@GreedDragonSynthesisSpawn_Upgrade",
       "additional_tooltips": [
         "@MonsterGreedDragon.triggers0.effects0.additionalTooltips0"
       ]

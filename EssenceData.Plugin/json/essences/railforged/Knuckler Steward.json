@@ -10,16 +10,16 @@
     {
       "id": "MonsterKnucklerStewardSynthesis",
       "descriptions": {
-        "english": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember], and '[revenge]: Gain [burst] [charactertrigger0.effect0.status0.power].'",
-        "french": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember] et « [revenge]: Octroie [burst] [charactertrigger0.effect0.status0.power] ».",
-        "german": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember] und „[revenge]: Erhalte [burst] [charactertrigger0.effect0.status0.power]“.",
-        "russian": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember] и «[revenge]: Дается [burst] х[charactertrigger0.effect0.status0.power]».",
-        "portuguese": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember] e '[revenge]: Recebe [burst] [charactertrigger0.effect0.status0.power]'.",
-        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，[costreduction][ember]，“[revenge]: 获得 [burst] [charactertrigger0.effect0.status0.power]”。",
-        "spanish": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember] y «[revenge]: Añade [burst] [charactertrigger0.effect0.status0.power]».",
-        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]、[costreduction][ember]和「[revenge]: 獲得[burst][charactertrigger0.effect0.status0.power]」。",
-        "korean": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember] 및 “[revenge]: [burst] [charactertrigger0.effect0.status0.power] 효과를 획득합니다”.",
-        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、[costreduction][ember]、および「[revenge]: [burst] [charactertrigger0.effect0.status0.power]を得る」。"
+        "english": "+[bonusdamage][attack], +[bonushp][health], +[costreductionabs][ember], and '[revenge]: Gain [burst] [charactertrigger0.effect0.status0.power].'",
+        "french": "+[bonusdamage][attack], +[bonushp][health], +[costreductionabs][ember] et « [revenge]: Octroie [burst] [charactertrigger0.effect0.status0.power] ».",
+        "german": "+[bonusdamage][attack], +[bonushp][health], +[costreductionabs][ember] und „[revenge]: Erhalte [burst] [charactertrigger0.effect0.status0.power]“.",
+        "russian": "+[bonusdamage][attack], +[bonushp][health], +[costreductionabs][ember] и «[revenge]: Дается [burst] х[charactertrigger0.effect0.status0.power]».",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health], +[costreductionabs][ember] e '[revenge]: Recebe [burst] [charactertrigger0.effect0.status0.power]'.",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，+[costreductionabs][ember]，“[revenge]: 获得 [burst] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health], +[costreductionabs][ember] y «[revenge]: Añade [burst] [charactertrigger0.effect0.status0.power]».",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]、+[costreductionabs][ember]和「[revenge]: 獲得[burst][charactertrigger0.effect0.status0.power]」。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health], +[costreductionabs][ember] 및 “[revenge]: [burst] [charactertrigger0.effect0.status0.power] 효과를 획득합니다”.",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、+[costreductionabs][ember]、および「[revenge]: [burst] [charactertrigger0.effect0.status0.power]を得る」。"
       },
       "bonus_hp": 15,
       "bonus_damage": 10,

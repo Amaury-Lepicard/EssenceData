@@ -10,16 +10,16 @@
     {
       "id": "MonsterSentryTurretSynthesis",
       "descriptions": {
-        "english": "[bonusdamage][attack], [restricted], [immobile], and Attacks immediately when an enemy moves.",
-        "french": "[bonusdamage][attack], [restricted], [immobile] et Attaque immédiatement quand un ennemi se déplace.",
-        "german": "[bonusdamage][attack], [restricted], [immobile] und Greift sofort an, wenn sich ein Feind bewegt.",
-        "russian": "[bonusdamage][attack], [restricted], [immobile] и Мгновенная атака при движении врага.",
-        "portuguese": "[bonusdamage][attack], [restricted], [immobile] e Ataca imediatamente quando um inimigo se move.",
-        "chinese": "[bonusdamage][attack]，[restricted]，[immobile]，当敌人移动时，立即发动攻击。",
-        "spanish": "[bonusdamage][attack], [restricted], [immobile] y Ataca inmediatamente cuando un enemigo se mueve.",
-        "chinese_traditional": "[bonusdamage][attack]、[restricted]、[immobile]和敵人移動時立刻攻擊。",
-        "korean": "[bonusdamage][attack], [restricted], [immobile] 및 적이 이동할 때 즉시 공격합니다.",
-        "japanese": "[bonusdamage][attack]、[restricted]、[immobile]、および敵が移動すると即座に攻撃する。"
+        "english": "[bonusdamage][attack], [suppressed], [immobile], and Attacks immediately when an enemy moves.",
+        "french": "[bonusdamage][attack], [suppressed], [immobile] et Attaque immédiatement quand un ennemi se déplace.",
+        "german": "[bonusdamage][attack], [suppressed], [immobile] und Greift sofort an, wenn sich ein Feind bewegt.",
+        "russian": "[bonusdamage][attack], [suppressed], [immobile] и Мгновенная атака при движении врага.",
+        "portuguese": "[bonusdamage][attack], [suppressed], [immobile] e Ataca imediatamente quando um inimigo se move.",
+        "chinese": "[bonusdamage][attack]，[suppressed]，[immobile]，当敌人移动时，立即发动攻击。",
+        "spanish": "[bonusdamage][attack], [suppressed], [immobile] y Ataca inmediatamente cuando un enemigo se mueve.",
+        "chinese_traditional": "[bonusdamage][attack]、[suppressed]、[immobile]和敵人移動時立刻攻擊。",
+        "korean": "[bonusdamage][attack], [suppressed], [immobile] 및 적이 이동할 때 즉시 공격합니다.",
+        "japanese": "[bonusdamage][attack]、[suppressed]、[immobile]、および敵が移動すると即座に攻撃する。"
       },
       "bonus_damage": -10,
       "hide_icon_on_card": true,

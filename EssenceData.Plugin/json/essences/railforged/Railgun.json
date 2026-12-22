@@ -26,22 +26,5 @@
       "show_description_on_cards": false,
       "ability_upgrade": "RailgunnerFireAbility"
     }
-  ],
-  "cards": [
-    {
-      "id": "RailgunnerFireAbility",
-      "names": {
-        "english": "Overdrive",
-        "french": "Surrégime",
-        "german": "Überladung",
-        "russian": "Форсаж",
-        "portuguese": "Sobrecarga",
-        "chinese": "超速传动",
-        "spanish": "Potencia máxima",
-        "chinese_traditional": "超速運轉",
-        "korean": "오버드라이브",
-        "japanese": "加熱駆動"
-      }
-    }
   ]
 }

@@ -10,16 +10,16 @@
     {
       "id": "MonsterMoonguardSynthesis",
       "descriptions": {
-        "english": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember], and [mageblade] [status0.power].",
-        "french": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember] et [mageblade] [status0.power].",
-        "german": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember] und [mageblade] [status0.power].",
-        "russian": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember] и [mageblade] [status0.power].",
-        "portuguese": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember] e [mageblade] [status0.power].",
-        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，[costreduction][ember]，[mageblade] [status0.power]。",
-        "spanish": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember] y [mageblade] [status0.power].",
-        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]、[costreduction][ember]和[mageblade] [status0.power]。",
-        "korean": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember] 및 [mageblade] [status0.power].",
-        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、[costreduction][ember]、および[mageblade] [status0.power]。"
+        "english": "+[bonusdamage][attack], +[bonushp][health], +[costreductionabs][ember], and [mageblade] [status0.power].",
+        "french": "+[bonusdamage][attack], +[bonushp][health], +[costreductionabs][ember] et [mageblade] [status0.power].",
+        "german": "+[bonusdamage][attack], +[bonushp][health], +[costreductionabs][ember] und [mageblade] [status0.power].",
+        "russian": "+[bonusdamage][attack], +[bonushp][health], +[costreductionabs][ember] и [mageblade] [status0.power].",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health], +[costreductionabs][ember] e [mageblade] [status0.power].",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，+[costreductionabs][ember]，[mageblade] [status0.power]。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health], +[costreductionabs][ember] y [mageblade] [status0.power].",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]、+[costreductionabs][ember]和[mageblade] [status0.power]。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health], +[costreductionabs][ember] 및 [mageblade] [status0.power].",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、+[costreductionabs][ember]、および[mageblade] [status0.power]。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

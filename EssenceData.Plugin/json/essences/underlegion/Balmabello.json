@@ -10,16 +10,16 @@
     {
       "id": "MonsterBalmabelloSynthesis",
       "descriptions": {
-        "english": "+[bonushp][health], [costreduction][ember], [dualism], [regen] [status1.power], [spikes] [status2.power], and '[extinguish]: [propagate] [charactertrigger0.effect0.power] on all units.'",
-        "french": "+[bonushp][health], [costreduction][ember], [dualism], [regen] [status1.power], [spikes] [status2.power] et « [extinguish]: Toutes les unités ont [propagate] [charactertrigger0.effect0.power] ».",
-        "german": "+[bonushp][health], [costreduction][ember], [dualism], [regen] [status1.power], [spikes] [status2.power] und „[extinguish]: Alle Einheiten erhalten [propagate] [charactertrigger0.effect0.power]“.",
-        "russian": "+[bonushp][health], [costreduction][ember], [dualism], [regen] [status1.power], [spikes] [status2.power] и «[extinguish]: [propagate] х[charactertrigger0.effect0.power] для всех бойцов».",
-        "portuguese": "+[bonushp][health], [costreduction][ember], [dualism], [regen] [status1.power], [spikes] [status2.power] e '[extinguish]: Todas as unidades recebem [propagate] [charactertrigger0.effect0.power]'.",
-        "chinese": "+[bonushp][health]，[costreduction][ember]，[dualism]，[regen] [status1.power]，[spikes] [status2.power]，“[extinguish]: 使所有单位获得 [propagate] [charactertrigger0.effect0.power]”。",
-        "spanish": "+[bonushp][health], [costreduction][ember], [dualism], [regen] [status1.power], [spikes] [status2.power] y «[extinguish]: [propagate] [charactertrigger0.effect0.power] para todas las unidades».",
-        "chinese_traditional": "+[bonushp][health]、[costreduction][ember]、[dualism]、[regen] [status1.power]、[spikes] [status2.power]和「[extinguish]: 對所有單位[propagate][charactertrigger0.effect0.power]」。",
-        "korean": "+[bonushp][health], [costreduction][ember], [dualism], [regen] [status1.power], [spikes] [status2.power] 및 “[extinguish]: 모든 유닛에 [propagate] [charactertrigger0.effect0.power] 효과를 부여합니다”.",
-        "japanese": "+[bonushp][health]、[costreduction][ember]、[dualism]、[regen] [status1.power]、[spikes] [status2.power]、および「[extinguish]: すべてのユニットに[propagate] [charactertrigger0.effect0.power]を適用する」。"
+        "english": "+[bonushp][health], +[costreductionabs][ember], [duality], [regen] [status1.power], [spikes] [status2.power], and '[extinguish]: [propagate] [charactertrigger0.effect0.power] on all units.'",
+        "french": "+[bonushp][health], +[costreductionabs][ember], [duality], [regen] [status1.power], [spikes] [status2.power] et « [extinguish]: Toutes les unités ont [propagate] [charactertrigger0.effect0.power] ».",
+        "german": "+[bonushp][health], +[costreductionabs][ember], [duality], [regen] [status1.power], [spikes] [status2.power] und „[extinguish]: Alle Einheiten erhalten [propagate] [charactertrigger0.effect0.power]“.",
+        "russian": "+[bonushp][health], +[costreductionabs][ember], [duality], [regen] [status1.power], [spikes] [status2.power] и «[extinguish]: [propagate] х[charactertrigger0.effect0.power] для всех бойцов».",
+        "portuguese": "+[bonushp][health], +[costreductionabs][ember], [duality], [regen] [status1.power], [spikes] [status2.power] e '[extinguish]: Todas as unidades recebem [propagate] [charactertrigger0.effect0.power]'.",
+        "chinese": "+[bonushp][health]，+[costreductionabs][ember]，[duality]，[regen] [status1.power]，[spikes] [status2.power]，“[extinguish]: 使所有单位获得 [propagate] [charactertrigger0.effect0.power]”。",
+        "spanish": "+[bonushp][health], +[costreductionabs][ember], [duality], [regen] [status1.power], [spikes] [status2.power] y «[extinguish]: [propagate] [charactertrigger0.effect0.power] para todas las unidades».",
+        "chinese_traditional": "+[bonushp][health]、+[costreductionabs][ember]、[duality]、[regen] [status1.power]、[spikes] [status2.power]和「[extinguish]: 對所有單位[propagate][charactertrigger0.effect0.power]」。",
+        "korean": "+[bonushp][health], +[costreductionabs][ember], [duality], [regen] [status1.power], [spikes] [status2.power] 및 “[extinguish]: 모든 유닛에 [propagate] [charactertrigger0.effect0.power] 효과를 부여합니다”.",
+        "japanese": "+[bonushp][health]、+[costreductionabs][ember]、[duality]、[regen] [status1.power]、[spikes] [status2.power]、および「[extinguish]: すべてのユニットに[propagate] [charactertrigger0.effect0.power]を適用する」。"
       },
       "bonus_hp": 10,
       "cost_reduction": -1,
@@ -72,11 +72,6 @@
       "name": "CardEffectAdjustAllStatusEffects",
       "target_mode": "room",
       "target_team": "both",
-      "additional_tooltips": [
-        "@Proliferate.effects0.additionalTooltips0",
-        "@Proliferate.effects0.additionalTooltips1",
-        "@Proliferate.effects0.additionalTooltips2"
-      ],
       "param_int": 3,
       "param_int_2": 1
     }
