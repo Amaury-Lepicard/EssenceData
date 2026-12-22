@@ -1,0 +1,61 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterPyreblooded",
+      "upgrade": "@MonsterPyrebloodedSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterPyrebloodedSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_size": -1,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "room_modifier_upgrades": [
+        "@PyrebloodedSynthesisRoomModifier"
+      ]
+    }
+  ],
+  "room_modifiers": [
+    {
+      "id": "PyrebloodedSynthesisRoomModifier",
+      "name": {
+        "id": "@RoomStateSelfDamagePerStatusEffectInRoom",
+        "mod_reference": "Conductor"
+      },
+      "descriptions": {
+        "english": "Has [attack] equal to [pyregel] stacks on all units.",
+        "french": "A [attack] égal au nombre de piles de [pyregel] sur toutes les unités.",
+        "german": "Hat [attack] in Höhe der [pyregel]-Stapel aller Einheiten.",
+        "russian": "Имеет [attack], равную сумме слоев [pyregel] на всех бойцах.",
+        "portuguese": "Tem [attack] igual ao número de acúmulos de [pyregel] em todas as unidades.",
+        "chinese": "拥有 [attack]，数值等同于所有单位身上的 [pyregel] 层数。",
+        "spanish": "Tiene [attack] igual al número de acumulaciones de [pyregel] de todas las unidades.",
+        "chinese_traditional": "擁有[attack]，數值等同於所有單位身上的[pyregel]層數。",
+        "korean": "모든 유닛의 [pyregel] 스택 수만큼 [attack]을 보유합니다.",
+        "japanese": "すべてのユニットの[pyregel]のスタック数に等しい[attack]を持つ。"
+      },
+      "param_int": 1,
+      "param_int_2": 1,
+      "param_status_effects": [
+        {
+          "status": "pyregel",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

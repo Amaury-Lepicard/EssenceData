@@ -1,0 +1,38 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterMoonguard",
+      "upgrade": "@MonsterMoonguardSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterMoonguardSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "bonus_damage": 15,
+      "bonus_hp": 15,
+      "cost_reduction": -1,
+      "x_cost_reduction": -1,
+      "status_effect_upgrades": [
+        {
+          "status": "mageblade",
+          "count": 2
+        }
+      ]
+    }
+  ]
+}

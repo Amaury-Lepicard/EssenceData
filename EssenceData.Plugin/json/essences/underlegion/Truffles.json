@@ -1,0 +1,97 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterTruffles",
+      "upgrade": "@MonsterTrufflesSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterTrufflesSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [ "@MonsterTrufflesSynthesis.triggerUpgrades0" ],
+      "ability_upgrade": "@ScavengeAbility"
+    }
+  ],
+  "ability_descriptions": [
+    {
+      "id": "ScavengeAbility",
+      "names": {
+        "english": "Scavenge",
+        "french": "Fouille",
+        "german": "Durchsuchen",
+        "russian": "Раздобыть",
+        "portuguese": "Vasculhar",
+        "chinese": "搜寻",
+        "spanish": "Rebuscar",
+        "chinese_traditional": "搜尋",
+        "korean": "뒤지기",
+        "japanese": "漁る"
+      },
+      "descriptions": {
+        "english": "Equip a random equipment.",
+        "french": "Attache un équipement aléatoire.",
+        "german": "Lege eine zufällige Ausrüstung an.",
+        "russian": "Надевает случайное снаряжение.",
+        "portuguese": "Ganha um equipamento aleatório.",
+        "chinese": "穿戴一件随机装备。",
+        "spanish": "Equipa un equipo aleatorio.",
+        "chinese_traditional": "裝備一件隨機裝備。",
+        "korean": "무작위 장비를 장착합니다.",
+        "japanese": "ランダムな装備品を装着する。"
+      },
+      "card_type": "spell",
+      "rarity": "common",
+      "class": "ClassUnderlegion",
+      "effects": [
+        "@MonsterTruffles.unitAbility.effects0"
+      ],
+      "cooldown": 2,
+      "is_an_ability": true,
+      "targetless": true,
+      "initial_keyboard_target": "front_friendly"
+    }
+  ],
+  {
+    "id": "MonsterTrufflesSynthesis.triggerUpgrades0",
+    "descriptions": {
+      "english": "Equip a random equipment.",
+      "french": "Attache un équipement aléatoire.",
+      "german": "Lege eine zufällige Ausrüstung an.",
+      "russian": "Надевает случайное снаряжение.",
+      "portuguese": "Ganha um equipamento aleatório.",
+      "chinese": "穿戴一件随机装备。",
+      "spanish": "Equipa un equipo aleatorio.",
+      "chinese_traditional": "裝備一件隨機裝備。",
+      "korean": "무작위 장비를 장착합니다.",
+      "japanese": "ランダムな装備品を装着する。"
+    },
+    "trigger": "on_spawn",
+    "effects": [
+      "@MonsterTruffles.unitAbility.effects0"
+    ],
+    "trigger_once": true
+  },
+  "effects": [
+    {
+      "id": "MonsterTruffles.unitAbility.effects0",
+      "name": "CardEffectGrantEquipmentFromPool",
+      "target_mode": "self",
+      "param_card_pool": "FreeEquipmentMutatorPool"
+    }
+  ]
+}

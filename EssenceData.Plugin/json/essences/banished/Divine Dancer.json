@@ -1,0 +1,67 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterDivineDancer",
+      "upgrade": "@MonsterDivineDancerSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterDivineDancerSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [
+        "@MonsterDivineDancer.triggers0"
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterDivineDancer.triggers0",
+      "descriptions": {
+        "key": "CharacterData_descriptionKey-93c18c937ac87ee8-fef77742d10474344812e69cd1794689-v2",
+        "english": "Apply [armor] [effect0.status0.power] to friendly units.",
+        "french": "Confère [armor] [effect0.status0.power] aux unités alliées.",
+        "german": "Wende [armor] [effect0.status0.power] auf verbündete Einheiten an.",
+        "russian": "На союзников накладывается [armor] х[effect0.status0.power].",
+        "portuguese": "Concede [armor] [effect0.status0.power] às unidades aliadas.",
+        "chinese": "使所有友方单位获得 [armor] [effect0.status0.power]。",
+        "spanish": "Añade [armor] [effect0.status0.power] a las unidades aliadas.",
+        "chinese_traditional": "對友方單位施加[armor][effect0.status0.power]。",
+        "korean": "아군 유닛들에게 [armor] [effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "味方ユニットに[armor] [effect0.status0.power]を付与する。"
+      },
+      "trigger": "on_shift",
+      "effects": [
+        "@MonsterDivineDancer.triggers0.effects0"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterDivineDancer.triggers0.effects0",
+      "name": "CardEffectAddStatusEffect",
+      "target_mode": "room",
+      "target_team": "monsters",
+      "param_status_effects": [
+        {
+          "status": "armor",
+          "count": 3
+        }
+      ]
+    }
+  ]
+}

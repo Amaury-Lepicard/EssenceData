@@ -1,0 +1,44 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterTestSubjectAlpha",
+      "upgrade": "@MonsterTestSubjectAlphaSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterTestSubjectAlphaSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_damage": -10,
+      "cost_reduction": -1,
+      "x_cost_reduction": -1,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "status_effect_upgrades": [
+        {
+          "status": "ambush",
+          "count": 1
+        },
+        {
+          "status": {
+            "id": "@skewer",
+            "mod_reference": "Conductor"
+          },
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

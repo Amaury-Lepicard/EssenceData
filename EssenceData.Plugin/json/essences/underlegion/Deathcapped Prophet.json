@@ -1,0 +1,59 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterDeathcappedProphet",
+      "upgrade": "@MonsterDeathcappedProphetSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterDeathcappedProphetSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [
+        "@MonsterDeathcappedProphet.triggers0"
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterDeathcappedProphet.triggers0",
+      "descriptions": {
+        "english": "Draw +[effect0.power] next turn.",
+        "french": "Piochez +[effect0.power] au prochain tour.",
+        "german": "Ziehe im nächsten Zug +[effect0.power].",
+        "russian": "Вы берете +[effect0.power] в следующем ходу.",
+        "portuguese": "Compre +[effect0.power] no próximo turno.",
+        "chinese": "下个回合抽 +[effect0.power] 张牌。",
+        "spanish": "Roba +[effect0.power] en el próximo turno.",
+        "chinese_traditional": "下回合抽+[effect0.power]張牌。",
+        "korean": "다음 턴에 카드를 추가로 +[effect0.power]장 뽑습니다.",
+        "japanese": "次のターン、ドロー+[effect0.power]。"
+      },
+      "trigger": "card_monster_played",
+      "effects": [
+        "@MonsterDeathcappedProphet.triggers0.effects0"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterDeathcappedProphet.triggers0.effects0",
+      "name": "CardEffectDrawAdditionalNextTurn",
+      "param_int": 1
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterDeathsDancer",
+      "upgrade": "@MonsterDeathsDancerSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterDeathsDancerSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [
+        "@MonsterDeathsDancer.triggers0"
+      ]
+    },
+    {
+      "id": "DeathDancerSynthesisUpgrade",
+      "bonus_damage": 2
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterDeathsDancer.triggers0",
+      "descriptions": {
+        "english": "Apply +[effect0.upgrade.bonusdamage][attack] to friendly units.",
+        "french": "Confère +[effect0.upgrade.bonusdamage][attack] aux alliés.",
+        "german": "Wende +[effect0.upgrade.bonusdamage][attack] auf verbündete Einheiten an.",
+        "russian": "Дает союзникам +[effect0.upgrade.bonusdamage][attack].",
+        "portuguese": "Concede +[effect0.upgrade.bonusdamage][attack] às unidades aliadas.",
+        "chinese": "使所有友方单位获得 +[effect0.upgrade.bonusdamage][attack]。",
+        "spanish": "Añade +[effect0.upgrade.bonusdamage][attack] a las unidades aliadas.",
+        "chinese_traditional": "對友方單位施加+[effect0.upgrade.bonusdamage][attack]。",
+        "korean": "아군 유닛들에게 +[effect0.upgrade.bonusdamage][attack]을 적용합니다.",
+        "japanese": "味方ユニットに+[effect0.upgrade.bonusdamage][attack]を付与する。"
+      },
+      "trigger": "on_shift",
+      "effects": [
+        "@MonsterDeathsDancer.triggers0.effects0"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterDeathsDancer.triggers0.effects0",
+      "name": "CardEffectAddTempCardUpgradeToUnits",
+      "target_mode": "room",
+      "target_team": "monsters",
+      "param_upgrade": "@DeathDancerSynthesisUpgrade"
+    }
+  ]
+}

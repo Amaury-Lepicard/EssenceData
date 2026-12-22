@@ -1,0 +1,65 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterHydraArmedHorror",
+      "upgrade": "@MonsterHydraArmedHorrorSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterHydraArmedHorrorSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [
+        "@MonsterHydraArmedHorror.triggers0"
+      ],
+      "status_effect_upgrades": [
+        {
+          "status": "multistrike",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterHydraArmedHorror.triggers0",
+      "descriptions": {
+        "english": "Remove all equipment.",
+        "french": "Retire tout l'équipement.",
+        "german": "Entferne die gesamte Ausrüstung.",
+        "russian": "Убрать всё снаряжение.",
+        "portuguese": "Remova todo o equipamento.",
+        "chinese": "移除所有装备。",
+        "spanish": "Retira todo el equipo.",
+        "chinese_traditional": "移除所有裝備。",
+        "korean": "모든 장비를 제거합니다.",
+        "japanese": "すべての装備を取り除く。"
+      },
+      "trigger": "post_combat",
+      "effects": [
+        "@MonsterHydraArmedHorror.triggers0.effects0"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterHydraArmedHorror.triggers0.effects0",
+      "name": "CardEffectRemoveEquipment",
+      "target_mode": "self"
+    }
+  ]
+}

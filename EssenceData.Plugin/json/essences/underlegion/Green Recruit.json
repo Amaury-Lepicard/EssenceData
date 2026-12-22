@@ -1,0 +1,80 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterGenerousHost",
+      "upgrade": "@MonsterGenerousHostSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterGenerousHostSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_size": -1,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [
+        "@MonsterGenerousHost.triggers0"
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterGenerousHost.triggers0",
+      "descriptions": {
+        "english": "[spawn] [effect0.power].",
+        "french": "[spawn] [effect0.power].",
+        "german": "[spawn] [effect0.power].",
+        "russian": "[spawn] х[effect0.power].",
+        "portuguese": "[spawn] [effect0.power].",
+        "chinese": "[spawn] [effect0.power]。",
+        "spanish": "[spawn] [effect0.power].",
+        "chinese_traditional": "[spawn][effect0.power]。",
+        "korean": "[spawn] [effect0.power].",
+        "japanese": "[spawn] [effect0.power]。"
+      },
+      "trigger": "on_death",
+      "effects": [
+        "@MonsterGenerousHost.triggers0.effects0"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterGenerousHost.triggers0.effects0",
+      "name": "CardEffectSpawnMonsterOrAddStatusEffect",
+      "target_mode": "room",
+      "target_team": "monsters",
+      "target_subtype": "SubtypesData_Horde",
+      "param_character": "@MonsterFunguy",
+      "param_status_effects": [
+        {
+          "status": "horde",
+          "count": 4
+        }
+      ],
+      "additional_tooltips": [
+        "@MonsterGenerousHost.triggers0.effects0.additionalTooltips0"
+      ]
+    }
+  ],
+  "additional_tooltips": [
+    {
+      "id": "MonsterGenerousHost.triggers0.effects0.additionalTooltips0",
+      "trigger": "card_monster_played",
+      "style": "default",
+      "allow_secondary_placement": true
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterAstrologer",
+      "upgrade": "@MonsterAstrologerSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterAstrologerSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": ["@MonsterAstrologer.triggers0"]
+    },
+    {
+      "id": "AstrologerAttackUpgrade",
+      "bonus_damage": 5
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterAstrologer.triggers0",
+      "descriptions": {
+        "english": "+[effect0.upgrade.bonusdamage][attack].",
+        "french": "+[effect0.upgrade.bonusdamage][attack].",
+        "german": "+[effect0.upgrade.bonusdamage][attack].",
+        "russian": "+[effect0.upgrade.bonusdamage][attack].",
+        "portuguese": "+[effect0.upgrade.bonusdamage][attack].",
+        "chinese": "+[effect0.upgrade.bonusdamage][attack]。",
+        "spanish": "+[effect0.upgrade.bonusdamage][attack].",
+        "chinese_traditional": "+[effect0.upgrade.bonusdamage][attack]。",
+        "korean": "+[effect0.upgrade.bonusdamage][attack].",
+        "japanese": "+[effect0.upgrade.bonusdamage][attack]。"
+      },
+      "trigger": "on_moon_phase_shift",
+      "effects": [
+        "@MonsterAstrologer.triggers0.effects0"
+      ],
+      "suppress_notifications": true
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterAstrologer.triggers0.effects0",
+      "name": "CardEffectAddTempCardUpgradeToUnits",
+      "target_mode": "self",
+      "param_upgrade": "@AstrologerAttackUpgrade"
+    }
+  ]
+}

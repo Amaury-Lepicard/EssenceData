@@ -1,0 +1,112 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterCollectorOfSorrows",
+      "upgrade": "@MonsterCollectorOfSorrowsSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterCollectorOfSorrowsSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [ "@MonsterCollectorOfSorrowsSynthesis.resolve", "@MonsterCollectorOfSorrowsSynthesis.extinguish" ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterCollectorOfSorrowsSynthesis.resolve",
+      "trigger": "on_punish",
+      "descriptions": {
+        "english": "Gain [pain] equal to damage taken.",
+        "french": "Octroie une valeur de [pain] égale aux dégâts subis.",
+        "german": "Erhalte [pain] in Höhe des erlittenen Schadens.",
+        "russian": "Дает [pain], равный полученному урону.",
+        "portuguese": "Recebe [pain] igual ao dano recebido.",
+        "chinese": "获得等同于受到伤害量的 [pain]。",
+        "spanish": "Añade [pain] igual al daño recibido.",
+        "chinese_traditional": "獲得等同於所受傷害量的[pain]。",
+        "korean": "받은 피해만큼 [pain]을 획득합니다.",
+        "japanese": "受けたダメージに等しい[pain]を得る。"
+      },
+      "effects": [ "@MonsterCollectorOfSorrows.unitAbility.effects0" ]
+    },
+    {
+      "id": "MonsterCollectorOfSorrowsSynthesis.extinguish",
+      "trigger": "on_death",
+      "descriptions": {
+        "english": "Deal damage to the front enemy unit equal to [effect0.power]x the [pain] count.",
+        "french": "Inflige à l'unité ennemie en première ligne des dégâts équivalant à [effect0.power] fois le nombre de [pain].",
+        "german": "Füge der vordersten gegnerischen Einheit Schaden in Höhe des [effect0.power]-Fachen der [pain]-Anzahl zu.",
+        "russian": "Наносит переднему вражескому бойцу урон, равный числу [pain], умноженному на [effect0.power].",
+        "portuguese": "Causa à unidade inimiga da linha de frente dano igual à quantidade de [pain] multiplicada por [effect0.power].",
+        "chinese": "对前排敌方单位造成相当于[pain]数量乘以[effect0.power]的伤害。",
+        "spanish": "Inflige a la unidad enemiga de la primera fila un daño igual a la cantidad de [pain] multiplicada por [effect0.power].",
+        "chinese_traditional": "對前排敵方單位造成相當於[pain]數量乘以[effect0.power]的傷害。",
+        "korean": "[pain] 중첩 수에 [effect0.power]을 곱한 만큼 전방의 적 유닛에게 피해를 줍니다.",
+        "japanese": "前列の敵ユニットに、[pain]の数に[effect0.power]を掛けた値に等しいダメージを与える。"
+      },
+      "effects": [ "@MonsterCollectorOfSorrows.unitAbility.effects1" ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterCollectorOfSorrows.unitAbility.effects0",
+      "name": "CardEffectAddStatusEffectPerFriendlyDamageTaken",
+      "target_mode": "self",
+      "param_status_effects": [
+        {
+          "status": "pain",
+          "count": 1
+        }
+      ],
+      "param_bool_2": true,
+      "applied_to_self_vfx": "@MonsterCollectorOfSorrows.unitAbility.effects0.appliedToSelfVFX"
+    },
+    {
+      "id": "MonsterCollectorOfSorrows.unitAbility.effects1",
+      "name": "CardEffectDamagePerStatusEffect",
+      "target_mode": "front_in_room",
+      "target_team": "heroes",
+      "param_status_effects": [
+        {
+          "status": "pain",
+          "count": 1
+        }
+      ],
+      "param_int": 5,
+      "applied_vfx": "@MonsterCollectorOfSorrows.unitAbility.effects1.appliedVFX"
+    }
+  ],
+  "vfxs": [
+    {
+      "id": "MonsterCollectorOfSorrows.unitAbility.effects1.appliedVFX",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/Abilities/Paintouch/FX_PainTouch.prefab",
+        "asset_guid": "bf8c11b279781cd43be61d49393bb9df"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "MonsterCollectorOfSorrows.unitAbility.effects0.appliedToSelfVFX",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/Abilities/Restitution/FX_RestitutionAbilitySelf.prefab",
+        "asset_guid": "db9da68c4669c3344bce7cea53a2f390"
+      },
+      "spawn_location": "character_center"
+    }
+  ]
+}

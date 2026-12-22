@@ -1,0 +1,47 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterRoyalWhelp",
+      "upgrade": "@MonsterRoyalWhelpSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterRoyalWhelpSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "ability_upgrade": "GiveAvariceWhelpAbility"
+    }
+  ],
+  "ability_descriptions": [
+    {
+      "id": "GiveAvariceWhelpAbility",
+      "names": {
+        "key": "CardData_nameKey-9d83faff2048131f-7fc660d73776f134384daefbfc648867-v2",
+        "english": "Expensive Taste",
+        "french": "Goûts de luxe",
+        "german": "Teurer Geschmack",
+        "russian": "Любовь к роскоши",
+        "portuguese": "Gosto Refinado",
+        "chinese": "昂贵品味",
+        "spanish": "Gustos caros",
+        "chinese_traditional": "高貴品味",
+        "korean": "고급 취향",
+        "japanese": "高価な趣味"
+      }
+    }
+  ]
+}

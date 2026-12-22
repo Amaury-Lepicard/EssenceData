@@ -1,0 +1,66 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "SanguineAssistant",
+      "upgrade": "@SanguineAssistantSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "SanguineAssistantSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_damage": 15,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [
+        "@SanguineAssistant.graftedEquipment.effects0.paramCardUpgradeData.triggerUpgrades0"
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "SanguineAssistant.graftedEquipment.effects0.paramCardUpgradeData.triggerUpgrades0",
+      "descriptions": {
+        "english": "Gain [lifesteal] [effect0.status0.power].",
+        "french": "Octroie [lifesteal] [effect0.status0.power].",
+        "german": "Erhalte [lifesteal] [effect0.status0.power].",
+        "russian": "Дает [effect0.status0.power] х[lifesteal].",
+        "portuguese": "Recebe [lifesteal] [effect0.status0.power].",
+        "chinese": "获得 [lifesteal] [effect0.status0.power]。",
+        "spanish": "Añade [lifesteal] [effect0.status0.power].",
+        "chinese_traditional": "獲得[lifesteal][effect0.status0.power]。",
+        "korean": "[lifesteal] [effect0.status0.power] 효과를 획득합니다.",
+        "japanese": "[lifesteal] [effect0.status0.power]を得る。"
+      },
+      "trigger": "post_combat",
+      "effects": [
+        "@SanguineAssistant.graftedEquipment.effects0.paramCardUpgradeData.triggerUpgrades0.effects0"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "SanguineAssistant.graftedEquipment.effects0.paramCardUpgradeData.triggerUpgrades0.effects0",
+      "name": "CardEffectAddStatusEffect",
+      "target_mode": "self",
+      "param_status_effects": [
+        {
+          "status": "lifesteal",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterPufferflesh",
+      "upgrade": "@MonsterPufferfleshSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterPufferfleshSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_hp": 10,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [
+        "@MonsterPufferflesh.graftedEquipment.effects0.paramCardUpgradeData.triggerUpgrades0"
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterPufferflesh.graftedEquipment.effects0.paramCardUpgradeData.triggerUpgrades0",
+      "descriptions": {
+        "key": "CardUpgradeData_descriptionKey-4b4eb2245d1a0511-0e813fee626cb3141b8d4a79020dd051-v2",
+        "english": "Gain [spikes] [effect0.status0.power].",
+        "french": "Octroie [spikes] [effect0.status0.power].",
+        "german": "Erhalte [spikes] [effect0.status0.power].",
+        "russian": "Дает [effect0.status0.power] х[spikes].",
+        "portuguese": "Recebe [spikes] [effect0.status0.power].",
+        "chinese": "获得 [spikes] [effect0.status0.power]。",
+        "spanish": "Añade [spikes] [effect0.status0.power].",
+        "chinese_traditional": "獲得[spikes][effect0.status0.power]。",
+        "korean": "[spikes] [effect0.status0.power] 효과를 획득합니다.",
+        "japanese": "[spikes] [effect0.status0.power]を得る。"
+      },
+      "trigger": "on_hit",
+      "effects": [
+        "@MonsterPufferflesh.graftedEquipment.effects0.paramCardUpgradeData.triggerUpgrades0.effects0"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterPufferflesh.graftedEquipment.effects0.paramCardUpgradeData.triggerUpgrades0.effects0",
+      "name": "CardEffectAddStatusEffect",
+      "target_mode": "self",
+      "param_status_effects": [
+        {
+          "status": "spikes",
+          "count": 2
+        }
+      ]
+    }
+  ]
+}

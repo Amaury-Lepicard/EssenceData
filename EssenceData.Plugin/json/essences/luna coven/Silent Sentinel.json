@@ -1,0 +1,63 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterSilentSentinel",
+      "upgrade": "@MonsterSilentSentinelSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterSilentSentinelSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_hp": 20,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [ "@MonsterSilentSentinel.triggers0" ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterSilentSentinel.triggers0",
+      "trigger": "on_hit",
+      "descriptions": {
+        "english": "Apply [spellweakness] [effect0.status0.power] to the attacker.",
+        "french": "Inflige [spellweakness] [effect0.status0.power] à l'attaquant.",
+        "german": "Wende [spellweakness] [effect0.status0.power] auf den Angreifer an.",
+        "russian": "Накладывает на атакующего [spellweakness] х[effect0.status0.power].",
+        "portuguese": "Aplica [spellweakness] [effect0.status0.power] ao atacante.",
+        "chinese": "对攻击者施加 [spellweakness] [effect0.status0.power]。",
+        "spanish": "Añade [spellweakness] [effect0.status0.power] al atacante.",
+        "chinese_traditional": "對攻擊者施加[spellweakness][effect0.status0.power]。",
+        "korean": "공격자에 [spellweakness] [effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "攻撃者に[spellweakness] [effect0.status0.power]を付与する。"
+      },
+      "effects": [ "@MonsterSilentSentinel.triggers0.effects0" ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterSilentSentinel.triggers0.effects0",
+      "name": "CardEffectAddStatusEffect",
+      "target_mode": "last_attacker_character",
+      "target_team": "heroes",
+      "param_status_effects": [
+        {
+          "status": "spell weakness",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "Scrivener",
+      "upgrade": "@ScrivenerSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "ScrivenerSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "ability_upgrade": "ScrivenerAbility"
+
+    }
+  ],
+  "ability_descriptions": [
+    {
+      "id": "ScrivenerAbility",
+      "names": {
+        "english": "Spellweave",
+        "french": "Tissage de sort",
+        "german": "Zauberflechte",
+        "russian": "Сплетение чар",
+        "portuguese": "Feitiçaria",
+        "chinese": "织法",
+        "spanish": "Enlace arcano",
+        "chinese_traditional": "咒語編織",
+        "korean": "마법 직조",
+        "japanese": "呪文織工"
+      }
+    }
+  ]
+}

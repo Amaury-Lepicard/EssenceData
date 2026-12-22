@@ -1,0 +1,69 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterKnucklerSteward",
+      "upgrade": "@MonsterKnucklerStewardSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterKnucklerStewardSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_hp": 15,
+      "bonus_damage": 10,
+      "cost_reduction": -2,
+      "x_cost_reduction": -2,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [
+        "@MonsterKnucklerSteward.triggers0"
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterKnucklerSteward.triggers0",
+      "descriptions": {
+        "english": "Gain [burst] [effect0.status0.power].",
+        "french": "Octroie [burst] [effect0.status0.power].",
+        "german": "Erhalte [burst] [effect0.status0.power].",
+        "russian": "Дается [burst] х[effect0.status0.power].",
+        "portuguese": "Recebe [burst] [effect0.status0.power].",
+        "chinese": "获得 [burst] [effect0.status0.power]。",
+        "spanish": "Añade [burst] [effect0.status0.power].",
+        "chinese_traditional": "獲得[burst][effect0.status0.power]。",
+        "korean": "[burst] [effect0.status0.power] 효과를 획득합니다.",
+        "japanese": "[burst] [effect0.status0.power]を得る。"
+      },
+      "trigger": "on_hit",
+      "effects": [
+        "@MonsterKnucklerSteward.triggers0.effects0"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterKnucklerSteward.triggers0.effects0",
+      "name": "CardEffectAddStatusEffect",
+      "target_mode": "self",
+      "param_status_effects": [
+        {
+          "status": "burst",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

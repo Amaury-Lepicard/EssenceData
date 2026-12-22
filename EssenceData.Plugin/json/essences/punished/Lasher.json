@@ -1,0 +1,65 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterLasher",
+      "upgrade": "@MonsterLasherSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterLasherSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_damage": 10,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [
+        "@MonsterLasher.triggers0"
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterLasher.triggers0",
+      "descriptions": {
+        "english": "Deal [effect0.power] damage to the friendly unit directly in front of this one.",
+        "french": "Inflige <nobr>[effect0.power] DGT</nobr> à l'unité alliée juste devant cette unité.",
+        "german": "Füge der verbündeten Einheit direkt vor dieser Einheit [effect0.power] Schaden zu.",
+        "russian": "Наносит [effect0.power] урона единственному союзнику, стоящему непосредственно перед этим бойцом.",
+        "portuguese": "Causa [effect0.power] de dano à única unidade aliada diretamente à frente desta unidade.",
+        "chinese": "对该单位正前方的那一个友方单位造成 [effect0.power] 点伤害。",
+        "spanish": "Inflige [effect0.power] de daño a la única unidad aliada justo delante de esta unidad.",
+        "chinese_traditional": "對此單位正前方的那一個友方單位造成[effect0.power]點傷害。",
+        "korean": "이 유닛 바로 앞에 있는 아군 유닛 하나에게 [effect0.power]의 피해를 줍니다.",
+        "japanese": "このユニットのすぐ前にいる味方ユニット1体に[effect0.power]のダメージを与える。"
+      },
+      "trigger": "on_attacking",
+      "effects": [
+        "@MonsterLasher.triggers0.effects0"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterLasher.triggers0.effects0",
+      "name": "CardEffectDamage",
+      "target_mode": {
+        "id": "@unit_in_front_of_self",
+        "mod_reference": "Conductor"
+      },
+      "target_team": "monsters",
+      "param_int": 1
+    }
+  ]
+}

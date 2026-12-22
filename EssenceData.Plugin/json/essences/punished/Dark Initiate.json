@@ -1,0 +1,102 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterScornedAngel",
+      "upgrade": "@MonsterScornedAngelSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterScornedAngelSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_hp": 10,
+      "bonus_damage": 10,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [
+        "@MonsterScornedAngel.triggers0"
+      ]
+    },
+    {
+      "id": "DarkInitiate_Upgrade",
+      "skip_default_status_effect_notification": true,
+      "bonus_damage": 5,
+      "bonus_hp": 5
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterScornedAngel.triggers0",
+      "descriptions": {
+        "english": "Gain +[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health] per [devotionlevel].",
+        "french": "Octroie +[effect0.upgrade.bonusdamage][attack] et +[effect0.upgrade.bonushp][health] par [devotionlevel].",
+        "german": "Erhalte +[effect0.upgrade.bonusdamage][attack] und +[effect0.upgrade.bonushp][health] pro [devotionlevel].",
+        "russian": "Дает +[effect0.upgrade.bonusdamage][attack] и +[effect0.upgrade.bonushp][health] за каждый [devotionlevel].",
+        "portuguese": "Recebe +[effect0.upgrade.bonusdamage][attack] e +[effect0.upgrade.bonushp][health] por [devotionlevel].",
+        "chinese": "每有一 [devotionlevel]，就获得 +[effect0.upgrade.bonusdamage][attack] 和+[effect0.upgrade.bonushp][health]。",
+        "spanish": "Añade +[effect0.upgrade.bonusdamage][attack] y +[effect0.upgrade.bonushp][health] por cada [devotionlevel].",
+        "chinese_traditional": "每[devotionlevel]獲得+[effect0.upgrade.bonusdamage][attack]和+[effect0.upgrade.bonushp][health]。",
+        "korean": "[devotionlevel] 하나당 +[effect0.upgrade.bonusdamage][attack] 및 +[effect0.upgrade.bonushp][health]을 획득합니다.",
+        "japanese": "[devotionlevel]1つにつき+[effect0.upgrade.bonusdamage][attack]と+[effect0.upgrade.bonushp][health]を得る。"
+      },
+      "trigger": "on_spawn",
+      "effects": [
+        "@MonsterScornedAngel.triggers0.effects0"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterScornedAngel.triggers0.effects0",
+      "name": "CardEffectAddCardUpgradeToUnitPerDevotionLevel",
+      "target_mode": "self",
+      "param_upgrade": "@DarkInitiate_Upgrade",
+      "additional_tooltips": [
+        "@MonsterScornedAngel.triggers0.effects0.additionalTooltips0"
+      ]
+    }
+  ],
+  "additional_tooltips": [
+    {
+      "id": "MonsterScornedAngel.triggers0.effects0.additionalTooltips0",
+      "descriptions": {
+        "key": "DevotionLevel_TooltipText",
+        "english": "Friendly units gain [zeal] and some Punished cards grow stronger with each [devotionlevel].",
+        "french": "Les alliés gagnent [zeal] et certaines cartes de Châtiés se renforcent à chaque [devotionlevel].",
+        "german": "Verbündete Einheiten erhalten [zeal] und einige Gegeißelten-Karten werden mit steigendem [devotionlevel] stärker.",
+        "russian": "Каждый новый [devotionlevel] дает [zeal] и усиливает часть карт клана Мучеников.",
+        "portuguese": "Unidades aliadas recebem [zeal] e algumas cartas de Castigados ficam mais fortes a cada [devotionlevel].",
+        "chinese": "友方单位获得 [zeal]，且某些受罚者卡牌随着 [devotionlevel] 的提高而变得更加强大。",
+        "spanish": "Las unidades aliadas añaden [zeal] y algunas cartas de Castigados se vuelven más fuertes con cada [devotionlevel].",
+        "chinese_traditional": "友方單位獲得[zeal]，部分受罰者卡牌每有一個[devotionlevel]就會變得更強。",
+        "korean": "아군 유닛들이 [zeal] 효과를 획득하며, 일부 처벌받은 자 카드는 [devotionlevel] 하나마다 더 강해집니다.",
+        "japanese": "味方ユニットが[zeal]を得る。[devotionlevel]ごとに、一部の処罰族カードが強くなる。"
+      },
+      "titles": {
+        "key": "DevotionLevel_TooltipTitle",
+        "english": "Monolith Level",
+        "french": "Niveau de Monolithe",
+        "german": "Monolith-Level",
+        "russian": "Уровень Монолита",
+        "portuguese": "Nível do Monólito",
+        "chinese": "巨石等级",
+        "spanish": "Nivel de Monolito",
+        "chinese_traditional": "巨石等級",
+        "korean": "모노리스 레벨",
+        "japanese": "モノリスレベル"
+      }
+    }
+  ]
+}

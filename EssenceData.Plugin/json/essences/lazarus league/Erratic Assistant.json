@@ -1,0 +1,29 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "ErraticAssistant",
+      "upgrade": "@ErraticAssistantSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "ErraticAssistantSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_damage": 40,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false
+    }
+  ]
+}

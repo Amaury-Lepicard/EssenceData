@@ -1,0 +1,69 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterAmorousEnoki",
+      "upgrade": "@MonsterAmorousEnokiSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterAmorousEnokiSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      }
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "bonus_hp": 5,
+      "trigger_upgrades": [
+        "@MonsterAmorousEnoki.triggers0"
+      ],
+      "status_effect_upgrades": [
+        {
+          "status": "regen",
+          "count": 5
+        }
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterAmorousEnoki.triggers0",
+      "descriptions": {
+        "key": "CharacterData_descriptionKey-ae1cfde98d5301b1-e8aa4f017bb18c24689924dbb03a9943-v2",
+        "english": "Apply +[effect0.power][health] to friendly units.",
+        "french": "Applique +[effect0.power][health] aux alliés.",
+        "german": "Wende +[effect0.power][health] auf verbündete Einheiten an.",
+        "russian": "Союзникам даются +[effect0.power][health]",
+        "portuguese": "Aplica +[effect0.power][health] às unidades aliadas.",
+        "chinese": "使所有友方单位获得 +[effect0.power][health]。",
+        "spanish": "Añade +[effect0.power][health] a las unidades aliadas.",
+        "chinese_traditional": "對友方單位施加+[effect0.power][health]。",
+        "korean": "아군 유닛들에게 +[effect0.power][health]을 적용합니다.",
+        "japanese": "味方ユニットに+[effect0.power][health]を付与する。"
+      },
+      "trigger": "card_monster_played",
+      "effects": [
+        "@MonsterAmorousEnoki.triggers0.effects0"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterAmorousEnoki.triggers0.effects0",
+      "name": "CardEffectBuffMaxHealth",
+      "target_mode": "room",
+      "target_team": "monsters",
+      "param_int": 1
+    }
+  ]
+}

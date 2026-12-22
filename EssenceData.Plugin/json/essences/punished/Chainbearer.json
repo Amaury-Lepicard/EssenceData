@@ -1,0 +1,68 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterChainBearer",
+      "upgrade": "@MonsterChainBearerSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterChainBearerSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_hp": 10,
+      "bonus_damage": 5,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [
+        "@MonsterChainBearer.triggers0"
+      ],
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterChainBearer.triggers0",
+      "descriptions": {
+        "english": "Apply [chained] [effect0.status0.power].",
+        "french": "Applique [chained] [effect0.status0.power].",
+        "german": "Wende [chained] [effect0.status0.power] an.",
+        "russian": "Накладывает [chained] х[effect0.status0.power].",
+        "portuguese": "Aplica [chained] [effect0.status0.power].",
+        "chinese": "施加 [chained] [effect0.status0.power]。",
+        "spanish": "Añade [chained] [effect0.status0.power].",
+        "chinese_traditional": "施加[chained][effect0.status0.power]。",
+        "korean": "[chained] [effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "[chained] [effect0.status0.power]を付与する。"
+      },
+      "trigger": "on_attacking",
+      "effects": [
+        "@MonsterChainBearer.triggers0.effects0"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterChainBearer.triggers0.effects0",
+      "name": "CardEffectAddStatusEffect",
+      "target_mode": "last_attacked_character",
+      "target_team": "heroes",
+      "param_status_effects": [
+        {
+          "status": "chained",
+          "count": 2
+        }
+      ]
+    }
+  ]
+}

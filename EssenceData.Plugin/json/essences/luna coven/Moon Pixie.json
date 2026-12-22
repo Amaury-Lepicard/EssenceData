@@ -1,0 +1,34 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterFaeMooncaller",
+      "upgrade": "@MonsterFaeMooncallerSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterFaeMooncallerSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "status_effect_upgrades": [
+        {
+          "status": "conduit",
+          "count": 15
+        }
+      ]
+    }
+  ]
+}

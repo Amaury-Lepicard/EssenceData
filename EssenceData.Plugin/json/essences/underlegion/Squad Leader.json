@@ -1,0 +1,66 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterSquadLeader",
+      "upgrade": "@MonsterSquadLeaderSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterSquadLeaderSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "status_effect_upgrades": [
+        {
+          "status": "trample",
+          "count": 1
+        }
+      ],
+      "room_modifier_upgrades": [
+        "@MonsterSquadLeader.roomModifiers0"
+      ]
+    }
+  ],
+  "room_modifiers": [
+    {
+      "id": "MonsterSquadLeader.roomModifiers0",
+      "name": {
+        "id": "RoomStateSelfDamagePerStatusEffectInRoom",
+        "mod_reference": "Conductor"
+      },
+      "descriptions": {
+        "english": "[troop] adds +[power][attack] per stack.",
+        "french": "+[power][attack] par cumul de [troop].",
+        "german": "[troop] erhält +[power][attack] pro Stapel.",
+        "russian": "За каждый [troop] добавляется +[power][attack].",
+        "portuguese": "[troop] adiciona +[power][attack] por carga.",
+        "chinese": "每层 [troop] 额外 +[power][attack]。",
+        "spanish": "[troop] añade +[power][attack] por acumulación.",
+        "chinese_traditional": "[troop]每層增加+[power][attack]。",
+        "korean": "효과 스택당 +[power][attack]이 증가합니다.",
+        "japanese": "[troop]の1スタックにつき+[power][attack]が追加される。"
+      },
+      "param_int": 2,
+      "param_int_2": 1,
+      "param_status_effects": [
+        {
+          "status": "horde",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

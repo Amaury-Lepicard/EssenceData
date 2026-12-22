@@ -1,0 +1,99 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterHotHead",
+      "upgrade": "@MonsterHotHeadSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterHotHeadSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_hp": 10,
+      "bonus_damage": -10,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "ability_upgrade": "@HotHeadSynthesisAbility"
+    }
+  ],
+  "ability_descriptions": [
+    {
+      "id": "HotHeadSythesisAbility",
+      "names": {
+        "english": "Ember breath",
+        "french": "Souffle de braise",
+        "german": "Glutatem",
+        "russian": "Дыхание углей",
+        "portuguese": "Sopro de brasa",
+        "chinese": "余烬吐息",
+        "spanish": "Aliento de brasas",
+        "chinese_traditional": "餘燼吐息",
+        "korean": "잿불 숨결",
+        "japanese": "残り火の吐息"
+      },
+      "descriptions": {
+        "english": "Deal damage equal to this unit's attack to enemy units.",
+        "french": "Inflige des dégâts valant l'Attaque de cette unité aux unités ennemies.",
+        "german": "Füge Schaden in Höhe des Angriffs dieser Einheit zu.",
+        "russian": "Наносит врагам урон, равный атаке этого бойца.",
+        "portuguese": "Causa dano igual ao ataque desta unidade às unidades inimigas.",
+        "chinese": "对敌方单位造成相当于该单位攻击力的伤害。",
+        "spanish": "Inflige a las unidades enemigas un daño igual al ataque de esta unidad.",
+        "chinese_traditional": "對敵方單位造成等於此單位攻擊力的傷害。",
+        "korean": "이 유닛의 공격력만큼 적 유닛들에게 피해를 줍니다.",
+        "japanese": "敵ユニットにこのユニットの攻撃力に等しいダメージを与える。"
+      },
+      "card_type": "spell",
+      "rarity": "common",
+      "class": "ClassPyreborne",
+      "effects": [
+        "@MonsterHotHead.unitAbility.effects0"
+      ],
+      "cooldown": 2,
+      "is_an_ability": true,
+      "targetless": true,
+      "initial_keyboard_target": "front_friendly"
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterHotHead.unitAbility.effects0",
+      "name": "CardEffectDamagePerSourceAttack",
+      "target_mode": "room",
+      "target_team": "heroes",
+      "param_int": 1,
+      "applied_vfx": "@MonsterHotHead.unitAbility.effects0.appliedVFX",
+      "applied_to_self_vfx": "@MonsterHotHead.unitAbility.effects0.appliedToSelfVFX"
+    }
+  ],
+  "vfxs": [
+    {
+      "id": "MonsterHotHead.unitAbility.effects0.appliedVFX",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/Abilities/FireBreathing/FX_FirebreathingDamage.prefab",
+        "asset_guid": "93b2cce9098a9cf41a78e1a32a659ebb"
+      },
+      "spawn_location": "character_center"
+    },
+    {
+      "id": "MonsterHotHead.unitAbility.effects0.appliedToSelfVFX",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/Abilities/FireBreathing/FX_Firebreathing.prefab",
+        "asset_guid": "a5a15e67f649842499105ce11fbc4349"
+      },
+      "spawn_location": "character_side_fwd_center"
+    }
+  ]
+}

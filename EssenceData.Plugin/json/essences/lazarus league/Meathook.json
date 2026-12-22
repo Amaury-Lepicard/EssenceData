@@ -1,0 +1,47 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterMeathook",
+      "upgrade": "@MonsterMeathookSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterMeathookSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_damage": 15,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "ability_upgrade": "Meathook_Ability"
+    }
+  ],
+  "ability_descriptions": [
+    {
+      "id": "Meathook_Ability",
+      "names": {
+        "english": "Hookhand",
+        "french": "Crochet",
+        "german": "Hakenhand",
+        "russian": "Рука-крюк",
+        "portuguese": "Mão de Gancho",
+        "chinese": "钩手",
+        "spanish": "Garfio",
+        "chinese_traditional": "鉤手",
+        "korean": "갈고리 손",
+        "japanese": "鈎の手"
+      }
+    }
+  ]
+}

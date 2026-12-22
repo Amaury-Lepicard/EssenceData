@@ -1,0 +1,67 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterBrandedApostate",
+      "upgrade": "@MonsterBrandedApostateSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterBrandedApostateSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_hp": 10,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [
+        "@MonsterBrandedApostate.triggers0"
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterBrandedApostate.triggers0",
+      "descriptions": {
+        "english": "Apply [zeal] [effect0.status0.power] to the damaged unit.",
+        "french": "Inflige [zeal] [effect0.status0.power] à l'unité blessée.",
+        "german": "Wende [zeal] [effect0.status0.power] auf die beschädigte Einheit an.",
+        "russian": "Накладывает [zeal] х[effect0.status0.power] на раненого бойца.",
+        "portuguese": "Concede [zeal] [effect0.status0.power] à unidade danificada.",
+        "chinese": "使受到伤害的单位获得 [zeal] [effect0.status0.power]。",
+        "spanish": "Añade [zeal] [effect0.status0.power] a la unidad dañada.",
+        "chinese_traditional": "對受傷的單位施加[zeal][effect0.status0.power]。",
+        "korean": "공격받은 유닛에 [zeal] [effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "ダメージを受けているユニットに[zeal] [effect0.status0.power]を付与する。"
+      },
+      "trigger": "on_bloodshed",
+      "effects": [
+        "@MonsterBrandedApostate.triggers0.effects0"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterBrandedApostate.triggers0.effects0",
+      "name": "CardEffectAddStatusEffect",
+      "target_mode": "last_attacked_character",
+      "target_team": "monsters",
+      "param_status_effects": [
+        {
+          "status": "zeal",
+          "count": 3
+        }
+      ]
+    }
+  ]
+}

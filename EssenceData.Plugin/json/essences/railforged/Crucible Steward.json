@@ -1,0 +1,62 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterCrucibleSteward",
+      "upgrade": "@MonsterCrucibleStewardSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterCrucibleStewardSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_damage": 10,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [
+        "@MonsterCrucibleSteward.triggers0"
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterCrucibleSteward.triggers0",
+      "descriptions": {
+        "english": "Deal damage equal to this unit's attack to the front enemy unit.",
+        "french": "Inflige des dégâts valant l'attaque de cette unité à l'ennemi en 1re ligne.",
+        "german": "Füge der vordersten gegnerischen Einheit Schaden im Ausmaß des Angriffs dieser Einheit zu.",
+        "russian": "Наносит переднему врагу урон, равный атаке этого бойца.",
+        "portuguese": "Causa dano igual ao ataque desta unidade à unidade inimiga na frente.",
+        "chinese": "对前排敌方单位造成相当于该单位攻击力的伤害。",
+        "spanish": "Inflige tanto daño como el ataque de esta unidad a la primera unidad enemiga.",
+        "chinese_traditional": "對前排敵方單位造成等同於此單位攻擊力的傷害。",
+        "korean": "이 유닛의 공격력만큼 전열 적 유닛에 피해를 줍니다.",
+        "japanese": "前列の敵ユニットにこのユニットの攻撃力に等しいダメージを与える。"
+      },
+      "trigger": "card_exhausted",
+      "effects": [
+        "@MonsterCrucibleSteward.triggers0.effects0"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterCrucibleSteward.triggers0.effects0",
+      "name": "CardEffectDamagePerSourceAttack",
+      "target_mode": "front_in_room",
+      "target_team": "heroes",
+      "param_int": 1
+    }
+  ]
+}

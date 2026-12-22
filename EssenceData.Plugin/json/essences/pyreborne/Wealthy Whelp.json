@@ -1,0 +1,69 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterGoldyWhelp",
+      "upgrade": "@MonsterGoldyWhelpSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterGoldyWhelpSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "status_effect_upgrades": [
+        {
+          "status": "avarice",
+          "count": 5
+        }
+      ],
+      "trigger_upgrades": [
+        "@MonsterGoldyWhelpSynthesisTrigger"
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterGoldyWhelpSynthesisTrigger",
+      "trigger": "post_combat",
+      "descriptions": {
+        "english": "Gain [avarice] [effect0.status0.power].",
+        "french": "Octroie [avarice] [effect0.status0.power].",
+        "german": "Erhalte [avarice] [effect0.status0.power].",
+        "russian": "Дает [effect0.status0.power] х[avarice].",
+        "portuguese": "Recebe [avarice] [effect0.status0.power].",
+        "chinese": "获得 [avarice] [effect0.status0.power]。",
+        "spanish": "Añade [avarice] [effect0.status0.power].",
+        "chinese_traditional": "獲得[avarice][effect0.status0.power]。",
+        "korean": "[avarice] [effect0.status0.power] 효과를 획득합니다.",
+        "japanese": "[avarice] [effect0.status0.power]を得る。"
+      },
+      "effects": [ "@MonsterGoldyWhelpSynthesisGainAvarice" ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterGoldyWhelpSynthesisGainAvarice",
+      "name": "CardEffectAddStatusEffect",
+      "target_mode": "self",
+      "param_status_effects": [
+        {
+          "status": "avarice",
+          "count": 5
+        }
+      ]
+    }
+  ]
+}

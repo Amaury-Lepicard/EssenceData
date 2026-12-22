@@ -1,0 +1,60 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterSentryTurret",
+      "upgrade": "@MonsterSentryTurretSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterSentryTurretSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_damage": -10,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "room_modifier_upgrades": [
+        "@MonsterSentryTurret.roomModifiers0"
+      ],
+      "status_effect_upgrades": [
+        {
+          "status": "restricted",
+          "count": 1
+        },
+        {
+          "status": "immobile",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "room_modifiers": [
+    {
+      "id": "MonsterSentryTurret.roomModifiers0",
+      "name": "RoomStateSentryAttackModifier",
+      "descriptions": {
+        "english": "Attacks immediately when an enemy moves.",
+        "french": "Attaque immédiatement quand un ennemi se déplace.",
+        "german": "Greift sofort an, wenn sich ein Feind bewegt.",
+        "russian": "Мгновенная атака при движении врага.",
+        "portuguese": "Ataca imediatamente quando um inimigo se move.",
+        "chinese": "当敌人移动时，立即发动攻击。",
+        "spanish": "Ataca inmediatamente cuando un enemigo se mueve.",
+        "chinese_traditional": "敵人移動時立刻攻擊。",
+        "korean": "적이 이동할 때 즉시 공격합니다.",
+        "japanese": "敵が移動すると即座に攻撃する。"
+      }
+    }
+  ]
+}

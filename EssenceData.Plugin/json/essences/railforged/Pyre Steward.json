@@ -1,0 +1,63 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterPyreSteward",
+      "upgrade": "@MonsterPyreStewardSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterPyreStewardSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_damage": 10,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [
+        "@MonsterPyreSteward.triggers0"
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterPyreSteward.triggers0",
+      "descriptions": {
+        "english": "Your Pyre gains [effect0.power] [attack].",
+        "french": "Votre Brasier gagne [effect0.power] [attack].",
+        "german": "Deine Höllenglut erhält [effect0.power] [attack].",
+        "russian": "Ваше Пекло получает [effect0.power] [attack].",
+        "portuguese": "Sua Pira ganha [effect0.power] [attack].",
+        "chinese": "你的薪火获得 [effect0.power] [attack]。",
+        "spanish": "Tu Pira obtiene [effect0.power] [attack].",
+        "chinese_traditional": "你的火堆獲得[effect0.power][attack]。",
+        "korean": "아군 화로가 [effect0.power] [attack]을 얻습니다.",
+        "japanese": "あなたの炉は[effect0.power]の[attack]を得る。"
+      },
+      "trigger": "on_kill",
+      "effects": [
+        "@MonsterPyreSteward.triggers0.effects0"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterPyreSteward.triggers0.effects0",
+      "name": "CardEffectBuffDamage",
+      "target_mode": "pyre",
+      "target_team": "none",
+      "param_int": 2,
+      "suppress_pyre_room_focus": true
+    }
+  ]
+}

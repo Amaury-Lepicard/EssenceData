@@ -1,0 +1,64 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterAlchemicalAssistant",
+      "upgrade": "@MonsterAlchemicalAssistantSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterAlchemicalAssistantSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_hp": 15,
+      "bonus_damage": 5,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [
+        "@MonsterAlchemicalAssistant.triggers0"
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterAlchemicalAssistant.triggers0",
+      "descriptions": {
+        "key": "CharacterData_descriptionKey-7e3755b63b5ddf0d-d967988d0bc2768458f2c0dc32dad708-v2",
+        "english": "Gain [effect0.power][coin].",
+        "french": "Octroie [effect0.power][coin].",
+        "german": "Erhalte [effect0.power][coin].",
+        "russian": "Дает [effect0.power][coin].",
+        "portuguese": "Recebe [effect0.power][coin].",
+        "chinese": "获得[effect0.power][coin]。",
+        "spanish": "Obtienes [effect0.power][coin].",
+        "chinese_traditional": "獲得[effect0.power][coin]。",
+        "korean": "[effect0.power][coin]를 획득합니다.",
+        "japanese": "[effect0.power][coin]を得る。"
+      },
+      "trigger": "on_death",
+      "effects": [
+        "@MonsterAlchemicalAssistant.triggers0.effects0"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterAlchemicalAssistant.triggers0.effects0",
+      "name": "CardEffectRewardGold",
+      "target_mode": "room",
+      "target_team": "none",
+      "param_int": 20
+    }
+  ]
+}

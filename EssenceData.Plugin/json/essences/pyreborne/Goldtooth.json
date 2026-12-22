@@ -1,0 +1,61 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterPlunderer",
+      "upgrade": "@MonsterPlundererSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterPlundererSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_hp": 15,
+      "bonus_damage": 5,
+      "cost_reduction": -1,
+      "x_cost_reduction": -1,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "room_modifier_upgrades": [
+        "@MonsterPlunderer.roomModifiers0"
+      ],
+      "status_effect_upgrades": [
+        {
+          "status": "avarice",
+          "count": 5
+        }
+      ]
+    }
+  ],
+  "room_modifiers": [
+    {
+      "id": "MonsterPlunderer.roomModifiers0",
+      "descriptions": {
+        "english": "+[power][attack] per [secondarypower][coin] you started the turn with.",
+        "french": "+[power][attack] par tranche de [secondarypower][coin] en début de tour.",
+        "german": "+[power][attack] pro [secondarypower][coin], die du zu Beginn des Zuges hattest.",
+        "russian": "+[power][attack] за каждое [secondarypower]-е [coin] в начале хода.",
+        "portuguese": "+[power][attack] para cada [secondarypower][coin] no início do turno.",
+        "chinese": "回合开始时，每拥有 [secondarypower][coin]，则+[power][attack]。",
+        "spanish": "+[power][attack] por cada [secondarypower][coin] que tuvieras al inicio del turno.",
+        "chinese_traditional": "回合開始時，每有[secondarypower][coin]獲得+[power][attack]。",
+        "korean": "턴 시작 시 가지고 있던 [secondarypower][coin]마다 +[power][attack]을 획득합니다.",
+        "japanese": "ターン開始時に、[secondarypower][coin]につき+[power][attack]。"
+      },
+      "name": "RoomStateSelfDamagePerGoldModifier",
+      "param_int": 5,
+      "param_int_2": 100
+    }
+  ]
+}

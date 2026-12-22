@@ -1,0 +1,77 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterUndying",
+      "upgrade": "@MonsterUndyingSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterUndyingSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [
+        "@MonsterUndying.triggers0"
+      ],
+      "status_effect_upgrades": [
+        {
+          "status": "tenacious",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterUndying.triggers0",
+      "descriptions": {
+        "english": "Deal damage to the front enemy unit equal to [effect0.power]x damage taken.",
+        "french": "Inflige des dégâts à l'ennemi en 1re ligne valant [effect0.power]x les dégâts subis.",
+        "german": "Füge der vordersten gegnerischen Einheit Schaden in Höhe von [effect0.power]x des erlittenen Schadens zu.",
+        "russian": "Наносит переднему врагу урон, равный х[effect0.power] от полученного урона.",
+        "portuguese": "Causa dano à unidade inimiga na frente igual a [effect0.power]x o dano recebido.",
+        "chinese": "对前排敌方单位造成 [effect0.power]倍承受的伤害。",
+        "spanish": "Inflige tanto daño a la primera unidad enemiga como el daño recibido x[effect0.power].",
+        "chinese_traditional": "對前排敵方單位造成等同於所受傷害[effect0.power]倍的傷害。",
+        "korean": "전열 적 유닛에 받은 피해의 [effect0.power]배만큼 피해를 줍니다.",
+        "japanese": "前列の敵ユニットに[effect0.power]x 受けたダメージに等しいダメージを与える。"
+      },
+      "trigger": "on_punish",
+      "effects": [
+        "@MonsterUndying.triggers0.effects0"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterUndying.triggers0.effects0",
+      "name": "CardEffectDamagePerOwnerDamageTaken",
+      "target_mode": "front_in_room",
+      "target_team": "heroes",
+      "param_int": 1
+    }
+  ],
+  "vfxs": [
+    {
+      "id": "MonsterUndying.attackVFX",
+      "vfx_left": {
+        "asset_name": "Assets/VFX/CharacterFX/Attacks/GenericHit/FX_GenericHitSlashHorizontal.prefab",
+        "asset_guid": "d465da54296b79d4299ab63c1d6eadba"
+      },
+      "spawn_location": "character_center"
+    }
+  ]
+}

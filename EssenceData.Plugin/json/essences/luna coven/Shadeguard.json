@@ -1,0 +1,67 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterFaeSunsetter",
+      "upgrade": "@MonsterFaeSunsetterSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterFaeSunsetterSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "bonus_damage": 10,
+      "bonus_hp": 20,
+      "bonus_size": 1
+    },
+    {
+      "id": "UpgradeMaxHpFrontUnitUpgrade",
+      "bonus_damage": 10,
+      "bonus_hp": 15
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterFaeSunsetter.triggers0",
+      "descriptions": {
+        "key": "CharacterData_descriptionKey-45adb7cbf5ab0114-ed1192619e2f34946b7a3be3ffd39146-v2",
+        "english": "If it is [moonshade], gain +[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health].",
+        "french": "Si c'est [moonshade], donne +[effect0.upgrade.bonusdamage][attack] et +[effect0.upgrade.bonushp][health].",
+        "german": "Ist es [moonshade], erhalte +[effect0.upgrade.bonusdamage][attack] und +[effect0.upgrade.bonushp][health].",
+        "russian": "В [moonshade] дает +[effect0.upgrade.bonusdamage][attack] и +[effect0.upgrade.bonushp][health].",
+        "portuguese": "Se for [moonshade], receberá +[effect0.upgrade.bonusdamage][attack] e +[effect0.upgrade.bonushp][health].",
+        "chinese": "若月相为[moonshade]，则获得+[effect0.upgrade.bonusdamage][attack]和+[effect0.upgrade.bonushp][health]。",
+        "spanish": "Si es [moonshade], añade +[effect0.upgrade.bonusdamage][attack] y +[effect0.upgrade.bonushp][health].",
+        "chinese_traditional": "若為[moonshade]，獲得+[effect0.upgrade.bonusdamage][attack]和+[effect0.upgrade.bonushp][health]。",
+        "korean": "[moonshade] 상태일 경우, +[effect0.upgrade.bonusdamage][attack] 및 +[effect0.upgrade.bonushp][health]을 획득합니다.",
+        "japanese": "[moonshade]の場合、+[effect0.upgrade.bonusdamage][attack]と+[effect0.upgrade.bonushp][health]を得る。"
+      },
+      "trigger": "post_combat",
+      "effects": [
+        "@MonsterFaeSunsetter.triggers0.effects0"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterFaeSunsetter.triggers0.effects0",
+      "name": "CardEffectAddCardUpgradeToUnitsOnMoonPhase",
+      "target_mode": "self",
+      "param_upgrade": "@UpgradeMaxHpFrontUnitUpgrade",
+      "param_int": 1
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterCelebrant",
+      "upgrade": "@MonsterCelebrantSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterCelebrantSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_hp": 10,
+      "bonus_damage": 10,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "status_effect_upgrades": [
+        {
+          "status": "zeal",
+          "count": 10
+        }
+      ],
+      "room_modifier_upgrades": [
+        "@MonsterCelebrantSynthesis.roomModifierUpgrades0"
+      ]
+    }
+  ],
+  "room_modifiers": [
+    {
+      "id": "MonsterCelebrantSynthesis.roomModifierUpgrades0",
+      "descriptions": {
+        "english": "Gain +[power][attack] for every missing [secondarypower][health].",
+        "french": "Octroie +[power][attack] par tranche de [secondarypower][health] manquants.",
+        "german": "Erhalte +[power][attack] pro fehlender [secondarypower][health].",
+        "russian": "Дает +[power][attack] за каждые недостающие [secondarypower][health].",
+        "portuguese": "Recebe +[power][attack] para cada [secondarypower][health] faltando.",
+        "chinese": "每损失 [secondarypower][health]，获得 +[power][attack]。",
+        "spanish": "Añade +[power][attack] por cada [secondarypower][health] faltante.",
+        "chinese_traditional": "每缺少[secondarypower][health]獲得+[power][attack]。",
+        "korean": "잃은 [secondarypower][health] 하나마다 +[power][attack]을 획득합니다.",
+        "japanese": "失った[secondarypower][health]につき、+[power][attack]を得る。"
+      },
+      "in_play_descriptions": {
+        "english": "Gain +[power][attack] for every missing [secondarypower][health].",
+        "french": "Octroie +[power][attack] par tranche de [secondarypower][health] manquants.",
+        "german": "Erhalte +[power][attack] pro fehlender [secondarypower][health].",
+        "russian": "Дает +[power][attack] за каждые недостающие [secondarypower][health].",
+        "portuguese": "Recebe +[power][attack] para cada [secondarypower][health] faltando.",
+        "chinese": "每损失 [secondarypower][health]，获得 +[power][attack]。",
+        "spanish": "Añade +[power][attack] por cada [secondarypower][health] faltante.",
+        "chinese_traditional": "每缺少[secondarypower][health]獲得+[power][attack]。",
+        "korean": "잃은 [secondarypower][health] 하나마다 +[power][attack]을 획득합니다.",
+        "japanese": "失った[secondarypower][health]につき、+[power][attack]を得る。"
+      },
+      "name": "RoomStateSelfDamagePerMissingHp",
+      "param_int": 1,
+      "param_int_2": 1
+    }
+  ]
+}

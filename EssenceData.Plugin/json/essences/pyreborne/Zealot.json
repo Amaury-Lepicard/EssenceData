@@ -1,0 +1,68 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterZealot",
+      "upgrade": "@MonsterZealotSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterZealotSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_hp": 10,
+      "bonus_damage": 10,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [
+        "@MonsterZealot.triggers0"
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterZealot.triggers0",
+      "descriptions": {
+        "english": "Apply [pyregel] [effect0.status0.power] to enemy units.",
+        "french": "Inflige [pyregel] [effect0.status0.power] aux unités ennemies.",
+        "german": "Wende [pyregel] [effect0.status0.power] auf gegnerische Einheiten an.",
+        "russian": "Накладывает [pyregel] х[effect0.status0.power] на всех врагов.",
+        "portuguese": "Aplica [pyregel] [effect0.status0.power] às unidades inimigas.",
+        "chinese": "对所有敌方单位施加 [pyregel] [effect0.status0.power]。",
+        "spanish": "Añade [pyregel] [effect0.status0.power] a las unidades enemigas.",
+        "chinese_traditional": "對敵方單位施加[pyregel][effect0.status0.power]。",
+        "korean": "적 유닛들에게 [pyregel] [effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "敵ユニットに[pyregel] [effect0.status0.power]を付与する。"
+      },
+      "trigger": "on_turn_begin",
+      "effects": [
+        "@MonsterZealot.triggers0.effects0"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterZealot.triggers0.effects0",
+      "name": "CardEffectAddStatusEffect",
+      "target_mode": "room",
+      "target_team": "heroes",
+      "param_status_effects": [
+        {
+          "status": "pyregel",
+          "count": 5
+        }
+      ]
+    }
+  ]
+}

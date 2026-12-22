@@ -1,0 +1,72 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterSpikedriverFactory",
+      "upgrade": "@MonsterSpikedriverFactorySynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterSpikedriverFactorySynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_hp": 25,
+      "bonus_size": 1,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false
+    },
+    {
+      "id": "MonsterSpikedriverFactorySynthesisSpikedriverSpiderUpgrade",
+      "bonus_damage": 10,
+      "bonus_hp": 10,
+      "status_effect_upgrades": [
+        {
+          "status": "burst",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterSpikedriverFactorySynthesis.triggerUpgrades0.effects0",
+      "name": "CardEffectSpawnMonster",
+      "param_int": 2,
+      "param_bool": true,
+      "param_character": "MonsterSpikedriverSpider",
+      "param_upgrade": "@MonsterSpikedriverFactorySynthesisSpikedriverSpiderUpgrade"
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterSpikedriverFactorySynthesis.triggerUpgrades0",
+      "descriptions": {
+        "english": "Summon [effect0.power] <b>Spikedriver Spider</b> units with [effect0.upgrade.bonusdamage][attack], [effect0.upgrade.bonushp][health], and [burst] [effect0.upgrade.status0.power].",
+        "french": "Invoque <nobr>[effect0.power] unités</nobr> <b>Araignée plante-crampons</b> avec [effect0.upgrade.bonusdamage][attack], [effect0.upgrade.bonushp][health] et [burst] [effect0.upgrade.status0.power].",
+        "german": "Beschwöre [effect0.power] <b>Nageltreiber-Spinne</b>-Einheiten mit [effect0.upgrade.bonusdamage][attack], [effect0.upgrade.bonushp][health] und [burst] [effect0.upgrade.status0.power].",
+        "russian": "Призывает [effect0.power] юнитов <b>Паука-костыльщика</b> с [effect0.upgrade.bonusdamage][attack], [effect0.upgrade.bonushp][health] и [burst] [effect0.upgrade.status0.power].",
+        "portuguese": "Invoca [effect0.power] unidades de <b>Aranha Crava-Prego</b> com [effect0.upgrade.bonusdamage][attack], [effect0.upgrade.bonushp][health] e [burst] [effect0.upgrade.status0.power].",
+        "chinese": "召唤 [effect0.power] 个<b>钉锤蜘蛛</b>单位，使其获得 [effect0.upgrade.bonusdamage][attack]、[effect0.upgrade.bonushp][health] 和 [burst] [effect0.upgrade.status0.power]。",
+        "spanish": "Invoca [effect0.power] unidades de <b>Araña clavadera</b> con [effect0.upgrade.bonusdamage][attack], [effect0.upgrade.bonushp][health] y [burst] [effect0.upgrade.status0.power].",
+        "chinese_traditional": "召喚[effect0.power]個<b>尖刺驅動者蜘蛛</b>單位，使其獲得[effect0.upgrade.bonusdamage][attack]、[effect0.upgrade.bonushp][health]和[burst][effect0.upgrade.status0.power]。",
+        "korean": "<b>쐐기 타격 거미</b> 유닛 [effect0.power]개를 소환합니다. 이 유닛들은 [effect0.upgrade.bonusdamage][attack], [effect0.upgrade.bonushp][health] 및 [burst] [effect0.upgrade.status0.power]를 얻습니다.",
+        "japanese": "<b>スパイクドライバー・スパイダー</b>ユニットを[effect0.power]体召喚し、[effect0.upgrade.bonusdamage][attack]、[effect0.upgrade.bonushp][health]、および[burst] [effect0.upgrade.status0.power]を付与する。"
+      }
+      "trigger": "on_spawn",
+      "effects": [
+        "@MonsterBogChrysalisSynthesis.triggerUpgrades0.effects0"
+      ]
+    }
+  ]
+}

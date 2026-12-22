@@ -1,0 +1,69 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterScourgedZealot",
+      "upgrade": "@MonsterScourgedZealotSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterScourgedZealotSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_hp": 30,
+      "bonus_size": 1,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [
+        "@MonsterScourgedZealot.triggers0"
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterScourgedZealot.triggers0",
+      "descriptions": {
+        "english": "Gain [zeal] equal to half the damage taken.",
+        "french": "Octroie une valeur de [zeal] égale à la moitié des dégâts subis.",
+        "german": "Erhalte [zeal] in Höhe der Hälfte des erlittenen Schadens.",
+        "russian": "Дает [zeal] в размере половины полученного урона.",
+        "portuguese": "Recebe [zeal] igual à metade do dano recebido.",
+        "chinese": "获得相当于所受伤害一半的[zeal]。",
+        "spanish": "Añade [zeal] equivalente a la mitad del daño recibido.",
+        "chinese_traditional": "獲得相當於所受傷害一半的[zeal]。",
+        "korean": "받은 피해의 절반만큼 [zeal]을 획득합니다.",
+        "japanese": "受けたダメージの半分に等しい[zeal]を得る。"
+      },
+      "trigger": "on_hit",
+      "effects": [
+        "@MonsterScourgedZealot.triggers0.effects0"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterScourgedZealot.triggers0.effects0",
+      "name": "CardEffectAddStatusEffectPerFriendlyDamageTaken",
+      "target_mode": "self",
+      "param_status_effects": [
+        {
+          "status": "zeal",
+          "count": 1
+        }
+      ],
+      "param_int": 2,
+      "param_bool_2": true
+    }
+  ]
+}

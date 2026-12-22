@@ -1,0 +1,67 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterPricklyPuffball",
+      "upgrade": "@MonsterPricklyPuffballSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterPricklyPuffballSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "bonus_hp": 15,
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [
+        "@MonsterPricklyPuffball.triggers0"
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterPricklyPuffball.triggers0",
+      "descriptions": {
+        "english": "Apply [decay] [effect0.status0.power] to the attacker.",
+        "french": "Inflige [decay] [effect0.status0.power] à l'attaquant.",
+        "german": "Wende [decay] [effect0.status0.power] auf den Angreifer an.",
+        "russian": "Накладывает на атакующего [decay] х[effect0.status0.power].",
+        "portuguese": "Aplica [decay] [effect0.status0.power] ao atacante.",
+        "chinese": "对攻击者施加 [decay] [effect0.status0.power]。",
+        "spanish": "Añade [decay] [effect0.status0.power] al atacante.",
+        "chinese_traditional": "對攻擊者施加[decay][effect0.status0.power]。",
+        "korean": "공격자에 [decay] [effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "攻撃者に[decay] [effect0.status0.power]を付与する。"
+      },
+      "trigger": "on_hit",
+      "effects": [
+        "@MonsterPricklyPuffball.triggers0.effects0"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterPricklyPuffball.triggers0.effects0",
+      "name": "CardEffectAddStatusEffect",
+      "target_mode": "last_attacker_character",
+      "target_team": "heroes",
+      "param_status_effects": [
+        {
+          "status": "decay",
+          "count": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
+  "essences": [
+    {
+      "character": "MonsterHulkingMass",
+      "upgrade": "@MonsterHulkingMassSynthesis"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "MonsterHulkingMassSynthesis",
+      "descriptions": {
+        "english": "",
+        "french": "",
+        "german": "",
+        "russian": "",
+        "portuguese": "",
+        "chinese": "",
+        "spanish": "",
+        "chinese_traditional": "",
+        "korean": "",
+        "japanese": ""
+      },
+      "hide_icon_on_card": true,
+      "show_description_on_cards": false,
+      "trigger_upgrades": [
+        "@MonsterHulkingMass.triggers0"
+      ]
+    }
+  ],
+  "character_triggers": [
+    {
+      "id": "MonsterHulkingMass.triggers0",
+      "descriptions": {
+        "english": "Gain [armor] [effect0.status0.power].",
+        "french": "Octroie [armor] [effect0.status0.power].",
+        "german": "Erhalte [armor] [effect0.status0.power].",
+        "russian": "дается [armor] х[effect0.status0.power].",
+        "portuguese": "Recebe [armor] [effect0.status0.power].",
+        "chinese": "获得 [armor] [effect0.status0.power]。",
+        "spanish": "Añade [armor] [effect0.status0.power].",
+        "chinese_traditional": "獲得[armor][effect0.status0.power]。",
+        "korean": "[armor] [effect0.status0.power] 효과를 획득합니다.",
+        "japanese": "[armor] [effect0.status0.power]を得る。"
+      },
+      "trigger": "on_reanimated",
+      "effects": [
+        "@MonsterHulkingMass.triggers0.effects0"
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "MonsterHulkingMass.triggers0.effects0",
+      "name": "CardEffectAddStatusEffect",
+      "target_mode": "self",
+      "param_status_effects": [
+        {
+          "status": "armor",
+          "count": 40
+        }
+      ]
+    }
+  ]
+}
