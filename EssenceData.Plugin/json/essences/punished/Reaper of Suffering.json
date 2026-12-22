@@ -37,7 +37,7 @@
       "ability_upgrade": "GrimDiscipleAbility"
     }
   ],
-  "ability_descriptions": [
+  "cards": [
     {
       "id": "GrimDiscipleAbility",
       "names": {

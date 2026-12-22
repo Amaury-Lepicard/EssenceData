@@ -27,7 +27,7 @@
       "ability_upgrade": "Meathook_Ability"
     }
   ],
-  "ability_descriptions": [
+  "cards": [
     {
       "id": "Meathook_Ability",
       "names": {

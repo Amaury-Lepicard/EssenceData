@@ -27,7 +27,7 @@
       "ability_upgrade": "RailgunnerFireAbility"
     }
   ],
-  "ability_descriptions": [
+  "cards": [
     {
       "id": "RailgunnerFireAbility",
       "names": {

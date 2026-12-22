@@ -27,7 +27,7 @@
       "ability_upgrade": "@ScavengeAbility"
     }
   ],
-  "ability_descriptions": [
+  "cards": [
     {
       "id": "ScavengeAbility",
       "names": {

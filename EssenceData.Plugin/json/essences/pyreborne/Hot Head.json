@@ -28,7 +28,7 @@
       "ability_upgrade": "@HotHeadSynthesisAbility"
     }
   ],
-  "ability_descriptions": [
+  "cards": [
     {
       "id": "HotHeadSythesisAbility",
       "names": {

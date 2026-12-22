@@ -28,7 +28,7 @@
     }
   ],
   /// Here for script. ignore.
-  "ability_descriptions": [
+  "cards": [
     {
       "id": "SlamAbility",
       "names": {
