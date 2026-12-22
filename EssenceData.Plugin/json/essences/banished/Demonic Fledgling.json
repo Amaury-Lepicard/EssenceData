@@ -33,7 +33,6 @@
     {
       "id": "MonsterHeroInTraining.triggers0",
       "descriptions": {
-        "key": "CharacterData_descriptionKey-8a586835c2c942bb-ad30cb8f3aeeca34aa5cc65cfe543bbd-v2",
         "english": "Gain [valor] [effect0.status0.power].",
         "french": "Octroie [valor] [effect0.status0.power].",
         "german": "Erhalte [valor] [effect0.status0.power].",
@@ -53,7 +52,6 @@
     {
       "id": "MonsterHeroInTraining.triggers1",
       "descriptions": {
-        "key": "CharacterData_descriptionKey-ab23808ca24baa89-ad30cb8f3aeeca34aa5cc65cfe543bbd-v2",
         "english": "Gain [rage] [effect0.status0.power].",
         "french": "Octroie [rage] [effect0.status0.power].",
         "german": "Erhalte [rage] [effect0.status0.power].",

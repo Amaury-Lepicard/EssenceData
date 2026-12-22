@@ -32,7 +32,6 @@
     {
       "id": "MonsterMagmaCultist.triggers0",
       "descriptions": {
-        "key": "CharacterData_descriptionKey-07b868f0d693670d-80b9b04de42238843bd3e21856313c30-v2",
         "english": "Apply [pyregel] [effect0.status0.power] to enemy units.",
         "french": "Inflige [pyregel] [effect0.status0.power] aux unités ennemies.",
         "german": "Wende [pyregel] [effect0.status0.power] auf gegnerische Einheiten an.",

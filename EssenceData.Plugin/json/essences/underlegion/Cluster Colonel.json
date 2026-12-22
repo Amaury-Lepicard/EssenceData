@@ -39,7 +39,6 @@
     {
       "id": "MonsterClusterColonel.triggers0",
       "descriptions": {
-        "key": "CharacterData_descriptionKey-d45ed6b6261e0a3f-81017a85f1a2e4249bc7dd0c644a1571-v2",
         "english": "[spawn] [effect0.power].",
         "french": "<b>Génère</b> [effect0.power].",
         "german": "[spawn] [effect0.power].",

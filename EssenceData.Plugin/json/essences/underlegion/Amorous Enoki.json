@@ -39,7 +39,6 @@
     {
       "id": "MonsterAmorousEnoki.triggers0",
       "descriptions": {
-        "key": "CharacterData_descriptionKey-ae1cfde98d5301b1-e8aa4f017bb18c24689924dbb03a9943-v2",
         "english": "Apply +[effect0.power][health] to friendly units.",
         "french": "Applique +[effect0.power][health] aux alliés.",
         "german": "Wende +[effect0.power][health] auf verbündete Einheiten an.",

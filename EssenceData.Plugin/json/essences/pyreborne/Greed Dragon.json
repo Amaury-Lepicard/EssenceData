@@ -70,30 +70,10 @@
     {
       "id": "MonsterGreedDragon.triggers0.effects0.additionalTooltips0",
       "descriptions": {
-        "key": "HudTooltip_DragonsHoardInactive_Body",
-        "english": "Earn Dragon's Hoard and loot it outside of battle for valuable rewards.",
-        "french": "Augmentez le Trésor du dragon et utilisez-le en dehors des combats pour obtenir de précieuses récompenses.",
-        "german": "Hol dir mit dem Drachenschatz außerhalb des Kampfes wertvolle Belohnungen.",
-        "russian": "Заработайте Драконий клад и обменяйте его на награду в перерыве между боями.",
-        "portuguese": "Ganhe Tesouro do Dragão e o saqueie fora da batalha para obter recompensas valiosas.",
-        "chinese": "获得龙族宝藏，在非战斗状态下将其搜刮以获得宝贵的奖励。",
-        "spanish": "Consigue Tesoro de dragón y saquéalo después de la batalla para ganar recompensas valiosas.",
-        "chinese_traditional": "賺取龍之寶藏並在戰鬥外掠奪它來獲得寶貴獎勵。",
-        "korean": "드래곤의 재보를 획득하고 전투 후 재보를 열어 귀중한 보상을 받으세요.",
-        "japanese": "竜の財宝を獲得し、バトル外で回収して貴重な報酬を手に入れよう。"
+        "key": "HudTooltip_DragonsHoardInactive_Body"
       },
       "titles": {
-        "key": "HudTooltip_DragonsHoard_Title",
-        "english": "[dragonshoardicon]Dragon's Hoard",
-        "french": "[dragonshoardicon]Trésor du dragon",
-        "german": "[dragonshoardicon]Drachenschatz",
-        "russian": "[dragonshoardicon] Драконий клад",
-        "portuguese": "[dragonshoardicon]Tesouro do Dragão",
-        "chinese": "[dragonshoardicon]龙族宝藏",
-        "spanish": "[dragonshoardicon]Tesoro de dragón",
-        "chinese_traditional": "[dragonshoardicon]龍之寶藏",
-        "korean": "[dragonshoardicon]드래곤의 재보",
-        "japanese": "竜の財宝[dragonshoardicon]"
+        "key": "HudTooltip_DragonsHoard_Title"
       },
       "style": "default"
     }

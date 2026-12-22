@@ -10,16 +10,16 @@
     {
       "id": "MonsterDeathsDancerSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[shift]: Apply +[charactertrigger0.effect0.upgrade.bonusdamage][attack] to friendly units.",
+        "french": "[shift]: Confère +[charactertrigger0.effect0.upgrade.bonusdamage][attack] aux alliés.",
+        "german": "[shift]: Wende +[charactertrigger0.effect0.upgrade.bonusdamage][attack] auf verbündete Einheiten an.",
+        "russian": "[shift]: Дает союзникам +[charactertrigger0.effect0.upgrade.bonusdamage][attack].",
+        "portuguese": "[shift]: Concede +[charactertrigger0.effect0.upgrade.bonusdamage][attack] às unidades aliadas.",
+        "chinese": "[shift]: 使所有友方单位获得 +[charactertrigger0.effect0.upgrade.bonusdamage][attack]。",
+        "spanish": "[shift]: Añade +[charactertrigger0.effect0.upgrade.bonusdamage][attack] a las unidades aliadas.",
+        "chinese_traditional": "[shift]: 對友方單位施加+[charactertrigger0.effect0.upgrade.bonusdamage][attack]。",
+        "korean": "[shift]: 아군 유닛들에게 +[charactertrigger0.effect0.upgrade.bonusdamage][attack]을 적용합니다.",
+        "japanese": "[shift]: 味方ユニットに+[charactertrigger0.effect0.upgrade.bonusdamage][attack]を付与する。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

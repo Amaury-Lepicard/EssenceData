@@ -32,7 +32,6 @@
     {
       "id": "MonsterDivineDancer.triggers0",
       "descriptions": {
-        "key": "CharacterData_descriptionKey-93c18c937ac87ee8-fef77742d10474344812e69cd1794689-v2",
         "english": "Apply [armor] [effect0.status0.power] to friendly units.",
         "french": "Confère [armor] [effect0.status0.power] aux unités alliées.",
         "german": "Wende [armor] [effect0.status0.power] auf verbündete Einheiten an.",

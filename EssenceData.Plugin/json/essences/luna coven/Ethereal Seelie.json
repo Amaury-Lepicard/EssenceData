@@ -69,30 +69,10 @@
     {
       "id": "MonsterEtherealSeelie.roomModifiers0.additionalTooltips0",
       "descriptions": {
-        "key": "CardTraitMagicPower_TooltipText",
-        "english": "Increases the amount of damage dealt and health restored by spells.",
-        "french": "Augmente la quantité de dommages infligés et de PV restaurés par les sorts.",
-        "german": "Erhöht die Menge an zugefügtem Schaden und wiederhergestellter Gesundheit durch Zauber.",
-        "russian": "Увеличивает количество наносимого чарами урона и восстанавливаемого ими здоровья.",
-        "portuguese": "Aumenta a quantidade de dano causado e de vida restaurada por feitiços.",
-        "chinese": "提高法术造成的伤害与恢复的生命值。",
-        "spanish": "Aumenta la cantidad de daño infligido y salud restaurada con los hechizos.",
-        "chinese_traditional": "增加法術造成的傷害和恢復的生命值。",
-        "korean": "주문으로 주는 피해와 회복량이 증가합니다.",
-        "japanese": "呪文によるダメージと体力の回復量を増加させる。"
+        "key": "CardTraitMagicPower_TooltipText"
       },
       "titles": {
-        "key": "CardTraitMagicPower_TooltipTitle",
-        "english": "Magic Power",
-        "french": "Puissance magique",
-        "german": "Magische Kraft",
-        "russian": "Сила магии",
-        "portuguese": "Poder Mágico",
-        "chinese": "魔法强度",
-        "spanish": "Poder mágico",
-        "chinese_traditional": "魔法力量",
-        "korean": "마법력",
-        "japanese": "魔力"
+        "key": "CardTraitMagicPower_TooltipTitle"
       }
     }
   ]

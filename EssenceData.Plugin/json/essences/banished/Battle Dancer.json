@@ -10,16 +10,16 @@
     {
       "id": "MonsterBattleDancerSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[shift]: Apply [valor] [charactertrigger0.effect0.status0.power] to friendly units.",
+        "french": "[shift]: Confère [valor] [charactertrigger0.effect0.status0.power] aux unités alliées.",
+        "german": "[shift]: Wende [valor] [charactertrigger0.effect0.status0.power] auf verbündete Einheiten an.",
+        "russian": "[shift]: На союзников накладывается [valor] х[charactertrigger0.effect0.status0.power].",
+        "portuguese": "[shift]: Concede [valor] [charactertrigger0.effect0.status0.power] às unidades aliadas.",
+        "chinese": "[shift]: 使友方单位获得[valor] [charactertrigger0.effect0.status0.power]。",
+        "spanish": "[shift]: Añade [valor] [charactertrigger0.effect0.status0.power] a las unidades aliadas.",
+        "chinese_traditional": "[shift]: 對友方單位施加[valor][charactertrigger0.effect0.status0.power]。",
+        "korean": "[shift]: 아군 유닛들에게 [valor] [charactertrigger0.effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "[shift]: 味方ユニットに[valor] [charactertrigger0.effect0.status0.power]を付与する。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

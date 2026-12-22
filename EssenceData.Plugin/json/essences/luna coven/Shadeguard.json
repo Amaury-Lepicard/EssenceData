@@ -37,7 +37,6 @@
     {
       "id": "MonsterFaeSunsetter.triggers0",
       "descriptions": {
-        "key": "CharacterData_descriptionKey-45adb7cbf5ab0114-ed1192619e2f34946b7a3be3ffd39146-v2",
         "english": "If it is [moonshade], gain +[effect0.upgrade.bonusdamage][attack] and +[effect0.upgrade.bonushp][health].",
         "french": "Si c'est [moonshade], donne +[effect0.upgrade.bonusdamage][attack] et +[effect0.upgrade.bonushp][health].",
         "german": "Ist es [moonshade], erhalte +[effect0.upgrade.bonusdamage][attack] und +[effect0.upgrade.bonushp][health].",

@@ -76,30 +76,10 @@
     {
       "id": "MonsterCondemnedBerserker1.triggers0.effects0.additionalTooltips0",
       "descriptions": {
-        "key": "DevotionLevel_TooltipText",
-        "english": "Friendly units gain [zeal] and some Punished cards grow stronger with each [devotionlevel].",
-        "french": "Les alliés gagnent [zeal] et certaines cartes de Châtiés se renforcent à chaque [devotionlevel].",
-        "german": "Verbündete Einheiten erhalten [zeal] und einige Gegeißelten-Karten werden mit steigendem [devotionlevel] stärker.",
-        "russian": "Каждый новый [devotionlevel] дает [zeal] и усиливает часть карт клана Мучеников.",
-        "portuguese": "Unidades aliadas recebem [zeal] e algumas cartas de Castigados ficam mais fortes a cada [devotionlevel].",
-        "chinese": "友方单位获得 [zeal]，且某些受罚者卡牌随着 [devotionlevel] 的提高而变得更加强大。",
-        "spanish": "Las unidades aliadas añaden [zeal] y algunas cartas de Castigados se vuelven más fuertes con cada [devotionlevel].",
-        "chinese_traditional": "友方單位獲得[zeal]，部分受罰者卡牌每有一個[devotionlevel]就會變得更強。",
-        "korean": "아군 유닛들이 [zeal] 효과를 획득하며, 일부 처벌받은 자 카드는 [devotionlevel] 하나마다 더 강해집니다.",
-        "japanese": "味方ユニットが[zeal]を得る。[devotionlevel]ごとに、一部の処罰族カードが強くなる。"
+        "key": "DevotionLevel_TooltipText"
       },
       "titles": {
-        "key": "DevotionLevel_TooltipTitle",
-        "english": "Monolith Level",
-        "french": "Niveau de Monolithe",
-        "german": "Monolith-Level",
-        "russian": "Уровень Монолита",
-        "portuguese": "Nível do Monólito",
-        "chinese": "巨石等级",
-        "spanish": "Nivel de Monolito",
-        "chinese_traditional": "巨石等級",
-        "korean": "모노리스 레벨",
-        "japanese": "モノリスレベル"
+        "key": "DevotionLevel_TooltipTitle"
       }
     }
   ]

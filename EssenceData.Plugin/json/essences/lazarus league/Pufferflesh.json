@@ -33,7 +33,6 @@
     {
       "id": "MonsterPufferflesh.graftedEquipment.effects0.paramCardUpgradeData.triggerUpgrades0",
       "descriptions": {
-        "key": "CardUpgradeData_descriptionKey-4b4eb2245d1a0511-0e813fee626cb3141b8d4a79020dd051-v2",
         "english": "Gain [spikes] [effect0.status0.power].",
         "french": "Octroie [spikes] [effect0.status0.power].",
         "german": "Erhalte [spikes] [effect0.status0.power].",

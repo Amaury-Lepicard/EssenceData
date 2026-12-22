@@ -10,16 +10,16 @@
     {
       "id": "MonsterHymnistSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[multistrike] [status0.power].",
+        "french": "[multistrike] [status0.power].",
+        "german": "[multistrike] [status0.power].",
+        "russian": "[multistrike] [status0.power].",
+        "portuguese": "[multistrike] [status0.power].",
+        "chinese": "[multistrike] [status0.power]。",
+        "spanish": "[multistrike] [status0.power].",
+        "chinese_traditional": "[multistrike] [status0.power]。",
+        "korean": "[multistrike] [status0.power].",
+        "japanese": "[multistrike] [status0.power]。"
       },
       "status_effect_upgrades": [
         {

@@ -34,7 +34,6 @@
     {
       "id": "MonsterAlchemicalAssistant.triggers0",
       "descriptions": {
-        "key": "CharacterData_descriptionKey-7e3755b63b5ddf0d-d967988d0bc2768458f2c0dc32dad708-v2",
         "english": "Gain [effect0.power][coin].",
         "french": "Octroie [effect0.power][coin].",
         "german": "Erhalte [effect0.power][coin].",
