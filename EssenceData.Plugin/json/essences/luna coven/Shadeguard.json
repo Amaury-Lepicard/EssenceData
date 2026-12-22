@@ -25,7 +25,8 @@
       "show_description_on_cards": false,
       "bonus_damage": 10,
       "bonus_hp": 20,
-      "bonus_size": 1
+      "bonus_size": 1,
+      "trigger_upgrades": [ "@MonsterFaeSunsetter.triggers0" ]
     },
     {
       "id": "UpgradeMaxHpFrontUnitUpgrade",

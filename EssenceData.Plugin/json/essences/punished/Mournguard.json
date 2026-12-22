@@ -10,16 +10,16 @@
     {
       "id": "MonsterCelebrantSynthesis",
       "descriptions": {
-        "english": "+[bonusdamage][attack], +[bonushp][health], [zeal] [status0.power], and Gain +[roommodifier0.power][attack] for every missing [secondarypower][health].",
-        "french": "+[bonusdamage][attack], +[bonushp][health], [zeal] [status0.power] et Octroie +[roommodifier0.power][attack] par tranche de [secondarypower][health] manquants.",
-        "german": "+[bonusdamage][attack], +[bonushp][health], [zeal] [status0.power] und Erhalte +[roommodifier0.power][attack] pro fehlender [secondarypower][health].",
-        "russian": "+[bonusdamage][attack], +[bonushp][health], [zeal] [status0.power] и Дает +[roommodifier0.power][attack] за каждые недостающие [secondarypower][health].",
-        "portuguese": "+[bonusdamage][attack], +[bonushp][health], [zeal] [status0.power] e Recebe +[roommodifier0.power][attack] para cada [secondarypower][health] faltando.",
-        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，[zeal] [status0.power]，每损失 [secondarypower][health]，获得 +[roommodifier0.power][attack]。",
-        "spanish": "+[bonusdamage][attack], +[bonushp][health], [zeal] [status0.power] y Añade +[roommodifier0.power][attack] por cada [secondarypower][health] faltante.",
-        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]、[zeal] [status0.power]和每缺少[secondarypower][health]獲得+[roommodifier0.power][attack]。",
-        "korean": "+[bonusdamage][attack], +[bonushp][health], [zeal] [status0.power] 및 잃은 [secondarypower][health] 하나마다 +[roommodifier0.power][attack]을 획득합니다.",
-        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、[zeal] [status0.power]、および失った[secondarypower][health]につき、+[roommodifier0.power][attack]を得る。"
+        "english": "+[bonusdamage][attack], +[bonushp][health], [zeal] [status0.power], and Gain +[roommodifier0.power][attack] for every missing [roommodifier0.secondarypower][health].",
+        "french": "+[bonusdamage][attack], +[bonushp][health], [zeal] [status0.power] et Octroie +[roommodifier0.power][attack] par tranche de [roommodifier0.secondarypower][health] manquants.",
+        "german": "+[bonusdamage][attack], +[bonushp][health], [zeal] [status0.power] und Erhalte +[roommodifier0.power][attack] pro fehlender [roommodifier0.secondarypower][health].",
+        "russian": "+[bonusdamage][attack], +[bonushp][health], [zeal] [status0.power] и Дает +[roommodifier0.power][attack] за каждые недостающие [roommodifier0.secondarypower][health].",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health], [zeal] [status0.power] e Recebe +[roommodifier0.power][attack] para cada [roommodifier0.secondarypower][health] faltando.",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，[zeal] [status0.power]，每损失 [roommodifier0.secondarypower][health]，获得 +[roommodifier0.power][attack]。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health], [zeal] [status0.power] y Añade +[roommodifier0.power][attack] por cada [roommodifier0.secondarypower][health] faltante.",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]、[zeal] [status0.power]和每缺少[roommodifier0.secondarypower][health]獲得+[roommodifier0.power][attack]。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health], [zeal] [status0.power] 및 잃은 [roommodifier0.secondarypower][health] 하나마다 +[roommodifier0.power][attack]을 획득합니다.",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、[zeal] [status0.power]、および失った[roommodifier0.secondarypower][health]につき、+[roommodifier0.power][attack]を得る。"
       },
       "bonus_hp": 10,
       "bonus_damage": 10,

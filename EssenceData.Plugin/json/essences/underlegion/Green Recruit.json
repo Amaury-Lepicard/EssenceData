@@ -10,16 +10,16 @@
     {
       "id": "MonsterGenerousHostSynthesis",
       "descriptions": {
-        "english": "[bonussize][size] and '[extinguish]: [spawn] [charactertrigger0.effect0.power].'",
-        "french": "[bonussize][size] et « [extinguish]: [spawn] [charactertrigger0.effect0.power] ».",
-        "german": "[bonussize][size] und „[extinguish]: [spawn] [charactertrigger0.effect0.power]“.",
-        "russian": "[bonussize][size] и «[extinguish]: [spawn] х[charactertrigger0.effect0.power]».",
-        "portuguese": "[bonussize][size] e '[extinguish]: [spawn] [charactertrigger0.effect0.power]'.",
-        "chinese": "[bonussize][size]，“[extinguish]: [spawn] [charactertrigger0.effect0.power]”。",
-        "spanish": "[bonussize][size] y «[extinguish]: [spawn] [charactertrigger0.effect0.power]».",
-        "chinese_traditional": "[bonussize][size]和「[extinguish]: [spawn][charactertrigger0.effect0.power]」。",
-        "korean": "[bonussize][size] 및 “[extinguish]: [spawn] [charactertrigger0.effect0.power]”.",
-        "japanese": "[bonussize][size]および「[extinguish]: [spawn] [charactertrigger0.effect0.power]」。"
+        "english": "[bonussize][size] and '[extinguish]: [spawn] [charactertrigger0.effect0.status0.power].'",
+        "french": "[bonussize][size] et « [extinguish]: [spawn] [charactertrigger0.effect0.status0.power] ».",
+        "german": "[bonussize][size] und „[extinguish]: [spawn] [charactertrigger0.effect0.status0.power]“.",
+        "russian": "[bonussize][size] и «[extinguish]: [spawn] х[charactertrigger0.effect0.status0.power]».",
+        "portuguese": "[bonussize][size] e '[extinguish]: [spawn] [charactertrigger0.effect0.status0.power]'.",
+        "chinese": "[bonussize][size]，“[extinguish]: [spawn] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "[bonussize][size] y «[extinguish]: [spawn] [charactertrigger0.effect0.status0.power]».",
+        "chinese_traditional": "[bonussize][size]和「[extinguish]: [spawn][charactertrigger0.effect0.status0.power]」。",
+        "korean": "[bonussize][size] 및 “[extinguish]: [spawn] [charactertrigger0.effect0.status0.power]”.",
+        "japanese": "[bonussize][size]および「[extinguish]: [spawn] [charactertrigger0.effect0.status0.power]」。"
       },
       "bonus_size": -1,
       "hide_icon_on_card": true,

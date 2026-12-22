@@ -24,7 +24,8 @@
       "bonus_hp": 25,
       "bonus_size": 1,
       "hide_icon_on_card": true,
-      "show_description_on_cards": false
+      "show_description_on_cards": false,
+      "trigger_upgrades": [ "@MonsterSpikedriverFactorySynthesis.triggerUpgrades0" ]
     },
     {
       "id": "MonsterSpikedriverFactorySynthesisSpikedriverSpiderUpgrade",
@@ -65,7 +66,7 @@
       },
       "trigger": "on_spawn",
       "effects": [
-        "@MonsterBogChrysalisSynthesis.triggerUpgrades0.effects0"
+        "@MonsterSpikedriverFactorySynthesis.triggerUpgrades0.effects0"
       ]
     }
   ]

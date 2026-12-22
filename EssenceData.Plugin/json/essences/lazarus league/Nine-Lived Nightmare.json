@@ -58,8 +58,14 @@
   "effects": [
     {
       "id": "MonsterNineLivedNightmare.triggers0.effects0",
-      "name": "CardEffectRemoveEquipment",
-      "target_mode": "self"
+      "name": "CardEffectAddStatusEffect",
+      "target_mode": "self",
+      "param_status_effects": [
+        {
+          "status": "undying",
+          "count": 1
+        }
+      ]
     }
   ]
 }

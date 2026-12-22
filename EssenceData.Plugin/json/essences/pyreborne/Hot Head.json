@@ -10,13 +10,13 @@
     {
       "id": "MonsterHotHeadSynthesis",
       "descriptions": {
-        "english": "[bonusdamage][attack], +[bonushp][health], and '[ability]: Ember breath'.",
-        "french": "[bonusdamage][attack], +[bonushp][health] et « [ability]: Souffle de braise ».",
+        "english": "[bonusdamage][attack], +[bonushp][health], and '[ability]: Ember Breath'.",
+        "french": "[bonusdamage][attack], +[bonushp][health] et « [ability]: Souffle de Braise ».",
         "german": "[bonusdamage][attack], +[bonushp][health] und „[ability]: Glutatem“.",
         "russian": "[bonusdamage][attack], +[bonushp][health] и «[ability]: Дыхание углей».",
-        "portuguese": "[bonusdamage][attack], +[bonushp][health] e '[ability]: Sopro de brasa'.",
+        "portuguese": "[bonusdamage][attack], +[bonushp][health] e '[ability]: Sopro de Brasa'.",
         "chinese": "[bonusdamage][attack]，+[bonushp][health]，“[ability]: 余烬吐息”。",
-        "spanish": "[bonusdamage][attack], +[bonushp][health] y «[ability]: Aliento de brasas».",
+        "spanish": "[bonusdamage][attack], +[bonushp][health] y «[ability]: Aliento de Brasas».",
         "chinese_traditional": "[bonusdamage][attack]、+[bonushp][health]和「[ability]: 餘燼吐息」。",
         "korean": "[bonusdamage][attack], +[bonushp][health] 및 “[ability]: 잿불 숨결”.",
         "japanese": "[bonusdamage][attack]、+[bonushp][health]、および「[ability]: 残り火の吐息」。"
