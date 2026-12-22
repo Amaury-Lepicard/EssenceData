@@ -10,16 +10,16 @@
     {
       "id": "MonsterEtherealSeelieSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[conduit] [status0.power] and Apply +[roommodifier0.power] stacks of [conduit] each time it is applied to this unit.",
+        "french": "[conduit] [status0.power] et Applique +[roommodifier0.power] cumuls de [conduit] chaque fois qu'il est appliqué à cette unité.",
+        "german": "[conduit] [status0.power] und Wende jedes Mal, wenn [conduit] auf diese Einheit angewendet wird, +[roommodifier0.power] Stapel [conduit] an.",
+        "russian": "[conduit] [status0.power] и Каждый раз, когда на этого бойца накладывается [conduit], накладывай на него на +[roommodifier0.power] слоя [conduit] больше.",
+        "portuguese": "[conduit] [status0.power] e Aplique +[roommodifier0.power] cargas de [conduit] sempre que ele for aplicado a esta unidade.",
+        "chinese": "[conduit] [status0.power]，每次对该单位施加[conduit]时，额外施加+[roommodifier0.power]层[conduit]。",
+        "spanish": "[conduit] [status0.power] y Aplica +[roommodifier0.power] acumulaciones de [conduit] cada vez que se aplique a esta unidad.",
+        "chinese_traditional": "[conduit] [status0.power]和每次對此單位施加[conduit]時，額外施加+[roommodifier0.power]層[conduit]。",
+        "korean": "[conduit] [status0.power] 및 이 유닛에게 [conduit] 효과를 적용할 때마다 [conduit] 중첩을 +[roommodifier0.power]만큼 더 적용합니다.",
+        "japanese": "[conduit] [status0.power]およびこのユニットに[conduit]を付与するたびに、+[roommodifier0.power]スタック分を追加で付与する。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

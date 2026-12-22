@@ -10,16 +10,16 @@
     {
       "id": "MonsterSpikedriverFactorySynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "+[bonushp][health], +[bonussize][size], and '[summon]: Summon [charactertrigger0.effect0.power] <b>Spikedriver Spider</b> units with [charactertrigger0.effect0.upgrade.bonusdamage][attack], [charactertrigger0.effect0.upgrade.bonushp][health], and [burst] [charactertrigger0.effect0.upgrade.status0.power].'",
+        "french": "+[bonushp][health], +[bonussize][size] et « [summon]: Invoque <nobr>[charactertrigger0.effect0.power] unités</nobr> <b>Araignée plante-crampons</b> avec [charactertrigger0.effect0.upgrade.bonusdamage][attack], [charactertrigger0.effect0.upgrade.bonushp][health] et [burst] [charactertrigger0.effect0.upgrade.status0.power] ».",
+        "german": "+[bonushp][health], +[bonussize][size] und „[summon]: Beschwöre [charactertrigger0.effect0.power] <b>Nageltreiber-Spinne</b>-Einheiten mit [charactertrigger0.effect0.upgrade.bonusdamage][attack], [charactertrigger0.effect0.upgrade.bonushp][health] und [burst] [charactertrigger0.effect0.upgrade.status0.power]“.",
+        "russian": "+[bonushp][health], +[bonussize][size] и «[summon]: Призывает [charactertrigger0.effect0.power] юнитов <b>Паука-костыльщика</b> с [charactertrigger0.effect0.upgrade.bonusdamage][attack], [charactertrigger0.effect0.upgrade.bonushp][health] и [burst] [charactertrigger0.effect0.upgrade.status0.power]».",
+        "portuguese": "+[bonushp][health], +[bonussize][size] e '[summon]: Invoca [charactertrigger0.effect0.power] unidades de <b>Aranha Crava-Prego</b> com [charactertrigger0.effect0.upgrade.bonusdamage][attack], [charactertrigger0.effect0.upgrade.bonushp][health] e [burst] [charactertrigger0.effect0.upgrade.status0.power]'.",
+        "chinese": "+[bonushp][health]，+[bonussize][size]，“[summon]: 召唤 [charactertrigger0.effect0.power] 个<b>钉锤蜘蛛</b>单位，使其获得 [charactertrigger0.effect0.upgrade.bonusdamage][attack]、[charactertrigger0.effect0.upgrade.bonushp][health] 和 [burst] [charactertrigger0.effect0.upgrade.status0.power]”。",
+        "spanish": "+[bonushp][health], +[bonussize][size] y «[summon]: Invoca [charactertrigger0.effect0.power] unidades de <b>Araña clavadera</b> con [charactertrigger0.effect0.upgrade.bonusdamage][attack], [charactertrigger0.effect0.upgrade.bonushp][health] y [burst] [charactertrigger0.effect0.upgrade.status0.power]».",
+        "chinese_traditional": "+[bonushp][health]、+[bonussize][size]和「[summon]: 召喚[charactertrigger0.effect0.power]個<b>尖刺驅動者蜘蛛</b>單位，使其獲得[charactertrigger0.effect0.upgrade.bonusdamage][attack]、[charactertrigger0.effect0.upgrade.bonushp][health]和[burst][charactertrigger0.effect0.upgrade.status0.power]」。",
+        "korean": "+[bonushp][health], +[bonussize][size] 및 “[summon]: <b>쐐기 타격 거미</b> 유닛 [charactertrigger0.effect0.power]개를 소환합니다. 이 유닛들은 [charactertrigger0.effect0.upgrade.bonusdamage][attack], [charactertrigger0.effect0.upgrade.bonushp][health] 및 [burst] [charactertrigger0.effect0.upgrade.status0.power]를 얻습니다”.",
+        "japanese": "+[bonushp][health]、+[bonussize][size]、および「[summon]: <b>スパイクドライバー・スパイダー</b>ユニットを[charactertrigger0.effect0.power]体召喚し、[charactertrigger0.effect0.upgrade.bonusdamage][attack]、[charactertrigger0.effect0.upgrade.bonushp][health]、および[burst] [charactertrigger0.effect0.upgrade.status0.power]を付与する」。"
       },
       "bonus_hp": 25,
       "bonus_size": 1,
@@ -62,7 +62,7 @@
         "chinese_traditional": "召喚[effect0.power]個<b>尖刺驅動者蜘蛛</b>單位，使其獲得[effect0.upgrade.bonusdamage][attack]、[effect0.upgrade.bonushp][health]和[burst][effect0.upgrade.status0.power]。",
         "korean": "<b>쐐기 타격 거미</b> 유닛 [effect0.power]개를 소환합니다. 이 유닛들은 [effect0.upgrade.bonusdamage][attack], [effect0.upgrade.bonushp][health] 및 [burst] [effect0.upgrade.status0.power]를 얻습니다.",
         "japanese": "<b>スパイクドライバー・スパイダー</b>ユニットを[effect0.power]体召喚し、[effect0.upgrade.bonusdamage][attack]、[effect0.upgrade.bonushp][health]、および[burst] [effect0.upgrade.status0.power]を付与する。"
-      }
+      },
       "trigger": "on_spawn",
       "effects": [
         "@MonsterBogChrysalisSynthesis.triggerUpgrades0.effects0"

@@ -10,16 +10,16 @@
     {
       "id": "MonsterLasherSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "+[bonusdamage][attack] and '[strike]: Deal [charactertrigger0.effect0.power] damage to the friendly unit directly in front of this one.'",
+        "french": "+[bonusdamage][attack] et « [strike]: Inflige <nobr>[charactertrigger0.effect0.power] DGT</nobr> à l'unité alliée juste devant cette unité ».",
+        "german": "+[bonusdamage][attack] und „[strike]: Füge der verbündeten Einheit direkt vor dieser Einheit [charactertrigger0.effect0.power] Schaden zu“.",
+        "russian": "+[bonusdamage][attack] и «[strike]: Наносит [charactertrigger0.effect0.power] урона единственному союзнику, стоящему непосредственно перед этим бойцом».",
+        "portuguese": "+[bonusdamage][attack] e '[strike]: Causa [charactertrigger0.effect0.power] de dano à única unidade aliada diretamente à frente desta unidade'.",
+        "chinese": "+[bonusdamage][attack]，“[strike]: 对该单位正前方的那一个友方单位造成 [charactertrigger0.effect0.power] 点伤害”。",
+        "spanish": "+[bonusdamage][attack] y «[strike]: Inflige [charactertrigger0.effect0.power] de daño a la única unidad aliada justo delante de esta unidad».",
+        "chinese_traditional": "+[bonusdamage][attack]和「[strike]: 對此單位正前方的那一個友方單位造成[charactertrigger0.effect0.power]點傷害」。",
+        "korean": "+[bonusdamage][attack] 및 “[strike]: 이 유닛 바로 앞에 있는 아군 유닛 하나에게 [charactertrigger0.effect0.power]의 피해를 줍니다”.",
+        "japanese": "+[bonusdamage][attack]および「[strike]: このユニットのすぐ前にいる味方ユニット1体に[charactertrigger0.effect0.power]のダメージを与える」。"
       },
       "bonus_damage": 10,
       "hide_icon_on_card": true,

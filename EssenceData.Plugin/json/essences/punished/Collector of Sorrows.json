@@ -10,20 +10,23 @@
     {
       "id": "MonsterCollectorOfSorrowsSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "'[punish]: Gain [pain] equal to damage taken.' and '[extinguish]: Deal damage to the front enemy unit equal to [charactertrigger1.effect0.power]x the [pain] count.'",
+        "french": "« [punish]: Octroie une valeur de [pain] égale aux dégâts subis. » et « [extinguish]: Inflige à l'unité ennemie en première ligne des dégâts équivalant à [charactertrigger1.effect0.power] fois le nombre de [pain] ».",
+        "german": "„[punish]: Erhalte [pain] in Höhe des erlittenen Schadens.“ und „[extinguish]: Füge der vordersten gegnerischen Einheit Schaden in Höhe des [charactertrigger1.effect0.power]-Fachen der [pain]-Anzahl zu“.",
+        "russian": "«[punish]: Дает [pain], равный полученному урону.» и «[extinguish]: Наносит переднему вражескому бойцу урон, равный числу [pain], умноженному на [charactertrigger1.effect0.power]».",
+        "portuguese": "'[punish]: Recebe [pain] igual ao dano recebido.' e '[extinguish]: Causa à unidade inimiga da linha de frente dano igual à quantidade de [pain] multiplicada por [charactertrigger1.effect0.power]'.",
+        "chinese": "“[punish]: 获得等同于受到伤害量的 [pain]。”，“[extinguish]: 对前排敌方单位造成相当于[pain]数量乘以[charactertrigger1.effect0.power]的伤害”。",
+        "spanish": "«[punish]: Añade [pain] igual al daño recibido.» y «[extinguish]: Inflige a la unidad enemiga de la primera fila un daño igual a la cantidad de [pain] multiplicada por [charactertrigger1.effect0.power]».",
+        "chinese_traditional": "「[punish]: 獲得等同於所受傷害量的[pain]。」和「[extinguish]: 對前排敵方單位造成相當於[pain]數量乘以[charactertrigger1.effect0.power]的傷害」。",
+        "korean": "“[punish]: 받은 피해만큼 [pain]을 획득합니다.” 및 “[extinguish]: [pain] 중첩 수에 [charactertrigger1.effect0.power]을 곱한 만큼 전방의 적 유닛에게 피해를 줍니다”.",
+        "japanese": "「[punish]: 受けたダメージに等しい[pain]を得る。」および「[extinguish]: 前列の敵ユニットに、[pain]の数に[charactertrigger1.effect0.power]を掛けた値に等しいダメージを与える」。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,
-      "trigger_upgrades": [ "@MonsterCollectorOfSorrowsSynthesis.resolve", "@MonsterCollectorOfSorrowsSynthesis.extinguish" ]
+      "trigger_upgrades": [
+        "@MonsterCollectorOfSorrowsSynthesis.resolve",
+        "@MonsterCollectorOfSorrowsSynthesis.extinguish"
+      ]
     }
   ],
   "character_triggers": [
@@ -42,7 +45,9 @@
         "korean": "받은 피해만큼 [pain]을 획득합니다.",
         "japanese": "受けたダメージに等しい[pain]を得る。"
       },
-      "effects": [ "@MonsterCollectorOfSorrows.unitAbility.effects0" ]
+      "effects": [
+        "@MonsterCollectorOfSorrows.unitAbility.effects0"
+      ]
     },
     {
       "id": "MonsterCollectorOfSorrowsSynthesis.extinguish",
@@ -59,7 +64,9 @@
         "korean": "[pain] 중첩 수에 [effect0.power]을 곱한 만큼 전방의 적 유닛에게 피해를 줍니다.",
         "japanese": "前列の敵ユニットに、[pain]の数に[effect0.power]を掛けた値に等しいダメージを与える。"
       },
-      "effects": [ "@MonsterCollectorOfSorrows.unitAbility.effects1" ]
+      "effects": [
+        "@MonsterCollectorOfSorrows.unitAbility.effects1"
+      ]
     }
   ],
   "effects": [

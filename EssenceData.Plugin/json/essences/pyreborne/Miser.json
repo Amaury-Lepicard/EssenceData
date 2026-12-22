@@ -10,16 +10,16 @@
     {
       "id": "MonsterMiserSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[bonussize][size] and [avarice] [status0.power].",
+        "french": "[bonussize][size] et [avarice] [status0.power].",
+        "german": "[bonussize][size] und [avarice] [status0.power].",
+        "russian": "[bonussize][size] и [avarice] [status0.power].",
+        "portuguese": "[bonussize][size] e [avarice] [status0.power].",
+        "chinese": "[bonussize][size]，[avarice] [status0.power]。",
+        "spanish": "[bonussize][size] y [avarice] [status0.power].",
+        "chinese_traditional": "[bonussize][size]和[avarice] [status0.power]。",
+        "korean": "[bonussize][size] 및 [avarice] [status0.power].",
+        "japanese": "[bonussize][size]および[avarice] [status0.power]。"
       },
       "bonus_size": -1,
       "hide_icon_on_card": true,

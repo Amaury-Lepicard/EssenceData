@@ -10,16 +10,16 @@
     {
       "id": "MonsterScornedAngelSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "+[bonusdamage][attack], +[bonushp][health], and '[summon]: Gain +[charactertrigger0.effect0.upgrade.bonusdamage][attack] and +[charactertrigger0.effect0.upgrade.bonushp][health] per [devotionlevel].'",
+        "french": "+[bonusdamage][attack], +[bonushp][health] et « [summon]: Octroie +[charactertrigger0.effect0.upgrade.bonusdamage][attack] et +[charactertrigger0.effect0.upgrade.bonushp][health] par [devotionlevel] ».",
+        "german": "+[bonusdamage][attack], +[bonushp][health] und „[summon]: Erhalte +[charactertrigger0.effect0.upgrade.bonusdamage][attack] und +[charactertrigger0.effect0.upgrade.bonushp][health] pro [devotionlevel]“.",
+        "russian": "+[bonusdamage][attack], +[bonushp][health] и «[summon]: Дает +[charactertrigger0.effect0.upgrade.bonusdamage][attack] и +[charactertrigger0.effect0.upgrade.bonushp][health] за каждый [devotionlevel]».",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health] e '[summon]: Recebe +[charactertrigger0.effect0.upgrade.bonusdamage][attack] e +[charactertrigger0.effect0.upgrade.bonushp][health] por [devotionlevel]'.",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，“[summon]: 每有一 [devotionlevel]，就获得 +[charactertrigger0.effect0.upgrade.bonusdamage][attack] 和+[charactertrigger0.effect0.upgrade.bonushp][health]”。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health] y «[summon]: Añade +[charactertrigger0.effect0.upgrade.bonusdamage][attack] y +[charactertrigger0.effect0.upgrade.bonushp][health] por cada [devotionlevel]».",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]和「[summon]: 每[devotionlevel]獲得+[charactertrigger0.effect0.upgrade.bonusdamage][attack]和+[charactertrigger0.effect0.upgrade.bonushp][health]」。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health] 및 “[summon]: [devotionlevel] 하나당 +[charactertrigger0.effect0.upgrade.bonusdamage][attack] 및 +[charactertrigger0.effect0.upgrade.bonushp][health]을 획득합니다”.",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、および「[summon]: [devotionlevel]1つにつき+[charactertrigger0.effect0.upgrade.bonusdamage][attack]と+[charactertrigger0.effect0.upgrade.bonushp][health]を得る」。"
       },
       "bonus_hp": 10,
       "bonus_damage": 10,

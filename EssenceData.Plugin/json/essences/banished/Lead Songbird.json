@@ -10,16 +10,16 @@
     {
       "id": "MonsterLeadSongbirdSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[summon]: Apply [valor] [charactertrigger0.effect0.status0.power] to friendly units.",
+        "french": "[summon]: Confère [valor] [charactertrigger0.effect0.status0.power] aux unités alliées.",
+        "german": "[summon]: Wende [charactertrigger0.effect0.status0.power] [valor] auf verbündete Einheiten an.",
+        "russian": "[summon]: На союзников накладывается [valor] х[charactertrigger0.effect0.status0.power].",
+        "portuguese": "[summon]: Concede [valor] [charactertrigger0.effect0.status0.power] às unidades aliadas.",
+        "chinese": "[summon]: 使友方单位获得[valor] [charactertrigger0.effect0.status0.power]。",
+        "spanish": "[summon]: Añade [valor] [charactertrigger0.effect0.status0.power] a las unidades aliadas.",
+        "chinese_traditional": "[summon]: 對友方單位施加[valor][charactertrigger0.effect0.status0.power]。",
+        "korean": "[summon]: 아군 유닛들에게 [valor] [charactertrigger0.effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "[summon]: 味方ユニットに[valor] [charactertrigger0.effect0.status0.power]を付与する。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,
@@ -44,7 +44,9 @@
         "korean": "아군 유닛들에게 [valor] [effect0.status0.power] 효과를 적용합니다.",
         "japanese": "味方ユニットに[valor] [effect0.status0.power]を付与する。"
       },
-      "effects": [ "@MonsterLeadSongbird.triggers0.effects0" ]
+      "effects": [
+        "@MonsterLeadSongbird.triggers0.effects0"
+      ]
     }
   ],
   "effects": [

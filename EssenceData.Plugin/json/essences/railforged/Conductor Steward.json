@@ -10,16 +10,16 @@
     {
       "id": "MonsterForemanStewardSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "'[rally]: Apply +[charactertrigger0.effect0.upgrade.bonusdamage][attack] and +[charactertrigger0.effect0.upgrade.bonushp][health] to the summoned unit.' and '[ability]: Rallying Whistle'.",
+        "french": "« [rally]: Applique +[charactertrigger0.effect0.upgrade.bonusdamage][attack] et +[charactertrigger0.effect0.upgrade.bonushp][health] à l'unité invoquée. » et « [ability]: Sifflet de ralliement ».",
+        "german": "„[rally]: Wende +[charactertrigger0.effect0.upgrade.bonusdamage][attack] und +[charactertrigger0.effect0.upgrade.bonushp][health] auf die gerufene Einheit an.“ und „[ability]: Sammelpfiff“.",
+        "russian": "«[rally]: Призванному бойцу дается +[charactertrigger0.effect0.upgrade.bonusdamage][attack] и +[charactertrigger0.effect0.upgrade.bonushp][health].» и «[ability]: Свисток для сбора».",
+        "portuguese": "'[rally]: Concede +[charactertrigger0.effect0.upgrade.bonusdamage][attack] e +[charactertrigger0.effect0.upgrade.bonushp][health] à unidade invocada.' e '[ability]: Apito de reagrupamento'.",
+        "chinese": "“[rally]: 使被召唤的单位获得 +[charactertrigger0.effect0.upgrade.bonusdamage][attack] 和 +[charactertrigger0.effect0.upgrade.bonushp][health]。”，“[ability]: 集结哨”。",
+        "spanish": "«[rally]: Añade +[charactertrigger0.effect0.upgrade.bonusdamage][attack] y +[charactertrigger0.effect0.upgrade.bonushp][health] a la unidad invocada.» y «[ability]: Silbato de reunión».",
+        "chinese_traditional": "「[rally]: 對召喚的單位施加+[charactertrigger0.effect0.upgrade.bonusdamage][attack]和+[charactertrigger0.effect0.upgrade.bonushp][health]。」和「[ability]: 集結哨」。",
+        "korean": "“[rally]: 소환한 유닛 하나에 +[charactertrigger0.effect0.upgrade.bonusdamage][attack] 및 +[charactertrigger0.effect0.upgrade.bonushp][health]을 적용합니다.” 및 “[ability]: 집결 호루라기”.",
+        "japanese": "「[rally]: 召喚されたユニットに+[charactertrigger0.effect0.upgrade.bonusdamage][attack]と+[charactertrigger0.effect0.upgrade.bonushp][health]を付与する。」および「[ability]: 集合の笛」。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,
@@ -55,7 +55,6 @@
         "chinese_traditional": "對友方單位施加[burst][effect0.status0.power]。",
         "korean": "아군 유닛들에게 [burst] [effect0.status0.power] 효과를 적용합니다.",
         "japanese": "味方ユニットに[burst] [effect0.status0.power]を付与する。"
-
       },
       "card_type": "spell",
       "rarity": "common",

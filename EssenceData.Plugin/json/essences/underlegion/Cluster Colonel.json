@@ -10,16 +10,16 @@
     {
       "id": "MonsterClusterColonelSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "+[bonusdamage][attack], [armor] [status0.power], and '[resolve]: [spawn] [charactertrigger0.effect0.power].'",
+        "french": "+[bonusdamage][attack], [armor] [status0.power] et « [resolve]: <b>Génère</b> [charactertrigger0.effect0.power] ».",
+        "german": "+[bonusdamage][attack], [armor] [status0.power] und „[resolve]: [spawn] [charactertrigger0.effect0.power]“.",
+        "russian": "+[bonusdamage][attack], [armor] [status0.power] и «[resolve]: [spawn] х[charactertrigger0.effect0.power]».",
+        "portuguese": "+[bonusdamage][attack], [armor] [status0.power] e '[resolve]: [spawn] [charactertrigger0.effect0.power]'.",
+        "chinese": "+[bonusdamage][attack]，[armor] [status0.power]，“[resolve]: [spawn] [charactertrigger0.effect0.power]”。",
+        "spanish": "+[bonusdamage][attack], [armor] [status0.power] y «[resolve]: [spawn] [charactertrigger0.effect0.power]».",
+        "chinese_traditional": "+[bonusdamage][attack]、[armor] [status0.power]和「[resolve]: [spawn][charactertrigger0.effect0.power]」。",
+        "korean": "+[bonusdamage][attack], [armor] [status0.power] 및 “[resolve]: [spawn] [charactertrigger0.effect0.power]”.",
+        "japanese": "+[bonusdamage][attack]、[armor] [status0.power]、および「[resolve]: [spawn] [charactertrigger0.effect0.power]」。"
       },
       "bonus_damage": 10,
       "hide_icon_on_card": true,

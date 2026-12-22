@@ -10,16 +10,16 @@
     {
       "id": "MonsterCondemnedBerserker1Synthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[multistrike] [status0.power] and '[summon]: Gain [multistrike] [charactertrigger0.effect0.status0.power] for every [charactertrigger0.effect0.secondarypower] [devotionlevels].'",
+        "french": "[multistrike] [status0.power] et « [summon]: Octroie [multistrike] [charactertrigger0.effect0.status0.power] par tranche de [charactertrigger0.effect0.secondarypower] [devotionlevels] ».",
+        "german": "[multistrike] [status0.power] und „[summon]: Erhalte [multistrike] [charactertrigger0.effect0.status0.power] pro [charactertrigger0.effect0.secondarypower] [devotionlevels]“.",
+        "russian": "[multistrike] [status0.power] и «[summon]: Уровни монолита дают [multistrike]: по х[charactertrigger0.effect0.status0.power] за каждые [charactertrigger0.effect0.secondarypower]».",
+        "portuguese": "[multistrike] [status0.power] e '[summon]: Recebe [multistrike] [charactertrigger0.effect0.status0.power] para cada [charactertrigger0.effect0.secondarypower] [devotionlevels]'.",
+        "chinese": "[multistrike] [status0.power]，“[summon]: 每有 [charactertrigger0.effect0.secondarypower] [devotionlevels]，就获得 [multistrike] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "[multistrike] [status0.power] y «[summon]: Añade [multistrike][charactertrigger0.effect0.status0.power] por cada [charactertrigger0.effect0.secondarypower] [devotionlevels]».",
+        "chinese_traditional": "[multistrike] [status0.power]和「[summon]: 每有[charactertrigger0.effect0.secondarypower][devotionlevels]獲得[multistrike][charactertrigger0.effect0.status0.power]」。",
+        "korean": "[multistrike] [status0.power] 및 “[summon]: [charactertrigger0.effect0.secondarypower] [devotionlevels]마다 [multistrike] [charactertrigger0.effect0.status0.power] 효과를 획득합니다”.",
+        "japanese": "[multistrike] [status0.power]および「[summon]: [charactertrigger0.effect0.secondarypower] [devotionlevels]につき、[multistrike] [charactertrigger0.effect0.status0.power]を得る」。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

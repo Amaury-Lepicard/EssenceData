@@ -10,16 +10,16 @@
     {
       "id": "MonsterJuggernautSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "+[bonusdamage][attack], +[bonushp][health], and '[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] and +[charactertrigger0.effect0.upgrade.bonushp][health].'",
+        "french": "+[bonusdamage][attack], +[bonushp][health] et « [summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] et +[charactertrigger0.effect0.upgrade.bonushp][health] ».",
+        "german": "+[bonusdamage][attack], +[bonushp][health] und „[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] und +[charactertrigger0.effect0.upgrade.bonushp][health]“.",
+        "russian": "+[bonusdamage][attack], +[bonushp][health] и «[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] и +[charactertrigger0.effect0.upgrade.bonushp][health]».",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health] e '[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] e +[charactertrigger0.effect0.upgrade.bonushp][health]'.",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，“[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] 以及 +[charactertrigger0.effect0.upgrade.bonushp][health]”。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health] y «[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] y +[charactertrigger0.effect0.upgrade.bonushp][health]».",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]和「[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]和+[charactertrigger0.effect0.upgrade.bonushp][health]」。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health] 및 “[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] 및 +[charactertrigger0.effect0.upgrade.bonushp][health]”.",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、および「[summon]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]と+[charactertrigger0.effect0.upgrade.bonushp][health]」。"
       },
       "bonus_hp": 30,
       "bonus_damage": 30,

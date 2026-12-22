@@ -10,21 +10,20 @@
     {
       "id": "ScrivenerSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "'[ability]: Spellweave'.",
+        "french": "« [ability]: Tissage de sort ».",
+        "german": "„[ability]: Zauberflechte“.",
+        "russian": "«[ability]: Сплетение чар».",
+        "portuguese": "'[ability]: Feitiçaria'.",
+        "chinese": "“[ability]: 织法”。",
+        "spanish": "«[ability]: Enlace arcano».",
+        "chinese_traditional": "「[ability]: 咒語編織」。",
+        "korean": "“[ability]: 마법 직조”.",
+        "japanese": "「[ability]: 呪文織工」。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,
       "ability_upgrade": "ScrivenerAbility"
-
     }
   ],
   "cards": [

@@ -10,16 +10,16 @@
     {
       "id": "MonsterSquadLeaderSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[trample] and [troop] adds +[roommodifier0.power][attack] per stack.",
+        "french": "[trample] et +[roommodifier0.power][attack] par cumul de [troop].",
+        "german": "[trample] und [troop] erhält +[roommodifier0.power][attack] pro Stapel.",
+        "russian": "[trample] и За каждый [troop] добавляется +[roommodifier0.power][attack].",
+        "portuguese": "[trample] e [troop] adiciona +[roommodifier0.power][attack] por carga.",
+        "chinese": "[trample]，每层 [troop] 额外 +[roommodifier0.power][attack]。",
+        "spanish": "[trample] y [troop] añade +[roommodifier0.power][attack] por acumulación.",
+        "chinese_traditional": "[trample]和[troop]每層增加+[roommodifier0.power][attack]。",
+        "korean": "[trample] 및 효과 스택당 +[roommodifier0.power][attack]이 증가합니다.",
+        "japanese": "[trample]および[troop]の1スタックにつき+[roommodifier0.power][attack]が追加される。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

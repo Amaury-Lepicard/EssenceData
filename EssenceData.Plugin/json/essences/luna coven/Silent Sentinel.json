@@ -10,21 +10,23 @@
     {
       "id": "MonsterSilentSentinelSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "+[bonushp][health] and '[revenge]: Apply [spellweakness] [charactertrigger0.effect0.status0.power] to the attacker.'",
+        "french": "+[bonushp][health] et « [revenge]: Inflige [spellweakness] [charactertrigger0.effect0.status0.power] à l'attaquant ».",
+        "german": "+[bonushp][health] und „[revenge]: Wende [spellweakness] [charactertrigger0.effect0.status0.power] auf den Angreifer an“.",
+        "russian": "+[bonushp][health] и «[revenge]: Накладывает на атакующего [spellweakness] х[charactertrigger0.effect0.status0.power]».",
+        "portuguese": "+[bonushp][health] e '[revenge]: Aplica [spellweakness] [charactertrigger0.effect0.status0.power] ao atacante'.",
+        "chinese": "+[bonushp][health]，“[revenge]: 对攻击者施加 [spellweakness] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "+[bonushp][health] y «[revenge]: Añade [spellweakness] [charactertrigger0.effect0.status0.power] al atacante».",
+        "chinese_traditional": "+[bonushp][health]和「[revenge]: 對攻擊者施加[spellweakness][charactertrigger0.effect0.status0.power]」。",
+        "korean": "+[bonushp][health] 및 “[revenge]: 공격자에 [spellweakness] [charactertrigger0.effect0.status0.power] 효과를 적용합니다”.",
+        "japanese": "+[bonushp][health]および「[revenge]: 攻撃者に[spellweakness] [charactertrigger0.effect0.status0.power]を付与する」。"
       },
       "bonus_hp": 20,
       "hide_icon_on_card": true,
       "show_description_on_cards": false,
-      "trigger_upgrades": [ "@MonsterSilentSentinel.triggers0" ]
+      "trigger_upgrades": [
+        "@MonsterSilentSentinel.triggers0"
+      ]
     }
   ],
   "character_triggers": [
@@ -43,7 +45,9 @@
         "korean": "공격자에 [spellweakness] [effect0.status0.power] 효과를 적용합니다.",
         "japanese": "攻撃者に[spellweakness] [effect0.status0.power]を付与する。"
       },
-      "effects": [ "@MonsterSilentSentinel.triggers0.effects0" ]
+      "effects": [
+        "@MonsterSilentSentinel.triggers0.effects0"
+      ]
     }
   ],
   "effects": [

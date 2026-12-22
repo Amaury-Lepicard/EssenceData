@@ -10,16 +10,16 @@
     {
       "id": "MonsterMooncallerSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[costreduction][ember] and [mooncycle] triggers an additional time.",
+        "french": "[costreduction][ember] et Déclenche [mooncycle] une fois de plus.",
+        "german": "[costreduction][ember] und [mooncycle] wird ein weiteres Mal ausgelöst.",
+        "russian": "[costreduction][ember] и [mooncycle] срабатывает еще раз.",
+        "portuguese": "[costreduction][ember] e [mooncycle] aciona tempo adicional.",
+        "chinese": "[costreduction][ember]，[mooncycle] 额外触发一次。",
+        "spanish": "[costreduction][ember] y [mooncycle] se activa una vez más.",
+        "chinese_traditional": "[costreduction][ember]和[mooncycle]額外觸發一次。",
+        "korean": "[costreduction][ember] 및 [mooncycle] 효과가 한 번 더 발동합니다.",
+        "japanese": "[costreduction][ember]および[mooncycle]が追加で発動する。"
       },
       "cost_reduction": -1,
       "x_cost_reduction": -1,

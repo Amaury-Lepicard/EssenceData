@@ -10,17 +10,17 @@
     {
       "id": "MonsterAmorousEnokiSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
-      }
+        "english": "+[bonushp][health], [regen] [status0.power], and '[rally]: Apply +[charactertrigger0.effect0.power][health] to friendly units.'",
+        "french": "+[bonushp][health], [regen] [status0.power] et « [rally]: Applique +[charactertrigger0.effect0.power][health] aux alliés ».",
+        "german": "+[bonushp][health], [regen] [status0.power] und „[rally]: Wende +[charactertrigger0.effect0.power][health] auf verbündete Einheiten an“.",
+        "russian": "+[bonushp][health], [regen] [status0.power] и «[rally]: Союзникам даются +[charactertrigger0.effect0.power][health]».",
+        "portuguese": "+[bonushp][health], [regen] [status0.power] e '[rally]: Aplica +[charactertrigger0.effect0.power][health] às unidades aliadas'.",
+        "chinese": "+[bonushp][health]，[regen] [status0.power]，“[rally]: 使所有友方单位获得 +[charactertrigger0.effect0.power][health]”。",
+        "spanish": "+[bonushp][health], [regen] [status0.power] y «[rally]: Añade +[charactertrigger0.effect0.power][health] a las unidades aliadas».",
+        "chinese_traditional": "+[bonushp][health]、[regen] [status0.power]和「[rally]: 對友方單位施加+[charactertrigger0.effect0.power][health]」。",
+        "korean": "+[bonushp][health], [regen] [status0.power] 및 “[rally]: 아군 유닛들에게 +[charactertrigger0.effect0.power][health]을 적용합니다”.",
+        "japanese": "+[bonushp][health]、[regen] [status0.power]、および「[rally]: 味方ユニットに+[charactertrigger0.effect0.power][health]を付与する」。"
+      },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,
       "bonus_hp": 5,

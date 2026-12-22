@@ -10,16 +10,16 @@
     {
       "id": "MonsterRoyalWhelpSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "'[ability]: Expensive Taste'.",
+        "french": "« [ability]: Goûts de luxe ».",
+        "german": "„[ability]: Teurer Geschmack“.",
+        "russian": "«[ability]: Любовь к роскоши».",
+        "portuguese": "'[ability]: Gosto Refinado'.",
+        "chinese": "“[ability]: 昂贵品味”。",
+        "spanish": "«[ability]: Gustos caros».",
+        "chinese_traditional": "「[ability]: 高貴品味」。",
+        "korean": "“[ability]: 고급 취향”.",
+        "japanese": "「[ability]: 高価な趣味」。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

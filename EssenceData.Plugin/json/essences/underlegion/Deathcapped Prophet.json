@@ -10,16 +10,16 @@
     {
       "id": "MonsterDeathcappedProphetSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[rally]: Draw +[charactertrigger0.effect0.power] next turn.",
+        "french": "[rally]: Piochez +[charactertrigger0.effect0.power] au prochain tour.",
+        "german": "[rally]: Ziehe im nächsten Zug +[charactertrigger0.effect0.power].",
+        "russian": "[rally]: Вы берете +[charactertrigger0.effect0.power] в следующем ходу.",
+        "portuguese": "[rally]: Compre +[charactertrigger0.effect0.power] no próximo turno.",
+        "chinese": "[rally]: 下个回合抽 +[charactertrigger0.effect0.power] 张牌。",
+        "spanish": "[rally]: Roba +[charactertrigger0.effect0.power] en el próximo turno.",
+        "chinese_traditional": "[rally]: 下回合抽+[charactertrigger0.effect0.power]張牌。",
+        "korean": "[rally]: 다음 턴에 카드를 추가로 +[charactertrigger0.effect0.power]장 뽑습니다.",
+        "japanese": "[rally]: 次のターン、ドロー+[charactertrigger0.effect0.power]。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

@@ -10,16 +10,16 @@
     {
       "id": "MonsterUpbeatWarblerSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[quick].",
+        "french": "[quick].",
+        "german": "[quick].",
+        "russian": "[quick].",
+        "portuguese": "[quick].",
+        "chinese": "[quick]。",
+        "spanish": "[quick].",
+        "chinese_traditional": "[quick]。",
+        "korean": "[quick].",
+        "japanese": "[quick]。"
       },
       "status_effect_upgrades": [
         {

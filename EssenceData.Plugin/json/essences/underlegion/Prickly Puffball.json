@@ -10,16 +10,16 @@
     {
       "id": "MonsterPricklyPuffballSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "+[bonushp][health] and '[revenge]: Apply [decay] [charactertrigger0.effect0.status0.power] to the attacker.'",
+        "french": "+[bonushp][health] et « [revenge]: Inflige [decay] [charactertrigger0.effect0.status0.power] à l'attaquant ».",
+        "german": "+[bonushp][health] und „[revenge]: Wende [decay] [charactertrigger0.effect0.status0.power] auf den Angreifer an“.",
+        "russian": "+[bonushp][health] и «[revenge]: Накладывает на атакующего [decay] х[charactertrigger0.effect0.status0.power]».",
+        "portuguese": "+[bonushp][health] e '[revenge]: Aplica [decay] [charactertrigger0.effect0.status0.power] ao atacante'.",
+        "chinese": "+[bonushp][health]，“[revenge]: 对攻击者施加 [decay] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "+[bonushp][health] y «[revenge]: Añade [decay] [charactertrigger0.effect0.status0.power] al atacante».",
+        "chinese_traditional": "+[bonushp][health]和「[revenge]: 對攻擊者施加[decay][charactertrigger0.effect0.status0.power]」。",
+        "korean": "+[bonushp][health] 및 “[revenge]: 공격자에 [decay] [charactertrigger0.effect0.status0.power] 효과를 적용합니다”.",
+        "japanese": "+[bonushp][health]および「[revenge]: 攻撃者に[decay] [charactertrigger0.effect0.status0.power]を付与する」。"
       },
       "bonus_hp": 15,
       "hide_icon_on_card": true,

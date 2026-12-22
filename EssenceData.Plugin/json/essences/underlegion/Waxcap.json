@@ -10,16 +10,16 @@
     {
       "id": "MonsterEnthusiasticFanSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[resolve]: Apply [sap] [charactertrigger0.effect0.status0.power] to enemy units.",
+        "french": "[resolve]: Inflige [sap] [charactertrigger0.effect0.status0.power] aux unités ennemies.",
+        "german": "[resolve]: Wende [sap] [charactertrigger0.effect0.status0.power] auf gegnerische Einheiten an.",
+        "russian": "[resolve]: Накладывает [sap] х[charactertrigger0.effect0.status0.power] на всех врагов.",
+        "portuguese": "[resolve]: Aplica [sap] [charactertrigger0.effect0.status0.power] a todas as unidades inimigas.",
+        "chinese": "[resolve]: 对所有敌方单位施加 [sap] [charactertrigger0.effect0.status0.power]。",
+        "spanish": "[resolve]: Añade [sap] [charactertrigger0.effect0.status0.power] a las unidades enemigas.",
+        "chinese_traditional": "[resolve]: 對敵方單位施加[sap][charactertrigger0.effect0.status0.power]。",
+        "korean": "[resolve]: 적 유닛들에게 [sap] [charactertrigger0.effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "[resolve]: 敵ユニットに[sap] [charactertrigger0.effect0.status0.power]を付与する。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

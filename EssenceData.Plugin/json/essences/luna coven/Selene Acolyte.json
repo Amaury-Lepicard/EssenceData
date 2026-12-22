@@ -10,20 +10,22 @@
     {
       "id": "MonsterSeleneAcolyteSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[mageblade] [status0.power], [conduit] [status1.power], and '[slay]: Gain [conduit] [charactertrigger0.effect0.status0.power].'",
+        "french": "[mageblade] [status0.power], [conduit] [status1.power] et « [slay]: Octroie [conduit] [charactertrigger0.effect0.status0.power] ».",
+        "german": "[mageblade] [status0.power], [conduit] [status1.power] und „[slay]: Erhalte [charactertrigger0.effect0.status0.power] [conduit]“.",
+        "russian": "[mageblade] [status0.power], [conduit] [status1.power] и «[slay]: Дает [charactertrigger0.effect0.status0.power] х[conduit]».",
+        "portuguese": "[mageblade] [status0.power], [conduit] [status1.power] e '[slay]: Concede [conduit] [charactertrigger0.effect0.status0.power]'.",
+        "chinese": "[mageblade] [status0.power]，[conduit] [status1.power]，“[slay]: 获得[conduit] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "[mageblade] [status0.power], [conduit] [status1.power] y «[slay]: Añade [conduit] [charactertrigger0.effect0.status0.power]».",
+        "chinese_traditional": "[mageblade] [status0.power]、[conduit] [status1.power]和「[slay]: 獲得[conduit][charactertrigger0.effect0.status0.power]」。",
+        "korean": "[mageblade] [status0.power], [conduit] [status1.power] 및 “[slay]: [conduit] [charactertrigger0.effect0.status0.power] 효과를 획득합니다”.",
+        "japanese": "[mageblade] [status0.power]、[conduit] [status1.power]、および「[slay]: [conduit] [charactertrigger0.effect0.status0.power]を得る」。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,
-      "trigger_upgrades": [ "@MonsterSeleneAcolyte.triggers0" ],
+      "trigger_upgrades": [
+        "@MonsterSeleneAcolyte.triggers0"
+      ],
       "status_effect_upgrades": [
         {
           "status": "mageblade",

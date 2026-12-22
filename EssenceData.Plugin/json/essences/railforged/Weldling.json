@@ -10,16 +10,16 @@
     {
       "id": "MonsterWeldlingSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[costreduction][ember] and '[resolve]: Apply [armor] [charactertrigger0.effect0.status0.power] to the front friendly unit.'",
+        "french": "[costreduction][ember] et « [resolve]: Confère [armor] [charactertrigger0.effect0.status0.power] à l'unité alliée en première ligne ».",
+        "german": "[costreduction][ember] und „[resolve]: Wende [charactertrigger0.effect0.status0.power] [armor] auf die vordere verbündete Einheit an“.",
+        "russian": "[costreduction][ember] и «[resolve]: [armor] x[charactertrigger0.effect0.status0.power] дается переднему союзнику».",
+        "portuguese": "[costreduction][ember] e '[resolve]: Concede [armor] [charactertrigger0.effect0.status0.power] à unidade aliada na frente'.",
+        "chinese": "[costreduction][ember]，“[resolve]: 使前排友方单位获得[armor] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "[costreduction][ember] y «[resolve]: Añade [armor] [charactertrigger0.effect0.status0.power] a la primera unidad aliada».",
+        "chinese_traditional": "[costreduction][ember]和「[resolve]: 對前排友方單位施加[armor][charactertrigger0.effect0.status0.power]」。",
+        "korean": "[costreduction][ember] 및 “[resolve]: 전열 아군 유닛에 [armor] [charactertrigger0.effect0.status0.power] 효과를 적용합니다”.",
+        "japanese": "[costreduction][ember]および「[resolve]: 前列の味方ユニットに[armor] [charactertrigger0.effect0.status0.power]を付与する」。"
       },
       "cost_reduction": -1,
       "x_cost_reduction": -1,

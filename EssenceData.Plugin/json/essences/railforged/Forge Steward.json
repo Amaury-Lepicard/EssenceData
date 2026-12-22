@@ -10,16 +10,16 @@
     {
       "id": "MonsterForgeStewardSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "+[bonussize][size], [armor] [status0.power], and '[revenge]: [forge] [charactertrigger0.effect0.power].'",
+        "french": "+[bonussize][size], [armor] [status0.power] et « [revenge]: [forge] [charactertrigger0.effect0.power] ».",
+        "german": "+[bonussize][size], [armor] [status0.power] und „[revenge]: [forge] [charactertrigger0.effect0.power]“.",
+        "russian": "+[bonussize][size], [armor] [status0.power] и «[revenge]: [forge] х[charactertrigger0.effect0.power]».",
+        "portuguese": "+[bonussize][size], [armor] [status0.power] e '[revenge]: [forge] [charactertrigger0.effect0.power]'.",
+        "chinese": "+[bonussize][size]，[armor] [status0.power]，“[revenge]: [forge] [charactertrigger0.effect0.power]”。",
+        "spanish": "+[bonussize][size], [armor] [status0.power] y «[revenge]: [forge] [charactertrigger0.effect0.power]».",
+        "chinese_traditional": "+[bonussize][size]、[armor] [status0.power]和「[revenge]: [forge][charactertrigger0.effect0.power]」。",
+        "korean": "+[bonussize][size], [armor] [status0.power] 및 “[revenge]: [forge] [charactertrigger0.effect0.power]”.",
+        "japanese": "+[bonussize][size]、[armor] [status0.power]、および「[revenge]: [forge] [charactertrigger0.effect0.power]」。"
       },
       "bonus_size": 1,
       "hide_icon_on_card": true,

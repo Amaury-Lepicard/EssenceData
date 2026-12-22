@@ -10,16 +10,16 @@
     {
       "id": "MonsterSycophantSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[strike]: Apply [pyregel] [charactertrigger0.effect0.status0.power].",
+        "french": "[strike]: Inflige [pyregel] [charactertrigger0.effect0.status0.power].",
+        "german": "[strike]: Wende [pyregel] [charactertrigger0.effect0.status0.power] an.",
+        "russian": "[strike]: Накладывает [pyregel] х[charactertrigger0.effect0.status0.power].",
+        "portuguese": "[strike]: Aplica [pyregel] [charactertrigger0.effect0.status0.power].",
+        "chinese": "[strike]: 施加 [pyregel] [charactertrigger0.effect0.status0.power]。",
+        "spanish": "[strike]: Añade [pyregel] [charactertrigger0.effect0.status0.power].",
+        "chinese_traditional": "[strike]: 施加[pyregel][charactertrigger0.effect0.status0.power]。",
+        "korean": "[strike]: [pyregel] [charactertrigger0.effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "[strike]: [pyregel] [charactertrigger0.effect0.status0.power]を付与する。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

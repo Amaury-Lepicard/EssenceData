@@ -10,16 +10,16 @@
     {
       "id": "MonsterSporelauncherSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember], and '[rally]: Apply [decay] [charactertrigger0.effect0.status0.power] to enemy units.'",
+        "french": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember] et « [rally]: Inflige [decay] [charactertrigger0.effect0.status0.power] aux unités ennemies ».",
+        "german": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember] und „[rally]: Wende [decay] [charactertrigger0.effect0.status0.power] auf gegnerische Einheiten an“.",
+        "russian": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember] и «[rally]: Накладывает [decay] х[charactertrigger0.effect0.status0.power] на всех врагов».",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember] e '[rally]: Aplica [decay] [charactertrigger0.effect0.status0.power] às unidades inimigas'.",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，[costreduction][ember]，“[rally]: 对所有敌方单位施加 [decay] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember] y «[rally]: Añade [decay] [charactertrigger0.effect0.status0.power] a las unidades enemigas».",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]、[costreduction][ember]和「[rally]: 對敵方單位施加[decay][charactertrigger0.effect0.status0.power]」。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember] 및 “[rally]: 적 유닛들에게 [decay] [charactertrigger0.effect0.status0.power] 효과를 적용합니다”.",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、[costreduction][ember]、および「[rally]: 敵ユニットに[decay] [charactertrigger0.effect0.status0.power]を付与する」。"
       },
       "bonus_hp": 10,
       "bonus_damage": 10,

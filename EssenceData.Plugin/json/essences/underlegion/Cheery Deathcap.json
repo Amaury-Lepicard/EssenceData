@@ -10,16 +10,16 @@
     {
       "id": "MonsterCheeryDeathcapSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[bonussize][size] and '[summon]: Apply [decay] [charactertrigger0.effect0.status0.power] to enemy units.'",
+        "french": "[bonussize][size] et « [summon]: Inflige [decay] [charactertrigger0.effect0.status0.power] aux unités ennemies ».",
+        "german": "[bonussize][size] und „[summon]: Wende [decay] [charactertrigger0.effect0.status0.power] auf gegnerische Einheiten an“.",
+        "russian": "[bonussize][size] и «[summon]: Накладывает [decay] х[charactertrigger0.effect0.status0.power] на всех врагов».",
+        "portuguese": "[bonussize][size] e '[summon]: Aplica [decay] [charactertrigger0.effect0.status0.power] às unidades inimigas'.",
+        "chinese": "[bonussize][size]，“[summon]: 对所有敌方单位施加 [decay] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "[bonussize][size] y «[summon]: Añade [decay] [charactertrigger0.effect0.status0.power] a las unidades enemigas».",
+        "chinese_traditional": "[bonussize][size]和「[summon]: 對敵方單位施加[decay][charactertrigger0.effect0.status0.power]」。",
+        "korean": "[bonussize][size] 및 “[summon]: 적 유닛들에게 [decay] [charactertrigger0.effect0.status0.power] 효과를 적용합니다”.",
+        "japanese": "[bonussize][size]および「[summon]: 敵ユニットに[decay] [charactertrigger0.effect0.status0.power]を付与する」。"
       },
       "bonus_size": -1,
       "hide_icon_on_card": true,

@@ -10,20 +10,22 @@
     {
       "id": "MonsterSneezyWhelpSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[action]: Deal [charactertrigger0.effect0.power] damage then apply [pyregel] [charactertrigger0.effect1.status0.power] to the front enemy unit.",
+        "french": "[action]: Inflige <nobr>[charactertrigger0.effect0.power] DGT,</nobr> puis [pyregel] [charactertrigger0.effect1.status0.power] à l'ennemi en 1re ligne.",
+        "german": "[action]: Verursache [charactertrigger0.effect0.power] Schaden gegen die vorderste gegnerische Einheit und wende [pyregel] [charactertrigger0.effect1.status0.power] auf sie an.",
+        "russian": "[action]: Наносит переднему вражескому бойцу [charactertrigger0.effect0.power] урона и накладывает на него [pyregel] х[charactertrigger0.effect1.status0.power].",
+        "portuguese": "[action]: Causa [charactertrigger0.effect0.power] de dano e aplica [pyregel] [charactertrigger0.effect1.status0.power] à unidade inimiga na frente.",
+        "chinese": "[action]: 造成 [charactertrigger0.effect0.power] 点伤害，然后对前排敌方单位施加 [pyregel] [charactertrigger0.effect1.status0.power]。",
+        "spanish": "[action]: Inflige [charactertrigger0.effect0.power] de daño y añade [pyregel] [charactertrigger0.effect1.status0.power] a la primera unidad enemiga.",
+        "chinese_traditional": "[action]: 對前排敵方單位施加[charactertrigger0.effect0.power]點傷害與[pyregel][charactertrigger0.effect1.status0.power]。",
+        "korean": "[action]: 전열 적 유닛에 [charactertrigger0.effect0.power]의 피해를 입힌 후 [pyregel] [charactertrigger0.effect1.status0.power] 효과를 적용합니다.",
+        "japanese": "[action]: [charactertrigger0.effect0.power]のダメージを与え、前列の敵ユニットに[pyregel] [charactertrigger0.effect1.status0.power]を付与する。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,
-      "trigger_upgrades": [ "@ActionBackdraft" ]
+      "trigger_upgrades": [
+        "@ActionBackdraft"
+      ]
     }
   ],
   "character_triggers": [

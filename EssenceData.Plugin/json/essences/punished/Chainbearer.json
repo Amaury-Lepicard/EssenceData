@@ -10,16 +10,16 @@
     {
       "id": "MonsterChainBearerSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "+[bonusdamage][attack], +[bonushp][health], and '[strike]: Apply [chained] [charactertrigger0.effect0.status0.power].'",
+        "french": "+[bonusdamage][attack], +[bonushp][health] et « [strike]: Applique [chained] [charactertrigger0.effect0.status0.power] ».",
+        "german": "+[bonusdamage][attack], +[bonushp][health] und „[strike]: Wende [chained] [charactertrigger0.effect0.status0.power] an“.",
+        "russian": "+[bonusdamage][attack], +[bonushp][health] и «[strike]: Накладывает [chained] х[charactertrigger0.effect0.status0.power]».",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health] e '[strike]: Aplica [chained] [charactertrigger0.effect0.status0.power]'.",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，“[strike]: 施加 [chained] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health] y «[strike]: Añade [chained] [charactertrigger0.effect0.status0.power]».",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]和「[strike]: 施加[chained][charactertrigger0.effect0.status0.power]」。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health] 및 “[strike]: [chained] [charactertrigger0.effect0.status0.power] 효과를 적용합니다”.",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、および「[strike]: [chained] [charactertrigger0.effect0.status0.power]を付与する」。"
       },
       "bonus_hp": 10,
       "bonus_damage": 5,
@@ -27,7 +27,7 @@
       "show_description_on_cards": false,
       "trigger_upgrades": [
         "@MonsterChainBearer.triggers0"
-      ],
+      ]
     }
   ],
   "character_triggers": [

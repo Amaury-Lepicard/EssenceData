@@ -10,16 +10,16 @@
     {
       "id": "MonsterPyrebloodedSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[bonussize][size] and Has [attack] equal to [pyregel] stacks on all units.",
+        "french": "[bonussize][size] et A [attack] égal au nombre de piles de [pyregel] sur toutes les unités.",
+        "german": "[bonussize][size] und Hat [attack] in Höhe der [pyregel]-Stapel aller Einheiten.",
+        "russian": "[bonussize][size] и Имеет [attack], равную сумме слоев [pyregel] на всех бойцах.",
+        "portuguese": "[bonussize][size] e Tem [attack] igual ao número de acúmulos de [pyregel] em todas as unidades.",
+        "chinese": "[bonussize][size]，拥有 [attack]，数值等同于所有单位身上的 [pyregel] 层数。",
+        "spanish": "[bonussize][size] y Tiene [attack] igual al número de acumulaciones de [pyregel] de todas las unidades.",
+        "chinese_traditional": "[bonussize][size]和擁有[attack]，數值等同於所有單位身上的[pyregel]層數。",
+        "korean": "[bonussize][size] 및 모든 유닛의 [pyregel] 스택 수만큼 [attack]을 보유합니다.",
+        "japanese": "[bonussize][size]およびすべてのユニットの[pyregel]のスタック数に等しい[attack]を持つ。"
       },
       "bonus_size": -1,
       "hide_icon_on_card": true,

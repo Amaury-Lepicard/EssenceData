@@ -10,16 +10,16 @@
     {
       "id": "MonsterMorelMistressSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[EssenceData_etch]: Apply [decay] [charactertrigger0.effect0.status0.power] to enemy units.",
+        "french": "[EssenceData_etch]: Inflige [decay] [charactertrigger0.effect0.status0.power] aux unités ennemies.",
+        "german": "[EssenceData_etch]: Wende [decay] [charactertrigger0.effect0.status0.power] auf gegnerische Einheiten an.",
+        "russian": "[EssenceData_etch]: Накладывает [decay] х[charactertrigger0.effect0.status0.power] на вражеских бойцов.",
+        "portuguese": "[EssenceData_etch]: Aplica [decay] [charactertrigger0.effect0.status0.power] às unidades inimigas.",
+        "chinese": "[EssenceData_etch]: 对所有敌方单位施加 [decay] [charactertrigger0.effect0.status0.power]。",
+        "spanish": "[EssenceData_etch]: Añade [decay] [charactertrigger0.effect0.status0.power] a las unidades enemigas.",
+        "chinese_traditional": "[EssenceData_etch]: 對敵方單位施加[decay][charactertrigger0.effect0.status0.power]。",
+        "korean": "[EssenceData_etch]: 적 유닛들에게 [decay] [charactertrigger0.effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "[EssenceData_etch]: 敵ユニットに[decay] [charactertrigger0.effect0.status0.power]を付与する。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

@@ -10,16 +10,16 @@
     {
       "id": "MonsterNightshadowSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[stealth] [status0.power] and [multistrike] [status1.power].",
+        "french": "[stealth] [status0.power] et [multistrike] [status1.power].",
+        "german": "[stealth] [status0.power] und [multistrike] [status1.power].",
+        "russian": "[stealth] [status0.power] и [multistrike] [status1.power].",
+        "portuguese": "[stealth] [status0.power] e [multistrike] [status1.power].",
+        "chinese": "[stealth] [status0.power]，[multistrike] [status1.power]。",
+        "spanish": "[stealth] [status0.power] y [multistrike] [status1.power].",
+        "chinese_traditional": "[stealth] [status0.power]和[multistrike] [status1.power]。",
+        "korean": "[stealth] [status0.power] 및 [multistrike] [status1.power].",
+        "japanese": "[stealth] [status0.power]および[multistrike] [status1.power]。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

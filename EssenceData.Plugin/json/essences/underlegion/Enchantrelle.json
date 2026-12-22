@@ -10,16 +10,16 @@
     {
       "id": "MonsterEnchantrelleSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[rally]: Apply [sap] [charactertrigger0.effect0.status0.power] to the enemy unit with highest [attack].",
+        "french": "[rally]: Applique [sap] [charactertrigger0.effect0.status0.power] à l'unité ennemie ayant la plus haute [attack].",
+        "german": "[rally]: Wende [sap] [charactertrigger0.effect0.status0.power] auf die gegnerische Einheit mit dem höchsten [attack] an.",
+        "russian": "[rally]: Накладывает [sap] [charactertrigger0.effect0.status0.power] на вражеского бойца с наивысшей [attack].",
+        "portuguese": "[rally]: Aplica [sap] [charactertrigger0.effect0.status0.power] à unidade inimiga com o maior [attack].",
+        "chinese": "[rally]: 对[attack]最高的敌方单位施加[sap] [charactertrigger0.effect0.status0.power]。",
+        "spanish": "[rally]: Aplica [sap] [charactertrigger0.effect0.status0.power] a la unidad enemiga con el [attack] más alto.",
+        "chinese_traditional": "[rally]: 對[attack]最高的敵方單位施加[sap][charactertrigger0.effect0.status0.power]。",
+        "korean": "[rally]: [attack]이 가장 높은 적 유닛에게 [sap] [charactertrigger0.effect0.status0.power] 효과를 적용합니다.",
+        "japanese": "[rally]: [attack]が最も高い敵ユニットに[sap] [charactertrigger0.effect0.status0.power]を付与する。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

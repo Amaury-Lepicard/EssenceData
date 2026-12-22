@@ -10,16 +10,16 @@
     {
       "id": "MonsterScourgedZealotSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "+[bonushp][health], +[bonussize][size], and '[revenge]: Gain [zeal] equal to half the damage taken.'",
+        "french": "+[bonushp][health], +[bonussize][size] et « [revenge]: Octroie une valeur de [zeal] égale à la moitié des dégâts subis ».",
+        "german": "+[bonushp][health], +[bonussize][size] und „[revenge]: Erhalte [zeal] in Höhe der Hälfte des erlittenen Schadens“.",
+        "russian": "+[bonushp][health], +[bonussize][size] и «[revenge]: Дает [zeal] в размере половины полученного урона».",
+        "portuguese": "+[bonushp][health], +[bonussize][size] e '[revenge]: Recebe [zeal] igual à metade do dano recebido'.",
+        "chinese": "+[bonushp][health]，+[bonussize][size]，“[revenge]: 获得相当于所受伤害一半的[zeal]”。",
+        "spanish": "+[bonushp][health], +[bonussize][size] y «[revenge]: Añade [zeal] equivalente a la mitad del daño recibido».",
+        "chinese_traditional": "+[bonushp][health]、+[bonussize][size]和「[revenge]: 獲得相當於所受傷害一半的[zeal]」。",
+        "korean": "+[bonushp][health], +[bonussize][size] 및 “[revenge]: 받은 피해의 절반만큼 [zeal]을 획득합니다”.",
+        "japanese": "+[bonushp][health]、+[bonussize][size]、および「[revenge]: 受けたダメージの半分に等しい[zeal]を得る」。"
       },
       "bonus_hp": 30,
       "bonus_size": 1,

@@ -10,16 +10,16 @@
     {
       "id": "MonsterRevelerSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[trample].",
+        "french": "[trample].",
+        "german": "[trample].",
+        "russian": "[trample].",
+        "portuguese": "[trample].",
+        "chinese": "[trample]。",
+        "spanish": "[trample].",
+        "chinese_traditional": "[trample]。",
+        "korean": "[trample].",
+        "japanese": "[trample]。"
       },
       "status_effect_upgrades": [
         {

@@ -10,16 +10,16 @@
     {
       "id": "MonsterCallusedBehemothSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "+[bonushp][health], [heal immunity] [status0.power], [immobile], and '[revenge]: +[charactertrigger0.effect0.upgrade.bonushp][health].'",
+        "french": "+[bonushp][health], [heal immunity] [status0.power], [immobile] et « [revenge]: +[charactertrigger0.effect0.upgrade.bonushp][health] ».",
+        "german": "+[bonushp][health], [heal immunity] [status0.power], [immobile] und „[revenge]: +[charactertrigger0.effect0.upgrade.bonushp][health]“.",
+        "russian": "+[bonushp][health], [heal immunity] [status0.power], [immobile] и «[revenge]: +[charactertrigger0.effect0.upgrade.bonushp][health]».",
+        "portuguese": "+[bonushp][health], [heal immunity] [status0.power], [immobile] e '[revenge]: +[charactertrigger0.effect0.upgrade.bonushp][health]'.",
+        "chinese": "+[bonushp][health]，[heal immunity] [status0.power]，[immobile]，“[revenge]: +[charactertrigger0.effect0.upgrade.bonushp][health]”。",
+        "spanish": "+[bonushp][health], [heal immunity] [status0.power], [immobile] y «[revenge]: +[charactertrigger0.effect0.upgrade.bonushp][health]».",
+        "chinese_traditional": "+[bonushp][health]、[heal immunity] [status0.power]、[immobile]和「[revenge]: +[charactertrigger0.effect0.upgrade.bonushp][health]」。",
+        "korean": "+[bonushp][health], [heal immunity] [status0.power], [immobile] 및 “[revenge]: +[charactertrigger0.effect0.upgrade.bonushp][health]”.",
+        "japanese": "+[bonushp][health]、[heal immunity] [status0.power]、[immobile]、および「[revenge]: +[charactertrigger0.effect0.upgrade.bonushp][health]」。"
       },
       "bonus_hp": 20,
       "hide_icon_on_card": true,
@@ -69,7 +69,7 @@
       "id": "MonsterCallusedBehemoth.triggers0.effects0",
       "name": "CardEffectAddCardUpgradeToUnits",
       "target_mode": "self",
-      "param_upgrade": "@Plus2HP",
+      "param_upgrade": "@Plus2HP"
     }
   ]
 }

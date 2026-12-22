@@ -10,16 +10,16 @@
     {
       "id": "MonsterPufferfleshSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "+[bonushp][health] and '[revenge]: Gain [spikes] [charactertrigger0.effect0.status0.power].'",
+        "french": "+[bonushp][health] et « [revenge]: Octroie [spikes] [charactertrigger0.effect0.status0.power] ».",
+        "german": "+[bonushp][health] und „[revenge]: Erhalte [spikes] [charactertrigger0.effect0.status0.power]“.",
+        "russian": "+[bonushp][health] и «[revenge]: Дает [charactertrigger0.effect0.status0.power] х[spikes]».",
+        "portuguese": "+[bonushp][health] e '[revenge]: Recebe [spikes] [charactertrigger0.effect0.status0.power]'.",
+        "chinese": "+[bonushp][health]，“[revenge]: 获得 [spikes] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "+[bonushp][health] y «[revenge]: Añade [spikes] [charactertrigger0.effect0.status0.power]».",
+        "chinese_traditional": "+[bonushp][health]和「[revenge]: 獲得[spikes][charactertrigger0.effect0.status0.power]」。",
+        "korean": "+[bonushp][health] 및 “[revenge]: [spikes] [charactertrigger0.effect0.status0.power] 효과를 획득합니다”.",
+        "japanese": "+[bonushp][health]および「[revenge]: [spikes] [charactertrigger0.effect0.status0.power]を得る」。"
       },
       "bonus_hp": 10,
       "hide_icon_on_card": true,

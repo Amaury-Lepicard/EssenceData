@@ -10,16 +10,16 @@
     {
       "id": "MonsterHeroInTrainingSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "'[strike]: Gain [valor] [charactertrigger0.effect0.status0.power].' and '[shift]: Gain [rage] [charactertrigger1.effect0.status0.power].'",
+        "french": "« [strike]: Octroie [valor] [charactertrigger0.effect0.status0.power]. » et « [shift]: Octroie [rage] [charactertrigger1.effect0.status0.power] ».",
+        "german": "„[strike]: Erhalte [valor] [charactertrigger0.effect0.status0.power].“ und „[shift]: Erhalte [rage] [charactertrigger1.effect0.status0.power]“.",
+        "russian": "«[strike]: Дает [charactertrigger0.effect0.status0.power] х[valor].» и «[shift]: Дает [charactertrigger1.effect0.status0.power] х[rage]».",
+        "portuguese": "'[strike]: Recebe [valor] [charactertrigger0.effect0.status0.power].' e '[shift]: Recebe [rage] [charactertrigger1.effect0.status0.power]'.",
+        "chinese": "“[strike]: 获得 [valor] [charactertrigger0.effect0.status0.power]。”，“[shift]: 获得 [rage] [charactertrigger1.effect0.status0.power]”。",
+        "spanish": "«[strike]: Añade [valor] [charactertrigger0.effect0.status0.power].» y «[shift]: Añade [rage] [charactertrigger1.effect0.status0.power]».",
+        "chinese_traditional": "「[strike]: 獲得[valor][charactertrigger0.effect0.status0.power]。」和「[shift]: 獲得[rage][charactertrigger1.effect0.status0.power]」。",
+        "korean": "“[strike]: [valor] [charactertrigger0.effect0.status0.power] 효과를 획득합니다.” 및 “[shift]: [rage] [charactertrigger1.effect0.status0.power] 효과를 획득합니다”.",
+        "japanese": "「[strike]: [valor] [charactertrigger0.effect0.status0.power]を得る。」および「[shift]: [rage] [charactertrigger1.effect0.status0.power]を得る」。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

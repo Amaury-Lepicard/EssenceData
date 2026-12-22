@@ -10,16 +10,16 @@
     {
       "id": "MonsterHostguardSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], [costreduction][ember], and '[ability]: Heavenly Slam'.",
+        "french": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], [costreduction][ember] et « [ability]: Ruée céleste ».",
+        "german": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], [costreduction][ember] und „[ability]: Himmlischer Schlag“.",
+        "russian": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], [costreduction][ember] и «[ability]: Атака с небес».",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], [costreduction][ember] e '[ability]: Pancada Celestial'.",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，+[bonussize][size]，[costreduction][ember]，“[ability]: 天堂猛击”。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], [costreduction][ember] y «[ability]: Carga celestial».",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]、+[bonussize][size]、[costreduction][ember]和「[ability]: 天堂重擊」。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], [costreduction][ember] 및 “[ability]: 천상의 강타”.",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、+[bonussize][size]、[costreduction][ember]、および「[ability]: 天の強打」。"
       },
       "bonus_hp": 40,
       "bonus_damage": 20,

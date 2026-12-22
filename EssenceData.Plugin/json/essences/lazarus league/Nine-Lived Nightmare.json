@@ -10,20 +10,22 @@
     {
       "id": "MonsterNineLivedNightmareSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[reanimate] [status0.power] and '[resolve]: Gain [undying] [charactertrigger0.effect0.status0.power].'",
+        "french": "[reanimate] [status0.power] et « [resolve]: Octroie [undying] [charactertrigger0.effect0.status0.power] ».",
+        "german": "[reanimate] [status0.power] und „[resolve]: Erhalte [charactertrigger0.effect0.status0.power] [undying]“.",
+        "russian": "[reanimate] [status0.power] и «[resolve]: Дает [charactertrigger0.effect0.status0.power] х[undying]».",
+        "portuguese": "[reanimate] [status0.power] e '[resolve]: Concede [undying] [charactertrigger0.effect0.status0.power]'.",
+        "chinese": "[reanimate] [status0.power]，“[resolve]: 获得[undying] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "[reanimate] [status0.power] y «[resolve]: Añade [undying] [charactertrigger0.effect0.status0.power]».",
+        "chinese_traditional": "[reanimate] [status0.power]和「[resolve]: 獲得[undying][charactertrigger0.effect0.status0.power]」。",
+        "korean": "[reanimate] [status0.power] 및 “[resolve]: [undying] [charactertrigger0.effect0.status0.power] 효과를 획득합니다”.",
+        "japanese": "[reanimate] [status0.power]および「[resolve]: [undying] [charactertrigger0.effect0.status0.power]を得る」。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,
-      "trigger_upgrades": [ "@MonsterNineLivedNightmare.triggers0" ],
+      "trigger_upgrades": [
+        "@MonsterNineLivedNightmare.triggers0"
+      ],
       "status_effect_upgrades": [
         {
           "status": "undying",

@@ -10,16 +10,16 @@
     {
       "id": "MonsterFaeSunsetterSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size], and '[resolve]: If it is [moonshade], gain +[charactertrigger0.effect0.upgrade.bonusdamage][attack] and +[charactertrigger0.effect0.upgrade.bonushp][health].'",
+        "french": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] et « [resolve]: Si c'est [moonshade], donne +[charactertrigger0.effect0.upgrade.bonusdamage][attack] et +[charactertrigger0.effect0.upgrade.bonushp][health] ».",
+        "german": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] und „[resolve]: Ist es [moonshade], erhalte +[charactertrigger0.effect0.upgrade.bonusdamage][attack] und +[charactertrigger0.effect0.upgrade.bonushp][health]“.",
+        "russian": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] и «[resolve]: В [moonshade] дает +[charactertrigger0.effect0.upgrade.bonusdamage][attack] и +[charactertrigger0.effect0.upgrade.bonushp][health]».",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] e '[resolve]: Se for [moonshade], receberá +[charactertrigger0.effect0.upgrade.bonusdamage][attack] e +[charactertrigger0.effect0.upgrade.bonushp][health]'.",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，+[bonussize][size]，“[resolve]: 若月相为[moonshade]，则获得+[charactertrigger0.effect0.upgrade.bonusdamage][attack]和+[charactertrigger0.effect0.upgrade.bonushp][health]”。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] y «[resolve]: Si es [moonshade], añade +[charactertrigger0.effect0.upgrade.bonusdamage][attack] y +[charactertrigger0.effect0.upgrade.bonushp][health]».",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]、+[bonussize][size]和「[resolve]: 若為[moonshade]，獲得+[charactertrigger0.effect0.upgrade.bonusdamage][attack]和+[charactertrigger0.effect0.upgrade.bonushp][health]」。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health], +[bonussize][size] 및 “[resolve]: [moonshade] 상태일 경우, +[charactertrigger0.effect0.upgrade.bonusdamage][attack] 및 +[charactertrigger0.effect0.upgrade.bonushp][health]을 획득합니다”.",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、+[bonussize][size]、および「[resolve]: [moonshade]の場合、+[charactertrigger0.effect0.upgrade.bonusdamage][attack]と+[charactertrigger0.effect0.upgrade.bonushp][health]を得る」。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

@@ -10,16 +10,16 @@
     {
       "id": "MonsterPyreStewardSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "+[bonusdamage][attack] and '[slay]: Your Pyre gains [charactertrigger0.effect0.power] [attack].'",
+        "french": "+[bonusdamage][attack] et « [slay]: Votre Brasier gagne [charactertrigger0.effect0.power] [attack] ».",
+        "german": "+[bonusdamage][attack] und „[slay]: Deine Höllenglut erhält [charactertrigger0.effect0.power] [attack]“.",
+        "russian": "+[bonusdamage][attack] и «[slay]: Ваше Пекло получает [charactertrigger0.effect0.power] [attack]».",
+        "portuguese": "+[bonusdamage][attack] e '[slay]: Sua Pira ganha [charactertrigger0.effect0.power] [attack]'.",
+        "chinese": "+[bonusdamage][attack]，“[slay]: 你的薪火获得 [charactertrigger0.effect0.power] [attack]”。",
+        "spanish": "+[bonusdamage][attack] y «[slay]: Tu Pira obtiene [charactertrigger0.effect0.power] [attack]».",
+        "chinese_traditional": "+[bonusdamage][attack]和「[slay]: 你的火堆獲得[charactertrigger0.effect0.power][attack]」。",
+        "korean": "+[bonusdamage][attack] 및 “[slay]: 아군 화로가 [charactertrigger0.effect0.power] [attack]을 얻습니다”.",
+        "japanese": "+[bonusdamage][attack]および「[slay]: あなたの炉は[charactertrigger0.effect0.power]の[attack]を得る」。"
       },
       "bonus_damage": 10,
       "hide_icon_on_card": true,

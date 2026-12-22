@@ -10,16 +10,16 @@
     {
       "id": "MonsterScarredJusticarSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "+[bonusdamage][attack], +[bonushp][health], and '[punish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack].'",
+        "french": "+[bonusdamage][attack], +[bonushp][health] et « [punish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack] ».",
+        "german": "+[bonusdamage][attack], +[bonushp][health] und „[punish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]“.",
+        "russian": "+[bonusdamage][attack], +[bonushp][health] и «[punish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]».",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health] e '[punish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]'.",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，“[punish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]”。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health] y «[punish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]».",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]和「[punish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]」。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health] 및 “[punish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]”.",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、および「[punish]: +[charactertrigger0.effect0.upgrade.bonusdamage][attack]」。"
       },
       "bonus_hp": 5,
       "bonus_damage": 10,

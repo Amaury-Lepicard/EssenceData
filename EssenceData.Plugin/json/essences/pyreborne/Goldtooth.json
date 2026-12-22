@@ -10,16 +10,16 @@
     {
       "id": "MonsterPlundererSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember], [avarice] [status0.power], and +[roommodifier0.power][attack] per [secondarypower][coin] you started the turn with.",
+        "french": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember], [avarice] [status0.power] et +[roommodifier0.power][attack] par tranche de [secondarypower][coin] en début de tour.",
+        "german": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember], [avarice] [status0.power] und +[roommodifier0.power][attack] pro [secondarypower][coin], die du zu Beginn des Zuges hattest.",
+        "russian": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember], [avarice] [status0.power] и +[roommodifier0.power][attack] за каждое [secondarypower]-е [coin] в начале хода.",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember], [avarice] [status0.power] e +[roommodifier0.power][attack] para cada [secondarypower][coin] no início do turno.",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，[costreduction][ember]，[avarice] [status0.power]，回合开始时，每拥有 [secondarypower][coin]，则+[roommodifier0.power][attack]。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember], [avarice] [status0.power] y +[roommodifier0.power][attack] por cada [secondarypower][coin] que tuvieras al inicio del turno.",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]、[costreduction][ember]、[avarice] [status0.power]和回合開始時，每有[secondarypower][coin]獲得+[roommodifier0.power][attack]。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health], [costreduction][ember], [avarice] [status0.power] 및 턴 시작 시 가지고 있던 [secondarypower][coin]마다 +[roommodifier0.power][attack]을 획득합니다.",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、[costreduction][ember]、[avarice] [status0.power]、およびターン開始時に、[secondarypower][coin]につき+[roommodifier0.power][attack]。"
       },
       "bonus_hp": 15,
       "bonus_damage": 5,

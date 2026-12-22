@@ -10,16 +10,16 @@
     {
       "id": "MonsterSalvageStewardSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[siphon]: [forge] [charactertrigger0.effect0.power].",
+        "french": "[siphon]: [forge] [charactertrigger0.effect0.power].",
+        "german": "[siphon]: [forge] [charactertrigger0.effect0.power].",
+        "russian": "[siphon]: [forge] х[charactertrigger0.effect0.power].",
+        "portuguese": "[siphon]: [forge] [charactertrigger0.effect0.power].",
+        "chinese": "[siphon]: [forge] [charactertrigger0.effect0.power]。",
+        "spanish": "[siphon]: [forge] [charactertrigger0.effect0.power].",
+        "chinese_traditional": "[siphon]: [forge][charactertrigger0.effect0.power]。",
+        "korean": "[siphon]: [forge] [charactertrigger0.effect0.power].",
+        "japanese": "[siphon]: [forge] [charactertrigger0.effect0.power]。"
       },
       "hide_icon_on_card": true,
       "show_description_on_cards": false,

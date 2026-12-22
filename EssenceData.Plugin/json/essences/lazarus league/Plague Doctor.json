@@ -10,16 +10,16 @@
     {
       "id": "MonsterPlagueDoctorSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "[bonussize][size] and '[strike]: Apply [unstable] [charactertrigger0.effect0.status0.power].'",
+        "french": "[bonussize][size] et « [strike]: Applique [unstable] [charactertrigger0.effect0.status0.power] ».",
+        "german": "[bonussize][size] und „[strike]: Wende [unstable] an [charactertrigger0.effect0.status0.power]“.",
+        "russian": "[bonussize][size] и «[strike]: Накладывается [unstable] [charactertrigger0.effect0.status0.power]».",
+        "portuguese": "[bonussize][size] e '[strike]: Aplica [unstable] [charactertrigger0.effect0.status0.power]'.",
+        "chinese": "[bonussize][size]，“[strike]: 施加 [unstable] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "[bonussize][size] y «[strike]: Añade [unstable] [charactertrigger0.effect0.status0.power]».",
+        "chinese_traditional": "[bonussize][size]和「[strike]: 施加[unstable][charactertrigger0.effect0.status0.power]」。",
+        "korean": "[bonussize][size] 및 “[strike]: [unstable] [charactertrigger0.effect0.status0.power] 효과를 적용합니다”.",
+        "japanese": "[bonussize][size]および「[strike]: [unstable] [charactertrigger0.effect0.status0.power]を付与する」。"
       },
       "bonus_size": -1,
       "hide_icon_on_card": true,

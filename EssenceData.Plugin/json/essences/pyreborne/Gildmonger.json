@@ -10,16 +10,16 @@
     {
       "id": "MonsterAlchemicalAssistantSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "+[bonusdamage][attack], +[bonushp][health], and '[extinguish]: Gain [charactertrigger0.effect0.power][coin].'",
+        "french": "+[bonusdamage][attack], +[bonushp][health] et « [extinguish]: Octroie [charactertrigger0.effect0.power][coin] ».",
+        "german": "+[bonusdamage][attack], +[bonushp][health] und „[extinguish]: Erhalte [charactertrigger0.effect0.power][coin]“.",
+        "russian": "+[bonusdamage][attack], +[bonushp][health] и «[extinguish]: Дает [charactertrigger0.effect0.power][coin]».",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health] e '[extinguish]: Recebe [charactertrigger0.effect0.power][coin]'.",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，“[extinguish]: 获得[charactertrigger0.effect0.power][coin]”。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health] y «[extinguish]: Obtienes [charactertrigger0.effect0.power][coin]».",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]和「[extinguish]: 獲得[charactertrigger0.effect0.power][coin]」。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health] 및 “[extinguish]: [charactertrigger0.effect0.power][coin]를 획득합니다”.",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、および「[extinguish]: [charactertrigger0.effect0.power][coin]を得る」。"
       },
       "bonus_hp": 15,
       "bonus_damage": 5,

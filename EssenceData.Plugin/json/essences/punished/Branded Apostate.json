@@ -10,16 +10,16 @@
     {
       "id": "MonsterBrandedApostateSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "+[bonushp][health] and '[]: Apply [zeal] [charactertrigger0.effect0.status0.power] to the damaged unit.'",
+        "french": "+[bonushp][health] et « []: Inflige [zeal] [charactertrigger0.effect0.status0.power] à l'unité blessée ».",
+        "german": "+[bonushp][health] und „[]: Wende [zeal] [charactertrigger0.effect0.status0.power] auf die beschädigte Einheit an“.",
+        "russian": "+[bonushp][health] и «[]: Накладывает [zeal] х[charactertrigger0.effect0.status0.power] на раненого бойца».",
+        "portuguese": "+[bonushp][health] e '[]: Concede [zeal] [charactertrigger0.effect0.status0.power] à unidade danificada'.",
+        "chinese": "+[bonushp][health]，“[]: 使受到伤害的单位获得 [zeal] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "+[bonushp][health] y «[]: Añade [zeal] [charactertrigger0.effect0.status0.power] a la unidad dañada».",
+        "chinese_traditional": "+[bonushp][health]和「[]: 對受傷的單位施加[zeal][charactertrigger0.effect0.status0.power]」。",
+        "korean": "+[bonushp][health] 및 “[]: 공격받은 유닛에 [zeal] [charactertrigger0.effect0.status0.power] 효과를 적용합니다”.",
+        "japanese": "+[bonushp][health]および「[]: ダメージを受けているユニットに[zeal] [charactertrigger0.effect0.status0.power]を付与する」。"
       },
       "bonus_hp": 10,
       "hide_icon_on_card": true,

@@ -10,16 +10,16 @@
     {
       "id": "MonsterCrucibleStewardSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "+[bonusdamage][attack] and '[EssenceData_etch]: Deal damage equal to this unit's attack to the front enemy unit.'",
+        "french": "+[bonusdamage][attack] et « [EssenceData_etch]: Inflige des dégâts valant l'attaque de cette unité à l'ennemi en 1re ligne ».",
+        "german": "+[bonusdamage][attack] und „[EssenceData_etch]: Füge der vordersten gegnerischen Einheit Schaden im Ausmaß des Angriffs dieser Einheit zu“.",
+        "russian": "+[bonusdamage][attack] и «[EssenceData_etch]: Наносит переднему врагу урон, равный атаке этого бойца».",
+        "portuguese": "+[bonusdamage][attack] e '[EssenceData_etch]: Causa dano igual ao ataque desta unidade à unidade inimiga na frente'.",
+        "chinese": "+[bonusdamage][attack]，“[EssenceData_etch]: 对前排敌方单位造成相当于该单位攻击力的伤害”。",
+        "spanish": "+[bonusdamage][attack] y «[EssenceData_etch]: Inflige tanto daño como el ataque de esta unidad a la primera unidad enemiga».",
+        "chinese_traditional": "+[bonusdamage][attack]和「[EssenceData_etch]: 對前排敵方單位造成等同於此單位攻擊力的傷害」。",
+        "korean": "+[bonusdamage][attack] 및 “[EssenceData_etch]: 이 유닛의 공격력만큼 전열 적 유닛에 피해를 줍니다”.",
+        "japanese": "+[bonusdamage][attack]および「[EssenceData_etch]: 前列の敵ユニットにこのユニットの攻撃力に等しいダメージを与える」。"
       },
       "bonus_damage": 10,
       "hide_icon_on_card": true,

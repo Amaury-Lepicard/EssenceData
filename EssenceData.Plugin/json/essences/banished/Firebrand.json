@@ -10,16 +10,16 @@
     {
       "id": "MonsterFirebrandSynthesis",
       "descriptions": {
-        "english": "",
-        "french": "",
-        "german": "",
-        "russian": "",
-        "portuguese": "",
-        "chinese": "",
-        "spanish": "",
-        "chinese_traditional": "",
-        "korean": "",
-        "japanese": ""
+        "english": "+[bonusdamage][attack], +[bonushp][health], and '[revenge]: Gain [valor] [charactertrigger0.effect0.status0.power].'",
+        "french": "+[bonusdamage][attack], +[bonushp][health] et « [revenge]: Octroie [valor] [charactertrigger0.effect0.status0.power] ».",
+        "german": "+[bonusdamage][attack], +[bonushp][health] und „[revenge]: Erhalte [valor] [charactertrigger0.effect0.status0.power]“.",
+        "russian": "+[bonusdamage][attack], +[bonushp][health] и «[revenge]: Дает [valor] х[charactertrigger0.effect0.status0.power]».",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health] e '[revenge]: Recebe [valor] [charactertrigger0.effect0.status0.power]'.",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，“[revenge]: 获得 [valor] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health] y «[revenge]: Añade [valor] [charactertrigger0.effect0.status0.power]».",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]和「[revenge]: 獲得[valor][charactertrigger0.effect0.status0.power]」。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health] 및 “[revenge]: [valor] [charactertrigger0.effect0.status0.power] 효과를 획득합니다”.",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、および「[revenge]: [valor] [charactertrigger0.effect0.status0.power]を得る」。"
       },
       "bonus_damage": 5,
       "bonus_hp": 15,
